@@ -1,0 +1,4602 @@
+[
+  {
+    "term_en": "Tamriel",
+    "trans_100": "Tamriel",
+    "trans_50": "Tamriel",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Đại lục trung tâm của hành tinh Nirn, nơi diễn ra toàn bộ loạt game The Elder Scrolls, gồm 9 tỉnh lớn trong đó có Skyrim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nirn",
+    "trans_100": "Nirn",
+    "trans_50": "Nirn",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Hành tinh của người phàm nằm ở trung tâm cõi Mundus, nơi cư trú của loài người, tiên và các chủng tộc thú.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mundus",
+    "trans_100": "Mundus",
+    "trans_50": "Mundus",
+    "category": "Thế giới / Vũ trụ",
+    "context_description": "Cõi của người phàm được các Aedra kiến tạo theo bản thiết kế của Lorkhan, bao quanh bởi cõi Oblivion và Aetherius.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Oblivion",
+    "trans_100": "Oblivion",
+    "trans_50": "Oblivion",
+    "category": "Thế giới / Vũ trụ",
+    "context_description": "Cõi hư không bao quanh Mundus, chứa vô số lãnh địa riêng do 17 Hoàng Tử Daedra cai quản.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Aetherius",
+    "trans_100": "Aetherius",
+    "trans_50": "Aetherius",
+    "category": "Thế giới / Vũ trụ",
+    "context_description": "Cõi linh hồn bất tử và nguồn gốc của mọi ma pháp (Magicka), nơi tọa lạc của Sovngarde và các Aedra.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Skyrim",
+    "trans_100": "Skyrim",
+    "trans_50": "Skyrim",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Tỉnh cực bắc phủ tuyết của Tamriel, quê hương của người Nord và bối cảnh chính của The Elder Scrolls V.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cyrodiil",
+    "trans_100": "Cyrodiil",
+    "trans_50": "Cyrodiil",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Tỉnh trung tâm của Tamriel, thủ phủ của Đế Chế và quê hương người Imperial.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Morrowind",
+    "trans_100": "Morrowind",
+    "trans_50": "Morrowind",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Tỉnh đông bắc Tamriel, quê hương tộc Dunmer (Tiên Bóng Tối), chịu thảm họa núi lửa Red Mountain phun trào.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hammerfell",
+    "trans_100": "Hammerfell",
+    "trans_50": "Hammerfell",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Tỉnh sa mạc phía tây nam Skyrim, quê hương tộc chiến binh Redguard, đã tách khỏi Đế Chế sau Hiệp ước White-Gold Concordat.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "High Rock",
+    "trans_100": "High Rock",
+    "trans_50": "High Rock",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Tỉnh phía tây Skyrim, quê hương tộc Breton và pháo đài Orsinium của người Orc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Summerset Isles",
+    "trans_100": "Quần Đảo Summerset",
+    "trans_50": "Summerset Isles",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Quần đảo quê hương của tộc Altmer (Tiên Thượng Đẳng) và trung tâm quyền lực của Liên Minh Aldmeri.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Valenwood",
+    "trans_100": "Valenwood",
+    "trans_50": "Valenwood",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Vùng rừng rậm phía nam Tamriel, quê hương tộc Bosmer (Tiên Rừng), thuộc Liên Minh Aldmeri.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elsweyr",
+    "trans_100": "Elsweyr",
+    "trans_50": "Elsweyr",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Vùng đất sa mạc và rừng nhiệt đới phía nam, quê hương tộc người mèo Khajiit.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Black Marsh",
+    "trans_100": "Đầm Lầy Đen",
+    "trans_50": "Black Marsh",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Vùng đầm lầy độc địa đông nam Tamriel (còn gọi là Argonia), quê hương tộc người thằn lằn Argonian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Akavir",
+    "trans_100": "Akavir",
+    "trans_50": "Akavir",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Đại lục bí ẩn phía đông Tamriel ('Vùng Đất Rồng'), quê gốc của kiếm pháp, giáp trụ và tổ chức The Blades.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Atmora",
+    "trans_100": "Atmora",
+    "trans_50": "Atmora",
+    "category": "Thế giới / Địa lý",
+    "context_description": "Đại lục băng giá cực bắc, nơi tổ tiên Ysgramor và người Nord vượt biển di cư tới Skyrim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sovngarde",
+    "trans_100": "Sovngarde",
+    "trans_50": "Sovngarde",
+    "category": "Thế giới / Cõi linh hồn",
+    "context_description": "Cõi thiên đường chiến binh của người Nord trong Aetherius do thần Shor lập nên, nơi những anh hùng tử trận tụ hội tại Hall of Valor.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hall of Valor",
+    "trans_100": "Điện Anh Hùng",
+    "trans_50": "Hall of Valor",
+    "category": "Thế giới / Cõi linh hồn",
+    "context_description": "Đại sảnh vàng son tại Sovngarde nơi các chiến binh Nord bất tử mở tiệc vĩnh hằng dưới sự bảo hộ của Tsun.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonborn",
+    "trans_100": "Long Nhân",
+    "trans_50": "Dragonborn",
+    "category": "Danh hiệu / Cốt lõi",
+    "context_description": "Người phàm mang dòng máu và linh hồn Rồng do Akatosh ban tặng, có thể hấp thụ linh hồn rồng và thi triển Thu'um bẩm sinh (từ cổ ngữ Rồng là Dovahkiin).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dovahkiin",
+    "trans_100": "Dovahkiin",
+    "trans_50": "Dovahkiin",
+    "category": "Cổ ngữ Rồng / Danh hiệu",
+    "context_description": "Tên gọi Dragonborn trong ngôn ngữ Rồng (Dovahzul), nghĩa đen là 'Đứa Con Của Rồng' (Dovah-Kiin) hoặc 'Kẻ Săn Rồng'.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Thu'um",
+    "trans_100": "Thu'um",
+    "trans_50": "Thu'um",
+    "category": "Cổ ngữ Rồng / Ma pháp",
+    "context_description": "Nghệ thuật Tiếng Thét (Voice / Storm Voice) dùng ngôn ngữ Rồng Dovahzul để bẻ cong thực tại thành đòn tấn công hoặc phép thuật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Voice",
+    "trans_100": "Tiếng Nói",
+    "trans_50": "The Voice",
+    "category": "Ma pháp / Cốt lõi",
+    "context_description": "Tên gọi thông thường của sức mạnh Thu'um theo cách nói của người Nord và Các Bậc Râu Xám.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Way of the Voice",
+    "trans_100": "Đạo Của Tiếng Nói",
+    "trans_50": "Way of the Voice",
+    "category": "Triết lý / Lore",
+    "context_description": "Triết lý hòa bình do Jurgen Windcaller sáng lập: chỉ dùng Thu'um để tôn vinh các vị thần và trong lúc thật sự cần thiết.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dovahzul",
+    "trans_100": "Dovahzul",
+    "trans_50": "Dovahzul",
+    "category": "Cổ ngữ Rồng / Lore",
+    "context_description": "Ngôn ngữ cổ của loài Rồng trong Tamriel, khắc bằng vuốt rồng trên các Bức Tường Cổ Ngữ (Word Walls).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Word Wall",
+    "trans_100": "Bức Tường Cổ Ngữ",
+    "trans_50": "Word Wall",
+    "category": "Di tích / Gameplay",
+    "context_description": "Bia đá khắc cổ ngữ Dovahzul nằm trong hầm mộ hoặc đỉnh núi; Long Nhân đứng gần sẽ hấp thụ từ sức mạnh mới.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon Soul",
+    "trans_100": "Linh Hồn Rồng",
+    "trans_50": "Dragon Soul",
+    "category": "Gameplay / Cốt lõi",
+    "context_description": "Linh hồn mà Long Nhân hấp thụ từ rồng bị hạ gục, dùng để mở khóa các Từ Sức Mạnh (Words of Power).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Word of Power",
+    "trans_100": "Từ Sức Mạnh",
+    "trans_50": "Word of Power",
+    "category": "Gameplay / Cốt lõi",
+    "context_description": "Từng từ đơn trong một Tiếng Thét gồm 3 từ (ví dụ Fus, Ro, Dah), mở khóa bằng Linh Hồn Rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Elder Scroll",
+    "trans_100": "Cuộn Thư Cổ Đại",
+    "trans_50": "Elder Scroll",
+    "category": "Thánh vật / Lore",
+    "context_description": "Cổ vật tiên tri nằm ngoài quy luật thời gian và không gian, ghi chép cả quá khứ lẫn tương lai có thể xảy ra; người thường đọc sẽ bị mù.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Kalpa",
+    "trans_100": "Chu Kỳ Thế Giới",
+    "trans_50": "Kalpa",
+    "category": "Vũ trụ / Lore",
+    "context_description": "Chu kỳ tái sinh vũ trụ của Mundus; Alduin mang sứ mệnh nuốt chửng thế giới cũ để khởi đầu Kalpa mới.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon Break",
+    "trans_100": "Đứt Gãy Thời Gian",
+    "trans_50": "Dragon Break",
+    "category": "Lịch sử / Lore",
+    "context_description": "Hiện tượng thời gian tuyến tính của Akatosh bị rạn nứt khiến nhiều dòng lịch sử mâu thuẫn cùng xảy ra một lúc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "White-Gold Concordat",
+    "trans_100": "Hiệp Ước Bạch Kim",
+    "trans_50": "White-Gold Concordat",
+    "category": "Lịch sử / Chính trị",
+    "context_description": "Hòa ước ký giữa Đế Chế và Liên Minh Aldmeri kết thúc Đại Chiến, cấm thờ thần Talos và châm ngòi Nội chiến Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Great War",
+    "trans_100": "Đại Chiến",
+    "trans_50": "Great War",
+    "category": "Lịch sử / Chính trị",
+    "context_description": "Cuộc chiến đẫm máu giữa Đế Chế Tamriel và Liên Minh Aldmeri (4E 171–175), kết thúc bằng Hiệp ước White-Gold Concordat.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Civil War",
+    "trans_100": "Nội Chiến",
+    "trans_50": "Civil War",
+    "category": "Lịch sử / Nhiệm vụ",
+    "context_description": "Cuộc xung đột tại Skyrim giữa Quân Đoàn Đế Chế và nghĩa quân Stormcloaks do Ulfric lãnh đạo.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Jarl",
+    "trans_100": "Lãnh chúa",
+    "trans_50": "Jarl",
+    "category": "Chức tước / Chính trị",
+    "context_description": "Người cai trị tối cao của một trong 9 lãnh địa (Hold) tại Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "High King",
+    "trans_100": "Đại Vương",
+    "trans_50": "High King",
+    "category": "Chức tước / Chính trị",
+    "context_description": "Vua tối cao của toàn xứ Skyrim, được bầu bởi Hội Đồng Moot của 9 Jarl; cố Đại Vương Torygg đã bị Ulfric hạ sát trong quyết đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Moot",
+    "trans_100": "Hội Đồng Moot",
+    "trans_50": "Moot",
+    "category": "Chính trị / Lore",
+    "context_description": "Đại hội gồm 9 vị Jarl của Skyrim họp lại để bầu chọn High King mới.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Thane",
+    "trans_100": "Thane",
+    "trans_50": "Thane",
+    "category": "Chức tước / Danh dự",
+    "context_description": "Danh hiệu quý tộc danh dự Bắc Âu do Lãnh chúa (Jarl) ban cho người có công lớn với lãnh địa, đi kèm quyền miễn tội nhẹ một lần và một Cận Vệ hầu cận (giữ nguyên danh hiệu Thane ở cả Dịch 100% và Dịch 50%).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Housecarl",
+    "trans_100": "Cận Vệ",
+    "trans_50": "Housecarl",
+    "category": "Chức tước / Đồng hành",
+    "context_description": "Vệ sĩ kiêm quản gia trung thành do Lãnh chúa cắt cử bảo vệ một vị Thane (ví dụ Lydia tại Whiterun).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Steward",
+    "trans_100": "Quan Quản Sự",
+    "trans_50": "Steward",
+    "category": "Chức tước / Chính trị",
+    "context_description": "Cố vấn hành chính thân cận của Jarl, phụ trách bán nhà cửa, cấp tiền thưởng và điều hành công việc lãnh địa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Court Wizard",
+    "trans_100": "Pháp Sư Triều Đình",
+    "trans_50": "Court Wizard",
+    "category": "Chức tước / Ma pháp",
+    "context_description": "Pháp sư cố vấn của một Jarl (ví dụ Farengar Secret-Fire tại Dragonsreach).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hold",
+    "trans_100": "Lãnh Địa",
+    "trans_50": "Hold",
+    "category": "Địa lý / Hành chính",
+    "context_description": "Đơn vị hành chính cấp tỉnh của Skyrim; toàn Skyrim được chia thành 9 Hold, mỗi Hold do một Jarl trị vì.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Arch-Mage",
+    "trans_100": "Đại Pháp Sư",
+    "trans_50": "Arch-Mage",
+    "category": "Chức tước / Phe phái",
+    "context_description": "Người đứng đầu tối cao của Học Viện Winterhold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Harbinger",
+    "trans_100": "Người Dẫn Đường",
+    "trans_50": "Harbinger",
+    "category": "Chức tước / Phe phái",
+    "context_description": "Cố vấn tinh thần tối cao và thủ lĩnh danh dự của Hội Chiến Hữu (The Companions) tại Jorrvaskr.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Listener",
+    "trans_100": "Người Lắng Nghe",
+    "trans_50": "Listener",
+    "category": "Chức tước / Phe phái",
+    "context_description": "Người duy nhất nghe được tiếng nói của Night Mother để truyền đạt hợp đồng ám sát cho Hội Anh Em Bóng Tối.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Speaker",
+    "trans_100": "Người Truyền Lời",
+    "trans_50": "Speaker",
+    "category": "Chức tước / Phe phái",
+    "context_description": "Cấp cao trong Hội Anh Em Bóng Tối, nhận mệnh lệnh từ Listener và giao nhiệm vụ cho sát thủ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Night Mother",
+    "trans_100": "Mẹ Đêm",
+    "trans_50": "Night Mother",
+    "category": "Thực thể / Phe phái",
+    "context_description": "Linh hồn và thi hài bảo quản của vị người mẹ tinh thần Hội Anh Em Bóng Tối, vợ tinh thần của Sithis.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sithis",
+    "trans_100": "Sithis",
+    "trans_50": "Sithis",
+    "category": "Thực thể / Vũ trụ",
+    "context_description": "Hiện thân của Hư Vô (The Void) và sự biến đổi hỗn mang, đấng tối cao mà Hội Anh Em Bóng Tối tôn thờ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Black Sacrament",
+    "trans_100": "Nghi Lễ Đen",
+    "trans_50": "Black Sacrament",
+    "category": "Nghi lễ / Phe phái",
+    "context_description": "Nghi thức triệu hồi Hội Anh Em Bóng Tối bằng hình nhân thịt xương, nến, hoa Nightshade và dao găm thấm cánh hoa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Legate",
+    "trans_100": "Phó Tướng",
+    "trans_50": "Legate",
+    "category": "Chức tước / Quân sự",
+    "context_description": "Sĩ quan chỉ huy cao cấp trong Quân Đoàn Đế Chế, ngay dưới quyền Thống Tướng (General).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Emperor",
+    "trans_100": "Hoàng Đế",
+    "trans_50": "Emperor",
+    "category": "Chức tước / Chính trị",
+    "context_description": "Nguyên thủ của Đế Chế Tamriel tại Cyrodiil (hiện là Hoàng Đế Titus Mede II).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Septim",
+    "trans_100": "Đồng Septim",
+    "trans_50": "Septim",
+    "category": "Tiền tệ / Kinh tế",
+    "context_description": "Đơn vị tiền vàng chính thức lưu hành khắp Đế Chế Tamriel, mang tên triều đại sáng lập của Tiber Septim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "World-Eater",
+    "trans_100": "Kẻ Nuốt Thế Giới",
+    "trans_50": "World-Eater",
+    "category": "Danh hiệu / Lore",
+    "context_description": "Biệt hiệu thần thoại của Hắc Long Alduin, kẻ hủy diệt thế giới ở cuối mỗi chu kỳ Kalpa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Oblivion Crisis",
+    "trans_100": "Thảm Họa Oblivion",
+    "trans_50": "Oblivion Crisis",
+    "category": "Lịch sử / Lore",
+    "context_description": "Cuộc xâm lăng của Mehrunes Dagon cuối Kỷ Thứ Ba (sự kiện chính của TES IV: Oblivion), 200 năm trước Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fourth Era",
+    "trans_100": "Kỷ Thứ Tư",
+    "trans_50": "Fourth Era",
+    "category": "Lịch sử / Thời gian",
+    "context_description": "Kỷ nguyên hiện tại của Tamriel (viết tắt 4E); sự kiện Skyrim mở màn vào năm 4E 201.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "First Era",
+    "trans_100": "Kỷ Thứ Nhất",
+    "trans_50": "First Era",
+    "category": "Lịch sử / Thời gian",
+    "context_description": "Kỷ nguyên cổ đại (1E) ghi dấu thời kỳ người Nord, người Dwemer và đế chế Alessia.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Second Era",
+    "trans_100": "Kỷ Thứ Hai",
+    "trans_50": "Second Era",
+    "category": "Lịch sử / Thời gian",
+    "context_description": "Kỷ nguyên (2E) kéo dài cho tới khi Tiber Septim thống nhất Tamriel.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Third Era",
+    "trans_100": "Kỷ Thứ Ba",
+    "trans_50": "Third Era",
+    "category": "Lịch sử / Thời gian",
+    "context_description": "Kỷ nguyên thịnh trị của triều đại Septim (3E), kết thúc sau Thảm họa Oblivion.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Merethic Era",
+    "trans_100": "Kỷ Huyền Sử",
+    "trans_50": "Merethic Era",
+    "category": "Lịch sử / Thời gian",
+    "context_description": "Kỷ nguyên tiền sử (ME) khi loài tiên, rồng và người cổ đại định cư tại Tamriel.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mead",
+    "trans_100": "Rượu Mật Ong",
+    "trans_50": "Mead",
+    "category": "Văn hóa / Vật phẩm",
+    "context_description": "Thức uống lên men từ mật ong đặc trưng của người Nord (như Honningbrew Mead, Black-Briar Mead).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skooma",
+    "trans_100": "Skooma",
+    "trans_50": "Skooma",
+    "category": "Vật phẩm / Lore",
+    "context_description": "Chất gây nghiện bất hợp pháp chưng cất từ Đường Mặt Trăng (Moon Sugar), phổ biến ở chợ đen và các đoàn buôn Khajiit.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Moon Sugar",
+    "trans_100": "Đường Mặt Trăng",
+    "trans_50": "Moon Sugar",
+    "category": "Vật phẩm / Nguyên liệu",
+    "context_description": "Loại đường tinh thể mọc ở Elsweyr, thiêng liêng với người Khajiit nhưng bị kiểm soát vì là nguyên liệu chế Skooma.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sweetroll",
+    "trans_100": "Bánh Cuộn Ngọt",
+    "trans_50": "Sweetroll",
+    "category": "Vật phẩm / Văn hóa",
+    "context_description": "Món bánh ngọt phủ đường nổi tiếng khắp Skyrim, gắn liền câu đùa kinh điển của lính gác.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Arrow in the Knee",
+    "trans_100": "Mũi tên vào đầu gối",
+    "trans_50": "Arrow in the Knee",
+    "category": "Văn hóa / Thoại",
+    "context_description": "Câu nói nổi tiếng của lính gác Skyrim về lý do giải nghệ khỏi đời phiêu lưu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Nord",
+    "trans_100": "Người Nord",
+    "trans_50": "Nord",
+    "category": "Chủng tộc",
+    "context_description": "Dân bản địa cao lớn, tóc sáng của Skyrim, kháng băng tốt và tôn sùng danh dự chiến binh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Imperial",
+    "trans_100": "Người Đế Chế",
+    "trans_50": "Imperial",
+    "category": "Chủng tộc",
+    "context_description": "Dân tỉnh Cyrodiil, khéo ngoại giao, giỏi thương mại và là nòng cốt của Quân Đoàn Đế Chế.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Breton",
+    "trans_100": "Người Breton",
+    "trans_50": "Breton",
+    "category": "Chủng tộc",
+    "context_description": "Dân High Rock mang dòng máu lai người và tiên, có khả năng kháng phép và năng khiếu triệu hồi bẩm sinh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Redguard",
+    "trans_100": "Người Redguard",
+    "trans_50": "Redguard",
+    "category": "Chủng tộc",
+    "context_description": "Chiến binh tinh nhuệ đến từ sa mạc Hammerfell, bậc thầy kiếm thuật và kháng độc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Altmer",
+    "trans_100": "Tiên Thượng Đẳng",
+    "trans_50": "Altmer",
+    "category": "Chủng tộc",
+    "context_description": "High Elf đến từ Quần Đảo Summerset, giỏi ma pháp bậc nhất Tamriel, mang năng lượng Pháp Lực dồi dào.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "High Elf",
+    "trans_100": "Tiên Thượng Đẳng",
+    "trans_50": "High Elf",
+    "category": "Chủng tộc",
+    "context_description": "Tên thông thường của tộc Altmer; thường gắn với phe Thalmor trong bối cảnh Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dunmer",
+    "trans_100": "Tiên Bóng Tối",
+    "trans_50": "Dunmer",
+    "category": "Chủng tộc",
+    "context_description": "Dark Elf mắt đỏ da xám đến từ Morrowind, kháng lửa tốt; nhiều người tị nạn sống tại khu Gray Quarter ở Windhelm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dark Elf",
+    "trans_100": "Tiên Bóng Tối",
+    "trans_50": "Dark Elf",
+    "category": "Chủng tộc",
+    "context_description": "Tên thông thường của tộc Dunmer.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bosmer",
+    "trans_100": "Tiên Rừng",
+    "trans_50": "Bosmer",
+    "category": "Chủng tộc",
+    "context_description": "Wood Elf đến từ Valenwood, bậc thầy cung thuật và trinh sát rừng rậm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wood Elf",
+    "trans_100": "Tiên Rừng",
+    "trans_50": "Wood Elf",
+    "category": "Chủng tộc",
+    "context_description": "Tên thông thường của tộc Bosmer.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Orsimer",
+    "trans_100": "Người Orc",
+    "trans_50": "Orsimer",
+    "category": "Chủng tộc",
+    "context_description": "Tên cổ tiếng tiên của tộc Orc, những thợ rèn và chiến binh dũng mãnh tôn thờ Malacath, sống trong các pháo đài Stronghold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Orc",
+    "trans_100": "Người Orc",
+    "trans_50": "Orc",
+    "category": "Chủng tộc",
+    "context_description": "Chủng tộc chiến binh và thợ rèn lừng danh, nổi tiếng với cơn cuồng nộ Berserker Rage.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Khajiit",
+    "trans_100": "Khajiit",
+    "trans_50": "Khajiit",
+    "category": "Chủng tộc",
+    "context_description": "Chủng tộc người mèo đến từ Elsweyr, khéo léo, nhìn xuyên bóng tối và thường tự xưng ở ngôi thứ 3 ('Khajiit này...').",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Argonian",
+    "trans_100": "Argonian",
+    "trans_50": "Argonian",
+    "category": "Chủng tộc",
+    "context_description": "Chủng tộc người thằn lằn đến từ Black Marsh, thở được dưới nước và kháng bệnh tật cực tốt.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dwemer",
+    "trans_100": "Người Dwemer",
+    "trans_50": "Dwemer",
+    "category": "Chủng tộc cổ đại",
+    "context_description": "Deep Elves (Tiên Lòng Đất) có nền công nghệ hơi nước và máy tự động siêu việt, đã biến mất bí ẩn toàn bộ trong Kỷ Thứ Nhất.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dwarven",
+    "trans_100": "Dwemer",
+    "trans_50": "Dwarven",
+    "category": "Vật liệu / Kiến trúc",
+    "context_description": "Thuộc về người Dwemer (thường gọi nhầm là 'Người Lùn'); chỉ vũ khí, giáp trụ và cổ máy đồng vàng của họ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Falmer",
+    "trans_100": "Falmer",
+    "trans_50": "Falmer",
+    "category": "Chủng tộc / Sinh vật",
+    "context_description": "Snow Elves (Tiên Tuyết) cổ đại bị tộc Dwemer biến thành sinh vật mù lòa hung dữ sống sâu dưới hang động và Blackreach.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Snow Elf",
+    "trans_100": "Tiên Tuyết",
+    "trans_50": "Snow Elf",
+    "category": "Chủng tộc cổ đại",
+    "context_description": "Tổ tiên cao quý của Falmer trước khi bị tàn sát bởi người Nord và bị Dwemer đầu độc (chỉ còn Knight-Paladin Gelebor).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Draugr",
+    "trans_100": "Draugr",
+    "trans_50": "Draugr",
+    "category": "Sinh vật / Xác sống",
+    "context_description": "Chiến binh Nord cổ đại từng thờ rồng, nay thành xác ướp bất tử canh giữ các hầm mộ cổ khắp Skyrim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dragon Priest",
+    "trans_100": "Tư Tế Rồng",
+    "trans_50": "Dragon Priest",
+    "category": "Sinh vật / Boss",
+    "context_description": "Các đại pháp sư xác sống đeo mặt nạ cổ ngữ, từng thay mặt loài rồng cai trị loài người thời cổ đại.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hagraven",
+    "trans_100": "Mụ Quạ Hagraven",
+    "trans_50": "Hagraven",
+    "category": "Sinh vật / Quái vật",
+    "context_description": "Phù thủy đánh đổi nhân tính để hòa làm một với loài quạ, sử dụng ma thuật máu tàn độc và liên minh với Forsworn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Briarheart",
+    "trans_100": "Chiến Binh Tim Gai",
+    "trans_50": "Briarheart",
+    "category": "Sinh vật / Phe phái",
+    "context_description": "Chiến binh tinh nhuệ của tộc Forsworn được Hagraven khoét tim thật thay bằng trái Briar Heart đầy ma lực.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Spriggan",
+    "trans_100": "Tinh Linh Rừng Spriggan",
+    "trans_50": "Spriggan",
+    "category": "Sinh vật / Quái vật",
+    "context_description": "Thần mộc bảo vệ thiên nhiên Skyrim, có thể điều khiển thú rừng và tái tạo sinh lực.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Atronach",
+    "trans_100": "Atronach",
+    "trans_50": "Atronach",
+    "category": "Sinh vật / Daedra",
+    "context_description": "Linh thể nguyên tố Daedra (Lửa, Băng, Sét) thường được pháp sư trường phái Triệu Hồi gọi ra từ Oblivion.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dremora",
+    "trans_100": "Dremora",
+    "trans_50": "Dremora",
+    "category": "Sinh vật / Daedra",
+    "context_description": "Chiến binh Daedra kiêu ngạo, mặc giáp đen gai góc, thường phục vụ Mehrunes Dagon hoặc các Hoàng Tử Daedra.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chaurus",
+    "trans_100": "Bọ Chaurus",
+    "trans_50": "Chaurus",
+    "category": "Sinh vật / Quái vật",
+    "context_description": "Loài côn trùng giáp cứng phun nọc độc sống cộng sinh với Falmer trong hang sâu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frostbite Spider",
+    "trans_100": "Nhện Giá Băng",
+    "trans_50": "Frostbite Spider",
+    "category": "Sinh vật / Quái vật",
+    "context_description": "Loài nhện khổng lồ phổ biến trong rừng và hầm ngục Skyrim, phun nọc độc từ xa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sabre Cat",
+    "trans_100": "Hổ Răng Kiếm",
+    "trans_50": "Sabre Cat",
+    "category": "Sinh vật / Dã thú",
+    "context_description": "Loài mãnh thú săn mồi tốc độ cao sống trên thảo nguyên và vùng núi tuyết Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Horker",
+    "trans_100": "Hải Mã Horker",
+    "trans_50": "Horker",
+    "category": "Sinh vật / Dã thú",
+    "context_description": "Loài hải mã ba ngà béo tròn sống dọc bờ biển băng giá phía bắc Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mudcrab",
+    "trans_100": "Cua Bùn",
+    "trans_50": "Mudcrab",
+    "category": "Sinh vật / Dã thú",
+    "context_description": "Loài cua đá ngụy trang dọc sông suối, kẻ thù sơ cấp quen thuộc của mọi lữ khách.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skeever",
+    "trans_100": "Chuột Skeever",
+    "trans_50": "Skeever",
+    "category": "Sinh vật / Dã thú",
+    "context_description": "Loài chuột khổng lồ mang mầm bệnh Ataxia sống trong cống ngầm và hang động.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Troll",
+    "trans_100": "Quỷ Khổng Lồ Troll",
+    "trans_50": "Troll",
+    "category": "Sinh vật / Quái vật",
+    "context_description": "Quái vật ba mắt có khả năng hồi máu cực nhanh, đặc biệt sợ lửa (gồm Frost Troll nổi tiếng trên đường lên High Hrothgar).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Giant",
+    "trans_100": "Người Khổng Lồ",
+    "trans_50": "Giant",
+    "category": "Sinh vật / Chủng tộc",
+    "context_description": "Chủng tộc chăn voi ma mút cao lớn lang thang trên thảo nguyên Skyrim, cực kỳ hung dữ khi bị xâm phạm lãnh thổ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mammoth",
+    "trans_100": "Voi Ma Mút",
+    "trans_50": "Mammoth",
+    "category": "Sinh vật / Dã thú",
+    "context_description": "Voi lông dài khổng lồ được Người Khổng Lồ chăn thả lấy sữa, phô mai và ngà.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vampire",
+    "trans_100": "Ma Cà Rồng",
+    "trans_50": "Vampire",
+    "category": "Sinh vật / Bệnh lý",
+    "context_description": "Sinh vật bất tử khát máu mang lời nguyền của Molag Bal, suy yếu dưới ánh mặt trời nhưng mạnh phép Ảo Giác và Băng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vampire Lord",
+    "trans_100": "Chúa Tể Ma Cà Rồng",
+    "trans_50": "Vampire Lord",
+    "category": "Biến hình / DLC Dawnguard",
+    "context_description": "Hình thái Ma Cà Rồng thuần huyết tối thượng của gia tộc Volkihar trong DLC Dawnguard.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Werewolf",
+    "trans_100": "Người Sói",
+    "trans_50": "Werewolf",
+    "category": "Biến hình / Sinh vật",
+    "context_description": "Chiến binh mang dòng máu thú (Beast Blood) của Hircine, đặc trưng của Vòng Tròn Nội Bộ (The Circle) trong The Companions.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lurker",
+    "trans_100": "Quái Thú Rình Rập",
+    "trans_50": "Lurker",
+    "category": "Sinh vật / DLC Dragonborn",
+    "context_description": "Quái vật khổng lồ từ cõi Apocrypha của Hermaeus Mora xuất hiện trên đảo Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Seeker",
+    "trans_100": "Kẻ Săn Tri Thức",
+    "trans_50": "Seeker",
+    "category": "Sinh vật / DLC Dragonborn",
+    "context_description": "Thực thể Daedra đầy xúc tu canh giữ thư viện vô tận Apocrypha của Hermaeus Mora.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Riekling",
+    "trans_100": "Riekling",
+    "trans_50": "Riekling",
+    "category": "Sinh vật / DLC Dragonborn",
+    "context_description": "Bộ tộc yêu tinh da xanh nhỏ con nhưng hiếu chiến sống trên đảo Solstheim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Whiterun",
+    "trans_100": "Whiterun",
+    "trans_50": "Whiterun",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thủ phủ trung tâm thương mại phồn thịnh nằm giữa thảo nguyên Skyrim, nơi tọa lạc Điện Bẫy Rồng (Dragonsreach) và đại sảnh Jorrvaskr (giữ nguyên tên riêng thủ phủ ở cả Dịch 100% và Dịch 50%).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Whiterun Hold",
+    "trans_100": "Lãnh Địa Whiterun",
+    "trans_50": "Whiterun Hold",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa trung tâm rộng lớn của Skyrim do Lãnh Chúa Balgruuf Vĩ Đại trị vì.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonsreach",
+    "trans_100": "Điện Bẫy Rồng",
+    "trans_50": "Dragonsreach",
+    "category": "Địa danh / Lâu đài",
+    "context_description": "Cung điện gỗ cổ kính trên đỉnh đồi Whiterun, tương truyền từng giam giữ rồng Numinex.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Jorrvaskr",
+    "trans_100": "Jorrvaskr",
+    "trans_50": "Jorrvaskr",
+    "category": "Địa danh / Đại sảnh",
+    "context_description": "Đại sảnh chiến binh xây từ thân tàu úp ngược của Ysgramor, đại bản doanh Hội Chiến Hữu tại Whiterun.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Skyforge",
+    "trans_100": "Lò Rèn Bầu Trời",
+    "trans_50": "Skyforge",
+    "category": "Địa danh / Di tích",
+    "context_description": "Lò rèn cổ hình đại bàng đá đặt cạnh Jorrvaskr do Eorlund Gray-Mane phụ trách, tạo ra thép Skyforge trứ danh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Bannered Mare",
+    "trans_100": "Quán Trọ Ngựa Đeo Cờ",
+    "trans_50": "The Bannered Mare",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ sầm uất nhất trung tâm Whiterun do bà chủ Hulda điều hành.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Solitude",
+    "trans_100": "Solitude",
+    "trans_50": "Solitude",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thủ đô chính thức của Skyrim và đại bản doanh Quân Đoàn Đế Chế, xây trên vòm đá khổng lồ vươn ra Biển Ma (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Haafingar",
+    "trans_100": "Haafingar",
+    "trans_50": "Haafingar",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa tây bắc Skyrim có thủ phủ là Solitude, do Jarl Elisif the Fair trị vì.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Blue Palace",
+    "trans_100": "Cung Điện Xanh",
+    "trans_50": "Blue Palace",
+    "category": "Địa danh / Lâu đài",
+    "context_description": "Cung điện của Jarl xứ Solitude, chứa cánh Pelagius bị nguyền rủa gắn với Sheogorath.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Castle Dour",
+    "trans_100": "Pháo Đài Dour",
+    "trans_50": "Castle Dour",
+    "category": "Địa danh / Pháo đài",
+    "context_description": "Pháo đài quân sự của Quân Đoàn Đế Chế tại Solitude, trụ sở của Tướng Tullius.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bards College",
+    "trans_100": "Học Viện Thi Sĩ",
+    "trans_50": "Bards College",
+    "category": "Địa danh / Tổ chức",
+    "context_description": "Ngôi trường đào tạo thi sĩ và lưu trữ sử thi cổ của người Nord tại Solitude.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Windhelm",
+    "trans_100": "Windhelm",
+    "trans_50": "Windhelm",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thành phố đá cổ nhất Skyrim do Ysgramor dựng nên, đại bản doanh Quân Stormcloak của Ulfric (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Eastmarch",
+    "trans_100": "Vùng Biên Đông",
+    "trans_50": "Eastmarch",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa núi lửa và đầm lầy suối nước nóng phía đông Skyrim, thủ phủ là Windhelm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Palace of the Kings",
+    "trans_100": "Cung Điện Các Vị Vua",
+    "trans_50": "Palace of the Kings",
+    "category": "Địa danh / Lâu đài",
+    "context_description": "Cung điện của Ulfric Stormcloak tại Windhelm, từng là nơi ở của các Đại Vương Skyrim cổ đại.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Gray Quarter",
+    "trans_100": "Khu Phố Xám",
+    "trans_50": "Gray Quarter",
+    "category": "Địa danh / Khu dân cư",
+    "context_description": "Khu ổ chuột tại Windhelm nơi người tị nạn Dunmer từ Morrowind bị dồn vào sinh sống.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Riften",
+    "trans_100": "Riften",
+    "trans_50": "Riften",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thành phố kênh rạch nổi tiếng với nghề cá, rượu mật ong Black-Briar và mạng lưới ngầm của Hội Đạo Chích (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Rift",
+    "trans_100": "Vùng Khe Nứt",
+    "trans_50": "The Rift",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa rừng bạch dương lá vàng đông nam Skyrim, thủ phủ là Riften.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Ratway",
+    "trans_100": "Đường Cống Chuột",
+    "trans_50": "The Ratway",
+    "category": "Địa danh / Hầm ngầm",
+    "context_description": "Mạng lưới cống ngầm tối tăm dưới lòng Riften dẫn tới quán rượu The Ragged Flagon và đại bản doanh Hội Đạo Chích.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Ragged Flagon",
+    "trans_100": "Quán Bình Rách",
+    "trans_50": "The Ragged Flagon",
+    "category": "Địa danh / Quán rượu",
+    "context_description": "Quán rượu ngầm của Hội Đạo Chích ẩn sâu trong The Ratway ở Riften.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Markarth",
+    "trans_100": "Markarth",
+    "trans_50": "Markarth",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thành phố đá cổ do người Dwemer khắc thẳng vào vách núi phía tây, giàu mỏ bạc và đầy rẫy âm mưu Forsworn (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Reach",
+    "trans_100": "Vùng Cao Nguyên Reach",
+    "trans_50": "The Reach",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa núi đá hiểm trở phía tây Skyrim, nơi người bản địa Forsworn nổi dậy đòi độc lập.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Understone Keep",
+    "trans_100": "Thành Đá Ngầm",
+    "trans_50": "Understone Keep",
+    "category": "Địa danh / Lâu đài",
+    "context_description": "Cung điện Dwemer cổ của Jarl Igmund tại Markarth.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Cidhna Mine",
+    "trans_100": "Hầm Mỏ Cidhna",
+    "trans_50": "Cidhna Mine",
+    "category": "Địa danh / Nhà tù",
+    "context_description": "Nhà tù khai thác bạc khét tiếng của gia tộc Silver-Blood tại Markarth, nơi giam giữ thủ lĩnh Forsworn Madanach.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Winterhold",
+    "trans_100": "Winterhold",
+    "trans_50": "Winterhold",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Cựu thủ phủ từng huy hoàng nhưng bị sụp xuống biển trong Vụ Đại Sụp Đổ, nay nổi tiếng nhờ Học Viện Winterhold (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Falkreath",
+    "trans_100": "Falkreath",
+    "trans_50": "Falkreath",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thị trấn rừng thông phía tây nam nổi tiếng với nghĩa trang anh hùng lớn nhất Skyrim (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Morthal",
+    "trans_100": "Morthal",
+    "trans_50": "Morthal",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thị trấn sương mù nằm giữa vùng đầm lầy Hjaalmarch, gắn liền nhiều câu chuyện huyền bí và ma cà rồng (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hjaalmarch",
+    "trans_100": "Hjaalmarch",
+    "trans_50": "Hjaalmarch",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa đầm lầy lạnh lẽo nằm giữa Solitude và Whiterun, thủ phủ là Morthal.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dawnstar",
+    "trans_100": "Dawnstar",
+    "trans_50": "Dawnstar",
+    "category": "Địa danh / Thủ phủ Hold",
+    "context_description": "Thị trấn cảng băng giá cực bắc ở vùng The Pale, nổi tiếng với mỏ sắt và lời nguyền ác mộng của Vaermina (giữ nguyên tên riêng thủ phủ).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Pale",
+    "trans_100": "Vùng Băng Trắng",
+    "trans_50": "The Pale",
+    "category": "Địa danh / Hold",
+    "context_description": "Lãnh địa tuyết trắng phía bắc Skyrim, thủ phủ là Dawnstar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Riverwood",
+    "trans_100": "Riverwood",
+    "trans_50": "Riverwood",
+    "category": "Địa danh / Làng",
+    "context_description": "Ngôi làng xưởng gỗ yên bình nằm bên sông White River, điểm dừng chân đầu tiên của người chơi sau khi thoát khỏi Helgen (giữ nguyên tên riêng làng biểu tượng).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Helgen",
+    "trans_100": "Helgen",
+    "trans_50": "Helgen",
+    "category": "Địa danh / Pháo đài",
+    "context_description": "Thị trấn pháo đài biên giới phía nam nơi mở màn trò chơi và bị Hắc Long Alduin thiêu rụi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ivarstead",
+    "trans_100": "Ivarstead",
+    "trans_50": "Ivarstead",
+    "category": "Địa danh / Làng",
+    "context_description": "Ngôi làng dưới chân núi Throat of the World, điểm khởi hành của 7.000 bậc thang lên High Hrothgar.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Rorikstead",
+    "trans_100": "Rorikstead",
+    "trans_50": "Rorikstead",
+    "category": "Địa danh / Làng",
+    "context_description": "Ngôi làng nông nghiệp trù phú kỳ lạ ở phía tây Whiterun, quê hương của Lokir.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dragon Bridge",
+    "trans_100": "Cầu Rồng",
+    "trans_50": "Dragon Bridge",
+    "category": "Địa danh / Làng",
+    "context_description": "Ngôi làng có cây cầu đá điêu khắc đầu rồng cổ bắc qua sông Karth gần Solitude.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "High Hrothgar",
+    "trans_100": "Đỉnh Cao Hrothgar",
+    "trans_50": "High Hrothgar",
+    "category": "Địa danh / Tu viện",
+    "context_description": "Tu viện cổ kính của Các Bậc Râu Xám nằm ở lưng chừng ngọn núi cao nhất Tamriel, vượt qua 7.000 bậc đá.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Throat of the World",
+    "trans_100": "Yết Hầu Thế Giới",
+    "trans_50": "Throat of the World",
+    "category": "Địa danh / Đỉnh núi",
+    "context_description": "Ngọn núi cao nhất Tamriel nằm giữa Skyrim, nơi rồng Paarthurnax thiền định trên đỉnh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bleak Falls Barrow",
+    "trans_100": "Mộ Thác Hoang",
+    "trans_50": "Bleak Falls Barrow",
+    "category": "Địa danh / Hầm mộ",
+    "context_description": "Hầm mộ cổ của người Nord nhìn xuống Riverwood, nơi cất giữ Móng Vuốt Vàng và Phiến Đá Rồng (Dragonstone).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blackreach",
+    "trans_100": "Vực Đen Blackreach",
+    "trans_50": "Blackreach",
+    "category": "Địa danh / Hang ngầm",
+    "context_description": "Hang động ngầm khổng lồ phát sáng bởi nấm huỳnh quang và tinh thể dưới lòng đất Skyrim, chứa di tích Dwemer và Crimson Nirnroot.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Labyrinthian",
+    "trans_100": "Thành Mê Cung",
+    "trans_50": "Labyrinthian",
+    "category": "Địa danh / Di tích",
+    "context_description": "Tàn tích thủ đô cổ Bromjunaar của giáo phái Rồng, nơi cất giữ Quyền Trượng Magnus trong chuỗi nhiệm vụ Học Viện.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sky Haven Temple",
+    "trans_100": "Đền Bến Trời",
+    "trans_50": "Sky Haven Temple",
+    "category": "Địa danh / Di tích",
+    "context_description": "Ngôi đền cổ của tổ chức Akaviri/Blades ẩn trong Karthspire, nơi đặt Bức Tường Alduin (Alduin's Wall).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Alduin's Wall",
+    "trans_100": "Bức Tường Alduin",
+    "trans_50": "Alduin's Wall",
+    "category": "Di tích / Cốt truyện",
+    "context_description": "Bức phù điêu tiên tri khổng lồ trong Sky Haven Temple ghi lại lời sấm về sự trở lại của Alduin và Long Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skuldafn",
+    "trans_100": "Skuldafn",
+    "trans_50": "Skuldafn",
+    "category": "Địa danh / Di tích",
+    "context_description": "Ngôi đền trên đỉnh núi tuyết chỉ có thể tới bằng đường bay trên lưng rồng, chứa cánh cổng dẫn thẳng tới Sovngarde.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sea of Ghosts",
+    "trans_100": "Biển Ma",
+    "trans_50": "Sea of Ghosts",
+    "category": "Địa danh / Biển",
+    "context_description": "Vùng biển băng giá đầy đá ngầm và xác tàu đắm phía bắc Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fort Dawnguard",
+    "trans_100": "Pháo Đài Vệ Bình Minh",
+    "trans_50": "Fort Dawnguard",
+    "category": "Địa danh / DLC Dawnguard",
+    "context_description": "Pháo đài cũ kỹ trong hẻm núi Dayspring Canyon được Isran tái thiết làm căn cứ săn Ma Cà Rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Castle Volkihar",
+    "trans_100": "Lâu Đài Volkihar",
+    "trans_50": "Castle Volkihar",
+    "category": "Địa danh / DLC Dawnguard",
+    "context_description": "Lâu đài Gothic âm u trên đảo đá phía tây bắc Skyrim, sào huyệt dòng tộc Ma Cà Rồng Volkihar của Lãnh chúa Harkon.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Soul Cairn",
+    "trans_100": "Nghĩa Địa Linh Hồn",
+    "trans_50": "Soul Cairn",
+    "category": "Địa danh / Cõi Oblivion",
+    "context_description": "Cõi Oblivion hoang tàn do Ideal Masters cai quản, nơi linh hồn bị giam trong Đá Linh Hồn Đen bị đày đọa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Forgotten Vale",
+    "trans_100": "Thung Lũng Bị Lãng Quên",
+    "trans_50": "Forgotten Vale",
+    "category": "Địa danh / DLC Dawnguard",
+    "context_description": "Thung lũng băng giá biệt lập lưu giữ Đền Thờ Auri-El và di sản cuối cùng của Tiên Tuyết.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Solstheim",
+    "trans_100": "Đảo Solstheim",
+    "trans_50": "Solstheim",
+    "category": "Địa danh / DLC Dragonborn",
+    "context_description": "Hòn đảo phủ tro núi lửa và tuyết phía đông bắc Skyrim, thuộc lãnh thổ Morrowind và là bối cảnh chính của DLC Dragonborn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Raven Rock",
+    "trans_100": "Thành Đá Quạ",
+    "trans_50": "Raven Rock",
+    "category": "Địa danh / DLC Dragonborn",
+    "context_description": "Thị trấn cảng khai thác mỏ của Nhà Redoran trên bờ nam đảo Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tel Mithryn",
+    "trans_100": "Tháp Nấm Tel Mithryn",
+    "trans_50": "Tel Mithryn",
+    "category": "Địa danh / DLC Dragonborn",
+    "context_description": "Khu định cư bằng nấm khổng lồ mọc bằng ma thuật của pháp sư Neloth thuộc Nhà Telvanni trên Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skaal Village",
+    "trans_100": "Làng Skaal",
+    "trans_50": "Skaal Village",
+    "category": "Địa danh / DLC Dragonborn",
+    "context_description": "Ngôi làng của bộ tộc Nord cổ xưa sống hòa hợp với thiên nhiên và tôn thờ Đấng Tạo Hóa (All-Maker) trên Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Apocrypha",
+    "trans_100": "Cõi Apocrypha",
+    "trans_50": "Apocrypha",
+    "category": "Địa danh / Cõi Oblivion",
+    "context_description": "Thư viện vô tận chìm trong biển mực xanh đen — lãnh địa của Hoàng Tử Daedra Hermaeus Mora.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Imperial Legion",
+    "trans_100": "Quân Đoàn Đế Chế",
+    "trans_50": "Imperial Legion",
+    "category": "Phe phái / Quân đội",
+    "context_description": "Đạo quân chính quy của Đế Chế Tamriel đóng tại Skyrim dưới quyền Tướng Tullius nhằm dẹp loạn Stormcloaks.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stormcloaks",
+    "trans_100": "Quân Stormcloak",
+    "trans_50": "Stormcloaks",
+    "category": "Phe phái / Quân đội",
+    "context_description": "Nghĩa quân nổi dậy của người Nord do Lãnh chúa Ulfric Stormcloak lãnh đạo, đấu tranh đòi độc lập cho Skyrim và tự do thờ thần Talos (giữ họ Stormcloak khớp với tên thủ lĩnh Ulfric Stormcloak).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Companions",
+    "trans_100": "Hội Chiến Hữu",
+    "trans_50": "The Companions",
+    "category": "Phe phái / Chiến binh",
+    "context_description": "Hội chiến binh đánh thuê danh dự lâu đời nhất Skyrim đóng tại Jorrvaskr (Whiterun), mang bí mật dòng máu Người Sói ở tầng nội bộ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Circle",
+    "trans_100": "Vòng Tròn Nội Bộ",
+    "trans_50": "The Circle",
+    "category": "Phe phái / Hội Chiến Hữu",
+    "context_description": "Nhóm lãnh đạo tinh hoa gồm các chiến binh Người Sói bên trong Hội Chiến Hữu (Kodlak, Skjor, Aela, Farkas, Vilkas).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Silver Hand",
+    "trans_100": "Bàn Tay Bạc",
+    "trans_50": "Silver Hand",
+    "category": "Phe phái / Kẻ địch",
+    "context_description": "Nhóm thợ săn người sói tàn nhẫn dùng vũ khí bạc, kẻ thù truyền kiếp của Hội Chiến Hữu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "College of Winterhold",
+    "trans_100": "Học Viện Winterhold",
+    "trans_50": "College of Winterhold",
+    "category": "Phe phái / Ma pháp",
+    "context_description": "Trung tâm nghiên cứu ma pháp lớn nhất Skyrim nằm trên mỏm đá treo trên Biển Ma.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Thieves Guild",
+    "trans_100": "Hội Đạo Chích",
+    "trans_50": "Thieves Guild",
+    "category": "Phe phái / Ngầm",
+    "context_description": "Tổ chức trộm cắp, buôn lậu và bảo kê ẩn dưới cống ngầm Riften, chịu ảnh hưởng của gia tộc Black-Briar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Nightingales",
+    "trans_100": "Hội Chim Họa Mi Đêm",
+    "trans_50": "Nightingales",
+    "category": "Phe phái / Ngầm",
+    "context_description": "Bộ ba tinh nhuệ bí mật của Hội Đạo Chích lập giao ước bảo vệ đền thờ của Hoàng Tử Daedra Nocturnal.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dark Brotherhood",
+    "trans_100": "Hội Anh Em Bóng Tối",
+    "trans_50": "Dark Brotherhood",
+    "category": "Phe phái / Sát thủ",
+    "context_description": "Giáo phái sát thủ máu lạnh tôn thờ Sithis và Night Mother, thực hiện các hợp đồng giết người từ Nghi Lễ Đen.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Penitus Oculatus",
+    "trans_100": "Vệ Đội Penitus Oculatus",
+    "trans_50": "Penitus Oculatus",
+    "category": "Phe phái / Đế Chế",
+    "context_description": "Lực lượng cận vệ và tình báo mật bảo vệ Hoàng Đế Tamriel, thay thế tổ chức The Blades sau Đại Chiến.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Blades",
+    "trans_100": "Hội Lưỡi Kiếm",
+    "trans_50": "The Blades",
+    "category": "Phe phái / Cổ xưa",
+    "context_description": "Tổ chức săn rồng cổ xưa gốc Akaviri từng làm cận vệ Hoàng Đế, nay bị Thalmor truy sát chỉ còn Delphine và Esbern.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Greybeards",
+    "trans_100": "Các Bậc Râu Xám",
+    "trans_50": "Greybeards",
+    "category": "Phe phái / Tu sĩ",
+    "context_description": "Các bậc thầy ẩn tu của Đạo Tiếng Nói sống trên High Hrothgar, hướng dẫn Long Nhân làm chủ Thu'um.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Thalmor",
+    "trans_100": "Thalmor",
+    "trans_50": "Thalmor",
+    "category": "Phe phái / Chính trị",
+    "context_description": "Cơ quan cầm quyền cực đoan của Liên Minh Aldmeri gồm tộc Altmer, cử mật vụ đi truy lùng người thờ Talos khắp Skyrim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Aldmeri Dominion",
+    "trans_100": "Liên Minh Aldmeri",
+    "trans_50": "Aldmeri Dominion",
+    "category": "Phe phái / Đế quốc",
+    "context_description": "Siêu cường của các tộc Tiên (Summerset Isles, Valenwood, Elsweyr) đối đầu trực diện với Đế Chế Tamriel.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Forsworn",
+    "trans_100": "Tộc Forsworn",
+    "trans_50": "Forsworn",
+    "category": "Phe phái / Nổi dậy",
+    "context_description": "Người bản địa vùng The Reach bị đánh đuổi khỏi Markarth, sống hoang dã theo phép cổ của Hagraven và chiến đấu chống người Nord.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vigilants of Stendarr",
+    "trans_100": "Hội Cảnh Giác Stendarr",
+    "trans_50": "Vigilants of Stendarr",
+    "category": "Phe phái / Tôn giáo",
+    "context_description": "Các hiệp sĩ tu sĩ đi tuần khắp Skyrim để thanh trừng Daedra, Ma Cà Rồng và Người Sói nhân danh thần Stendarr.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dawnguard",
+    "trans_100": "Hội Vệ Bình Minh",
+    "trans_50": "Dawnguard",
+    "category": "Phe phái / DLC Dawnguard",
+    "context_description": "Tổ chức thợ săn Ma Cà Rồng tái lập bởi Isran để đối phó mối đe dọa từ gia tộc Volkihar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Volkihar Clan",
+    "trans_100": "Gia Tộc Volkihar",
+    "trans_50": "Volkihar Clan",
+    "category": "Phe phái / DLC Dawnguard",
+    "context_description": "Dòng tộc Ma Cà Rồng thuần huyết cổ xưa do Lãnh chúa Harkon đứng đầu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Psijic Order",
+    "trans_100": "Hội Tu Sĩ Psijic",
+    "trans_50": "Psijic Order",
+    "category": "Phe phái / Ma pháp",
+    "context_description": "Hội pháp sư tiên cổ đại ẩn cư trên đảo Artaeum, can thiệp vào sự kiện Con Mắt Magnus tại Học Viện Winterhold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Morag Tong",
+    "trans_100": "Hội Sát Thủ Morag Tong",
+    "trans_50": "Morag Tong",
+    "category": "Phe phái / Lore",
+    "context_description": "Tổ chức sát thủ hợp pháp cổ xưa của Morrowind tôn thờ Mephala, đối thủ truyền kiếp của Hội Anh Em Bóng Tối.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "East Empire Company",
+    "trans_100": "Công Ty Đông Đế Chế",
+    "trans_50": "East Empire Company",
+    "category": "Phe phái / Kinh tế",
+    "context_description": "Công ty thương mại độc quyền do Đế Chế bảo trợ, kiểm soát các tuyến tàu biển lớn tại Solitude, Windhelm và Raven Rock.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Synod",
+    "trans_100": "Hội Đồng Synod",
+    "trans_50": "Synod",
+    "category": "Phe phái / Ma pháp",
+    "context_description": "Tổ chức pháp sư chính trị có trụ sở ở Cyrodiil, chuyên thu gom cổ vật ma pháp và cạnh tranh với Học Viện Winterhold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "House Redoran",
+    "trans_100": "Gia Tộc Redoran",
+    "trans_50": "House Redoran",
+    "category": "Phe phái / DLC Dragonborn",
+    "context_description": "Đại gia tộc chiến binh danh dự của người Dunmer, hiện quản lý thị trấn Raven Rock trên Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "House Telvanni",
+    "trans_100": "Gia Tộc Telvanni",
+    "trans_50": "House Telvanni",
+    "category": "Phe phái / DLC Dragonborn",
+    "context_description": "Đại gia tộc pháp sư lập dị và cực đoan của người Dunmer, tiêu biểu là Đại pháp sư Neloth.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skaal",
+    "trans_100": "Bộ Tộc Skaal",
+    "trans_50": "Skaal",
+    "category": "Phe phái / DLC Dragonborn",
+    "context_description": "Bộ tộc Nord cổ xưa trên đảo Solstheim tôn thờ Đấng Tạo Hóa (All-Maker).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Cult of Miraak",
+    "trans_100": "Giáo Phái Miraak",
+    "trans_50": "Cult of Miraak",
+    "category": "Phe phái / DLC Dragonborn",
+    "context_description": "Những tín đồ đeo mặt nạ của Long Nhân đầu tiên Miraak, tìm cách sát hại người chơi vì cho rằng là 'Long Nhân giả mạo'.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mythic Dawn",
+    "trans_100": "Bình Minh Huyền Bí",
+    "trans_50": "Mythic Dawn",
+    "category": "Phe phái / Lịch sử",
+    "context_description": "Tà giáo tôn thờ Mehrunes Dagon từng gây ra Thảm họa Oblivion; Silus Vesuius mở bảo tàng về họ ở Dawnstar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Aedra",
+    "trans_100": "Aedra",
+    "trans_50": "Aedra",
+    "category": "Thần thoại / Vũ trụ",
+    "context_description": "Các vị thần tổ tiên đã hy sinh một phần sức mạnh để kiến tạo nên thế giới người phàm Mundus.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Daedra",
+    "trans_100": "Daedra",
+    "trans_50": "Daedra",
+    "category": "Thần thoại / Vũ trụ",
+    "context_description": "Các thực thể thần thánh và ác ma đến từ cõi Oblivion không tham gia sáng thế Mundus.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nine Divines",
+    "trans_100": "Cửu Thần",
+    "trans_50": "Nine Divines",
+    "category": "Tôn giáo / Thần thoại",
+    "context_description": "Chín vị thần chính của Đế Chế (Akatosh, Arkay, Dibella, Julianos, Kynareth, Mara, Stendarr, Talos, Zenithar); bị Thalmor ép hạ xuống Bát Thần (Eight Divines).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Eight Divines",
+    "trans_100": "Bát Thần",
+    "trans_50": "Eight Divines",
+    "category": "Tôn giáo / Chính trị",
+    "context_description": "Tám vị thần được phép thờ công khai sau Hiệp ước White-Gold Concordat (gạt bỏ Talos).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Akatosh",
+    "trans_100": "Akatosh",
+    "trans_50": "Akatosh",
+    "category": "Thần linh / Aedra",
+    "context_description": "Thần Rồng Thời Gian, đấng đứng đầu Cửu Thần, cha đẻ của loài Rồng và người ban dòng máu Long Nhân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arkay",
+    "trans_100": "Arkay",
+    "trans_50": "Arkay",
+    "category": "Thần linh / Aedra",
+    "context_description": "Thần Sinh Tử và vòng luân hồi, bảo hộ linh hồn người khuất khỏi thuật chiêu hồn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Dibella",
+    "trans_100": "Dibella",
+    "trans_50": "Dibella",
+    "category": "Thần linh / Aedra",
+    "context_description": "Nữ thần Sắc Đẹp, Nghệ Thuật và Tình Ái, có đền thờ chính tại Markarth.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Julianos",
+    "trans_100": "Julianos",
+    "trans_50": "Julianos",
+    "category": "Thần linh / Aedra",
+    "context_description": "Thần Trí Tuệ, Logic, Ma Pháp và Pháp Luật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kynareth",
+    "trans_100": "Kynareth",
+    "trans_50": "Kynareth",
+    "category": "Thần linh / Aedra",
+    "context_description": "Nữ thần Bầu Trời, Gió và Thiên Nhiên (người Nord gọi là Kyne), đấng đã ban nghệ thuật Thu'um cho nhân loại.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mara",
+    "trans_100": "Mara",
+    "trans_50": "Mara",
+    "category": "Thần linh / Aedra",
+    "context_description": "Nữ thần Tình Yêu, Lòng Nhân Ái và Hôn Nhân, có đền thờ lớn tại Riften.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Stendarr",
+    "trans_100": "Stendarr",
+    "trans_50": "Stendarr",
+    "category": "Thần linh / Aedra",
+    "context_description": "Thần Lòng Thương Xót và Chính Nghĩa, vị thần bảo hộ của Hội Cảnh Giác Stendarr.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Talos",
+    "trans_100": "Talos",
+    "trans_50": "Talos",
+    "category": "Thần linh / Aedra",
+    "context_description": "Vị thần thứ 9 — Hoàng Đế sáng lập Tiber Septim phi thăng thành thần, bị Thalmor cấm thờ khiến người Nord phẫn nộ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Zenithar",
+    "trans_100": "Zenithar",
+    "trans_50": "Zenithar",
+    "category": "Thần linh / Aedra",
+    "context_description": "Thần Lao Động, Thương Mại và Thủ Công.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shor",
+    "trans_100": "Shor",
+    "trans_50": "Shor",
+    "category": "Thần linh / Nord",
+    "context_description": "Tên gọi của người Nord dành cho Lorkhan — vị thần sáng lập Sovngarde và bảo trợ loài người.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Auri-El",
+    "trans_100": "Auri-El",
+    "trans_50": "Auri-El",
+    "category": "Thần linh / Tiên",
+    "context_description": "Hóa thân của Thần Thời Gian Akatosh trong tín ngưỡng các tộc Tiên, đặc biệt gắn với Cung Auri-El trong DLC Dawnguard.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Daedric Prince",
+    "trans_100": "Hoàng Tử Daedra",
+    "trans_50": "Daedric Prince",
+    "category": "Thần thoại / Daedra",
+    "context_description": "Một trong 17 thực thể tối cao bất tử thống trị các cõi riêng trong Oblivion (danh hiệu dùng chung không phân biệt giới tính).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Azura",
+    "trans_100": "Azura",
+    "trans_50": "Azura",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Bình Minh và Hoàng Hôn, chủ nhân cổ vật Ngôi Sao Azura (Azura's Star).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Boethiah",
+    "trans_100": "Boethiah",
+    "trans_50": "Boethiah",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Lừa Dối, Âm Mưu và Phản Bội, chủ nhân Giáp Lưới Bóng Đêm (Ebony Mail).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Clavicus Vile",
+    "trans_100": "Clavicus Vile",
+    "trans_50": "Clavicus Vile",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Những Giao Ước Quỷ Quyệt và Điều Ước Bẫy Rập, đồng hành cùng chú chó Barbas.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hermaeus Mora",
+    "trans_100": "Hermaeus Mora",
+    "trans_50": "Hermaeus Mora",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Tri Thức Cấm Kỵ và Định Mệnh, chủ nhân cõi Apocrypha, Oghma Infinium và các Cuốn Sách Đen.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hircine",
+    "trans_100": "Hircine",
+    "trans_50": "Hircine",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Cuộc Đi Săn và Cha Đẻ của Người Sói, cai quản cõi Hunting Grounds.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Jyggalag",
+    "trans_100": "Jyggalag",
+    "trans_50": "Jyggalag",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Trật Tự Tuyệt Đối, bản thể cổ xưa từng bị nguyền thành Sheogorath.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Malacath",
+    "trans_100": "Malacath",
+    "trans_50": "Malacath",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Kẻ Bị Ruồng Bỏ và Lời Thề Máu, vị thần bảo hộ của người Orc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mehrunes Dagon",
+    "trans_100": "Mehrunes Dagon",
+    "trans_50": "Mehrunes Dagon",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Hủy Diệt, Đổi Thay và Tham Vọng, chủ nhân Dao Găm Mehrunes' Razor.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mephala",
+    "trans_100": "Mephala",
+    "trans_50": "Mephala",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Bí Mật, Lừa Lọc và Ám Sát (Kẻ Dệt Lưới), chủ nhân thanh Ebony Blade ẩn tại Dragonsreach.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Meridia",
+    "trans_100": "Meridia",
+    "trans_50": "Meridia",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Ánh Sáng và Sinh Lực, căm ghét tuyệt đối xác sống, chủ nhân kiếm Dawnbreaker.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Molag Bal",
+    "trans_100": "Molag Bal",
+    "trans_50": "Molag Bal",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Thống Trị và Nô Dịch Linh Hồn, kẻ sáng tạo ra loài Ma Cà Rồng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Namira",
+    "trans_100": "Namira",
+    "trans_50": "Namira",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Bóng Tối Cổ Xưa, Sự Mục Rữa và Tục Ăn Thịt Người.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nocturnal",
+    "trans_100": "Nocturnal",
+    "trans_50": "Nocturnal",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Màn Đêm, Bóng Tối và Vận May, nữ thần bảo trợ bí mật của Hội Đạo Chích.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Peryite",
+    "trans_100": "Peryite",
+    "trans_50": "Peryite",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Dịch Bệnh và Trật Tự Tự Nhiên, chủ nhân chiếc khiên Spellbreaker.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sanguine",
+    "trans_100": "Sanguine",
+    "trans_50": "Sanguine",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Tiệc Tùng, Khoái Lạc và Trác Táng, chủ nhân gậy Sanguine Rose.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sheogorath",
+    "trans_100": "Sheogorath",
+    "trans_50": "Sheogorath",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Sự Điên Loạn, lập dị khó lường, chủ nhân quyền trượng Wabbajack.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vaermina",
+    "trans_100": "Vaermina",
+    "trans_50": "Vaermina",
+    "category": "Hoàng Tử Daedra",
+    "context_description": "Hoàng Tử Daedra của Giấc Mơ và Ác Mộng, chủ nhân gậy Skull of Corruption.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Health",
+    "trans_100": "Máu",
+    "trans_50": "Health",
+    "category": "Chỉ số / Gameplay",
+    "context_description": "Thanh sinh lực của nhân vật; tụt về 0 sẽ tử vong.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Magicka",
+    "trans_100": "Pháp Lực",
+    "trans_50": "Magicka",
+    "category": "Chỉ số / Gameplay",
+    "context_description": "Năng lượng phép thuật dùng để thi triển các câu thần chú.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stamina",
+    "trans_100": "Thể Lực",
+    "trans_50": "Stamina",
+    "category": "Chỉ số / Gameplay",
+    "context_description": "Sức bền dùng để chạy nước rút, đánh đòn mạnh (Power Attack), bắn cung nín thở và tăng tải trọng mang vác.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Carry Weight",
+    "trans_100": "Tải Trọng",
+    "trans_50": "Carry Weight",
+    "category": "Chỉ số / Gameplay",
+    "context_description": "Khối lượng tối đa nhân vật mang được trước khi bị quá tải đi chậm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Armor Rating",
+    "trans_100": "Chỉ Số Giáp",
+    "trans_50": "Armor Rating",
+    "category": "Chỉ số / Gameplay",
+    "context_description": "Khả năng giảm sát thương vật lý của bộ giáp đang mặc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bounty",
+    "trans_100": "Tiền Truy Nã",
+    "trans_50": "Bounty",
+    "category": "Chỉ số / Gameplay",
+    "context_description": "Số tiền phạt truy nã tại một Hold khi người chơi phạm tội trước mặt nhân chứng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Perk",
+    "trans_100": "Tài Năng",
+    "trans_50": "Perk",
+    "category": "Gameplay / Kỹ năng",
+    "context_description": "Năng lực chuyên biệt mở khóa trong 18 chòm sao kỹ năng mỗi khi lên cấp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Standing Stone",
+    "trans_100": "Tượng Đá Cổ",
+    "trans_50": "Standing Stone",
+    "category": "Gameplay / Thế giới",
+    "context_description": "13 cột đá cổ khắc chòm sao khắp Skyrim ban phước tăng tốc luyện kỹ năng hoặc năng lực đặc biệt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "One-Handed",
+    "trans_100": "Vũ Khí Một Tay",
+    "trans_50": "One-Handed",
+    "category": "Kỹ năng / Chiến đấu",
+    "context_description": "Kỹ năng dùng kiếm, rìu chiến, chùy và dao găm một tay.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Two-Handed",
+    "trans_100": "Vũ Khí Hai Tay",
+    "trans_50": "Two-Handed",
+    "category": "Kỹ năng / Chiến đấu",
+    "context_description": "Kỹ năng dùng đại kiếm, đại rìu và búa chiến hai tay.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Archery",
+    "trans_100": "Cung Thuật",
+    "trans_50": "Archery",
+    "category": "Kỹ năng / Chiến đấu",
+    "context_description": "Kỹ năng bắn cung và nỏ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Block",
+    "trans_100": "Chắn Đòn",
+    "trans_50": "Block",
+    "category": "Kỹ năng / Chiến đấu",
+    "context_description": "Kỹ năng đỡ đòn bằng khiên hoặc vũ khí và húc khiên làm choáng đối thủ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Heavy Armor",
+    "trans_100": "Giáp Nặng",
+    "trans_50": "Heavy Armor",
+    "category": "Kỹ năng / Chiến đấu",
+    "context_description": "Kỹ năng mặc giáp kim loại nặng (Sắt, Thép, Dwemer, Ebony, Daedra, Xương Rồng).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Light Armor",
+    "trans_100": "Giáp Nhẹ",
+    "trans_50": "Light Armor",
+    "category": "Kỹ năng / Đạo chích",
+    "context_description": "Kỹ năng mặc giáp nhẹ linh hoạt (Da, Tiên, Thủy Tinh, Vảy Rồng).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Smithing",
+    "trans_100": "Rèn Đúc",
+    "trans_50": "Smithing",
+    "category": "Kỹ năng / Chế tạo",
+    "context_description": "Kỹ năng chế tạo và cường hóa vũ khí, giáp trụ tại lò rèn và đá mài.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sneak",
+    "trans_100": "Ẩn Thân",
+    "trans_50": "Sneak",
+    "category": "Kỹ năng / Đạo chích",
+    "context_description": "Kỹ năng di chuyển lặng lẽ, tránh bị phát hiện và tung đòn đánh lén chí mạng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lockpicking",
+    "trans_100": "Mở Khóa",
+    "trans_50": "Lockpicking",
+    "category": "Kỹ năng / Đạo chích",
+    "context_description": "Kỹ năng dùng que cạy khóa (Lockpick) mở rương và cửa khóa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Pickpocket",
+    "trans_100": "Móc Túi",
+    "trans_50": "Pickpocket",
+    "category": "Kỹ năng / Đạo chích",
+    "context_description": "Kỹ năng lấy trộm vật phẩm trên người NPC hoặc nhét độc vào túi họ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Speech",
+    "trans_100": "Tài Ăn Nói",
+    "trans_50": "Speech",
+    "category": "Kỹ năng / Đạo chích",
+    "context_description": "Kỹ năng mặc cả giá mua bán, thuyết phục, hối lộ và đe dọa trong hội thoại.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Alchemy",
+    "trans_100": "Giả Kim",
+    "trans_50": "Alchemy",
+    "category": "Kỹ năng / Chế tạo",
+    "context_description": "Kỹ năng pha chế dược liệu, thuốc hồi phục và độc dược từ nguyên liệu thiên nhiên.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Enchanting",
+    "trans_100": "Phù Phép",
+    "trans_50": "Enchanting",
+    "category": "Kỹ năng / Chế tạo",
+    "context_description": "Kỹ năng dùng Đá Linh Hồn gắn hiệu ứng phép thuật vĩnh viễn lên vũ khí và giáp trụ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Destruction",
+    "trans_100": "Hủy Diệt",
+    "trans_50": "Destruction",
+    "category": "Kỹ năng / Ma pháp",
+    "context_description": "Trường phái phép tấn công nguyên tố Lửa, Băng và Sét.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Restoration",
+    "trans_100": "Phục Hồi",
+    "trans_50": "Restoration",
+    "category": "Kỹ năng / Ma pháp",
+    "context_description": "Trường phái phép chữa thương, tạo khiên phép (Ward) và xua đuổi xác sống.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Alteration",
+    "trans_100": "Biến Hóa",
+    "trans_50": "Alteration",
+    "category": "Kỹ năng / Ma pháp",
+    "context_description": "Trường phái phép biến đổi quy luật vật lý: tăng giáp da, chiếu sáng, thở dưới nước, làm tê liệt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Conjuration",
+    "trans_100": "Triệu Hồi",
+    "trans_50": "Conjuration",
+    "category": "Kỹ năng / Ma pháp",
+    "context_description": "Trường phái phép gọi Atronach/Daedra từ Oblivion, tạo vũ khí linh hồn và điều khiển xác sống.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Illusion",
+    "trans_100": "Ảo Giác",
+    "trans_50": "Illusion",
+    "category": "Kỹ năng / Ma pháp",
+    "context_description": "Trường phái phép thao túng tâm trí (gây sợ hãi, điên loạn, bình tĩnh) và tàng hình.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fus Ro Dah",
+    "trans_100": "Fus Ro Dah",
+    "trans_50": "Fus Ro Dah",
+    "category": "Cổ ngữ Rồng / Thu'um",
+    "context_description": "Ba từ cổ ngữ Rồng (Force - Balance - Push) của Tiếng Thét Unrelenting Force; tuyệt đối giữ nguyên phát âm Dovahzul.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Unrelenting Force",
+    "trans_100": "Cuồng Lực Bất Khuất",
+    "trans_50": "Unrelenting Force",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét kinh điển (Fus Ro Dah) tạo sóng xung kích hất văng kẻ địch và vật thể.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Whirlwind Sprint",
+    "trans_100": "Lướt Gió Lốc",
+    "trans_50": "Whirlwind Sprint",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Wuld Nah Kest) giúp Long Nhân lao vọt về phía trước trong chớp mắt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wuld Nah Kest",
+    "trans_100": "Wuld Nah Kest",
+    "trans_50": "Wuld Nah Kest",
+    "category": "Cổ ngữ Rồng / Thu'um",
+    "context_description": "Ba từ cổ ngữ của Tiếng Thét Whirlwind Sprint (Whirlwind - Fury - Tempest).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fire Breath",
+    "trans_100": "Hơi Thở Lửa",
+    "trans_50": "Fire Breath",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Yol Toor Shul) phun ra luồng lửa rồng thiêu đốt kẻ thù phía trước.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Yol Toor Shul",
+    "trans_100": "Yol Toor Shul",
+    "trans_50": "Yol Toor Shul",
+    "category": "Cổ ngữ Rồng / Thu'um",
+    "context_description": "Ba từ cổ ngữ của Tiếng Thét Fire Breath (Fire - Inferno - Sun).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Frost Breath",
+    "trans_100": "Hơi Thở Băng",
+    "trans_50": "Frost Breath",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Fo Krah Diin) thổi luồng băng giá làm chậm và đóng băng kẻ thù.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Become Ethereal",
+    "trans_100": "Hóa Hư Ảo",
+    "trans_50": "Become Ethereal",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Feim Zii Gron) đưa cơ thể sang trạng thái vô hình miễn nhiễm mọi sát thương trong thời gian ngắn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Clear Skies",
+    "trans_100": "Quét Tan Bầu Trời",
+    "trans_50": "Clear Skies",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Lok Vah Koor) do Các Bậc Râu Xám truyền dạy để xua tan bão tuyết và sương mù trên đường lên đỉnh núi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonrend",
+    "trans_100": "Xé Rồng",
+    "trans_50": "Dragonrend",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét do loài người cổ đại tạo ra (Joor Zah Frul — Phàm Tục, Hữu Hạn, Thoáng Qua) ép rồng bất tử phải hạ cánh xuống đất.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Joor Zah Frul",
+    "trans_100": "Joor Zah Frul",
+    "trans_50": "Joor Zah Frul",
+    "category": "Cổ ngữ Rồng / Thu'um",
+    "context_description": "Ba từ cổ ngữ của Tiếng Thét Dragonrend (Mortal - Finite - Temporary).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Call Dragon",
+    "trans_100": "Triệu Hồi Rồng",
+    "trans_50": "Call Dragon",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét gọi thẳng tên rồng Odahviing (Od Ah Viing) bay tới trợ chiến.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Call of Valor",
+    "trans_100": "Gọi Hồn Anh Hùng",
+    "trans_50": "Call of Valor",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Hun Kaal Zoor) triệu hồi chiến binh cổ đại từ Sovngarde xuống sát cánh chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Slow Time",
+    "trans_100": "Ngưng Đọng Thời Gian",
+    "trans_50": "Slow Time",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Tiid Klo Ul) làm chậm dòng chảy thời gian xung quanh Long Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Storm Call",
+    "trans_100": "Triệu Gọi Bão Tố",
+    "trans_50": "Storm Call",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Strun Bah Qo) gọi mây giông giáng sét xuống mọi mục tiêu xung quanh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Aura Whisper",
+    "trans_100": "Thì Thầm Sinh Mệnh",
+    "trans_50": "Aura Whisper",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Laas Yah Nir) phát hiện hào quang sinh mạng của mọi sinh vật xuyên qua tường đá.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bend Will",
+    "trans_100": "Khuất Phục Ý Chí",
+    "trans_50": "Bend Will",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Gol Hah Dov) trong DLC Dragonborn cho phép chế ngự đá cổ, người và cưỡi cả loài rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon Aspect",
+    "trans_100": "Hiện Thân Rồng",
+    "trans_50": "Dragon Aspect",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Mul Qah Diiv) trong DLC Dragonborn khoác lên Long Nhân bộ giáp linh khí rồng tăng mạnh sức chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Soul Tear",
+    "trans_100": "Xé Toạc Linh Hồn",
+    "trans_50": "Soul Tear",
+    "category": "Thu'um / Tiếng Thét",
+    "context_description": "Tiếng Thét (Rii Vaaz Zol) do rồng bất tử Durnehviir truyền dạy, bẫy linh hồn và dựng kẻ địch thành tay sai.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron",
+    "trans_100": "Sắt",
+    "trans_50": "Iron",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Bậc vật liệu rèn cơ bản phổ biến nhất khắp Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Steel",
+    "trans_100": "Thép",
+    "trans_50": "Steel",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Bậc vật liệu rèn tiêu chuẩn cao hơn Sắt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skyforge Steel",
+    "trans_100": "Thép Lò Rèn Trời",
+    "trans_50": "Skyforge Steel",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Loại thép đặc biệt chỉ rèn được tại Skyforge ở Whiterun, nhẹ và sắc bén ngang vũ khí Tiên.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Orcish",
+    "trans_100": "Kiểu Orc",
+    "trans_50": "Orcish",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Vũ khí và giáp nặng màu xanh lục đậm rèn từ quặng Orichalcum theo phong cách người Orc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Elven",
+    "trans_100": "Kiểu Tiên",
+    "trans_50": "Elven",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Vũ khí và giáp nhẹ ánh vàng chạm trổ tinh xảo rèn từ đá mặt trăng (Moonstone) của tộc Altmer.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Glass",
+    "trans_100": "Pha Lê Malachite",
+    "trans_50": "Glass",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Giáp nhẹ và vũ khí màu ngọc lục bảo cực bền rèn từ quặng Malachite (tên gốc Glass không phải thủy tinh thường).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ebony",
+    "trans_100": "Đá Đen",
+    "trans_50": "Ebony",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Kim loại núi lửa đen bóng cực hiếm và siêu cứng, tương truyền là máu hóa đá của thần Lorkhan.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Daedric",
+    "trans_100": "Daedra",
+    "trans_50": "Daedric",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Vũ khí và giáp tối thượng đen đỏ rèn từ Ebony kết hợp Tim Daedra (Daedra Heart).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonbone",
+    "trans_100": "Xương Rồng",
+    "trans_50": "Dragonbone",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Bậc vật liệu nặng tối thượng chế tác từ xương rồng bị hạ gục.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonscale",
+    "trans_100": "Vảy Rồng",
+    "trans_50": "Dragonscale",
+    "category": "Vật liệu / Rèn đúc",
+    "context_description": "Bậc giáp nhẹ tối thượng chế tác từ vảy rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stalhrim",
+    "trans_100": "Băng Tinh Stalhrim",
+    "trans_50": "Stalhrim",
+    "category": "Vật liệu / DLC Dragonborn",
+    "context_description": "Loại băng cổ phù phép không bao giờ tan trên đảo Solstheim, cường hóa mạnh phép Băng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Soul Gem",
+    "trans_100": "Đá Linh Hồn",
+    "trans_50": "Soul Gem",
+    "category": "Vật phẩm / Phù phép",
+    "context_description": "Viên tinh thể chứa linh hồn sinh vật dùng để phù phép hoặc nạp năng lượng vũ khí ma pháp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Black Soul Gem",
+    "trans_100": "Đá Linh Hồn Đen",
+    "trans_50": "Black Soul Gem",
+    "category": "Vật phẩm / Phù phép",
+    "context_description": "Loại Đá Linh Hồn cấm kỵ có khả năng giam giữ linh hồn người và tộc Tiên.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Azura's Star",
+    "trans_100": "Ngôi Sao Azura",
+    "trans_50": "Azura's Star",
+    "category": "Cổ vật Daedra",
+    "context_description": "Đá Linh Hồn tái sử dụng vô hạn của Hoàng Tử Daedra Azura (có thể bị biến thành The Black Star).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lockpick",
+    "trans_100": "Que Cạy Khóa",
+    "trans_50": "Lockpick",
+    "category": "Vật phẩm / Dụng cụ",
+    "context_description": "Dụng cụ kim loại mảnh dùng trong kỹ năng Mở Khóa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonstone",
+    "trans_100": "Phiến Đá Rồng",
+    "trans_50": "Dragonstone",
+    "category": "Vật phẩm nhiệm vụ",
+    "context_description": "Bản đồ đá khắc các ngôi mộ rồng cổ tìm thấy tại Bleak Falls Barrow cho pháp sư Farengar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Golden Claw",
+    "trans_100": "Móng Vuốt Vàng",
+    "trans_50": "Golden Claw",
+    "category": "Vật phẩm nhiệm vụ",
+    "context_description": "Chiếc chìa khóa hình móng vuốt rồng bằng vàng bị đánh cắp của thương nhân Lucan Valerius tại Riverwood.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Nirnroot",
+    "trans_100": "Cây Nirnroot",
+    "trans_50": "Nirnroot",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Loài cây phát sáng và ngân vang âm thanh đặc trưng mọc gần bờ nước khắp Tamriel.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Crimson Nirnroot",
+    "trans_100": "Cây Nirnroot Đỏ Thẫm",
+    "trans_50": "Crimson Nirnroot",
+    "category": "Nguyên liệu / Nhiệm vụ",
+    "context_description": "Biến thể màu đỏ rực cực hiếm của Nirnroot chỉ mọc sâu trong hang động Blackreach.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Daedra Heart",
+    "trans_100": "Tim Daedra",
+    "trans_50": "Daedra Heart",
+    "category": "Nguyên liệu / Rèn đúc",
+    "context_description": "Nguyên liệu cực quý lấy từ Dremora, bắt buộc dùng để rèn trang bị Daedra.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wuuthrad",
+    "trans_100": "Chiến Rìu Wuuthrad",
+    "trans_50": "Wuuthrad",
+    "category": "Vũ khí huyền thoại",
+    "context_description": "Cây đại rìu huyền thoại của Ysgramor, bị vỡ thành nhiều mảnh và được rèn lại trong chuỗi nhiệm vụ Hội Chiến Hữu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dawnbreaker",
+    "trans_100": "Kiếm Phá Bình Minh",
+    "trans_50": "Dawnbreaker",
+    "category": "Cổ vật Daedra",
+    "context_description": "Thanh kiếm ánh sáng của Meridia có khả năng tạo vụ nổ lửa thiêu rụi xác sống xung quanh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mehrunes' Razor",
+    "trans_100": "Dao Găm Mehrunes",
+    "trans_50": "Mehrunes' Razor",
+    "category": "Cổ vật Daedra",
+    "context_description": "Con dao găm của Mehrunes Dagon có tỷ lệ kết liễu tức thì mọi mục tiêu chỉ bằng một nhát đâm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wabbajack",
+    "trans_100": "Trượng Wabbajack",
+    "trans_50": "Wabbajack",
+    "category": "Cổ vật Daedra",
+    "context_description": "Quyền trượng điên rồ của Sheogorath gây hiệu ứng ngẫu nhiên khó lường (có thể biến rồng hay cướp thành bánh ngọt hoặc gà!).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Oghma Infinium",
+    "trans_100": "Thánh Thư Oghma Infinium",
+    "trans_50": "Oghma Infinium",
+    "category": "Cổ vật Daedra",
+    "context_description": "Cuốn sách tri thức cấm của Hermaeus Mora do Xarxes chép lại, tăng vọt kỹ năng khi đọc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skeleton Key",
+    "trans_100": "Chìa Khóa Vạn Năng",
+    "trans_50": "Skeleton Key",
+    "category": "Cổ vật Daedra",
+    "context_description": "Thánh vật không bao giờ gãy của Nocturnal, có khả năng mở cả ổ khóa vật lý lẫn tiềm năng ẩn giấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Auriel's Bow",
+    "trans_100": "Cung Auri-El",
+    "trans_50": "Auriel's Bow",
+    "category": "Cổ vật / DLC Dawnguard",
+    "context_description": "Cây cung thần cổ đại của Auri-El, trung tâm lời tiên tri che khuất mặt trời của Lãnh chúa Harkon.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Staff of Magnus",
+    "trans_100": "Quyền Trượng Magnus",
+    "trans_50": "Staff of Magnus",
+    "category": "Cổ vật / Nhiệm vụ",
+    "context_description": "Quyền trượng hút Pháp Lực của thần ma pháp Magnus, vật phẩm duy nhất kiểm soát được Con Mắt Magnus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Eye of Magnus",
+    "trans_100": "Con Mắt Magnus",
+    "trans_50": "Eye of Magnus",
+    "category": "Cổ vật / Nhiệm vụ",
+    "context_description": "Quả cầu năng lượng bí ẩn cực mạnh khai quật tại di tích Saarthal bởi Học Viện Winterhold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Black Book",
+    "trans_100": "Cuốn Sách Đen",
+    "trans_50": "Black Book",
+    "category": "Cổ vật / DLC Dragonborn",
+    "context_description": "7 cuốn sách cấm của Hermaeus Mora nằm rải rác trên đảo Solstheim, kéo tâm trí người đọc thẳng vào cõi Apocrypha.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Spell Tome",
+    "trans_100": "Sách Phép",
+    "trans_50": "Spell Tome",
+    "category": "Vật phẩm / Ma pháp",
+    "context_description": "Cuốn sách chứa câu thần chú, đọc một lần sẽ học vĩnh viễn phép thuật đó.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Potion of Healing",
+    "trans_100": "Thuốc Hồi Máu",
+    "trans_50": "Potion of Healing",
+    "category": "Vật phẩm / Giả kim",
+    "context_description": "Bình thuốc cơ bản hồi phục ngay một lượng Máu cho người chơi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron Sword",
+    "trans_100": "Kiếm Sắt",
+    "trans_50": "Iron Sword",
+    "category": "Vũ khí / Cơ bản",
+    "context_description": "Thanh kiếm một tay bằng sắt cơ bản phổ biến khắp Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Imperial Bow",
+    "trans_100": "Cung Đế Chế",
+    "trans_50": "Imperial Bow",
+    "category": "Vũ khí / Đế Chế",
+    "context_description": "Cây cung tiêu chuẩn cấp phát cho binh sĩ Quân Đoàn Đế Chế.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Healing",
+    "trans_100": "Chữa Lành",
+    "trans_50": "Healing",
+    "category": "Phép thuật / Phục Hồi",
+    "context_description": "Phép Phục Hồi khởi đầu giúp hồi liên tục Máu cho bản thân mỗi giây.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Flames",
+    "trans_100": "Ngọn Lửa",
+    "trans_50": "Flames",
+    "category": "Phép thuật / Hủy Diệt",
+    "context_description": "Phép Hủy Diệt khởi đầu phun luồng lửa liên tục thiêu đốt mục tiêu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sanguinare Vampiris",
+    "trans_100": "Bệnh Máu Ma Cà Rồng",
+    "trans_50": "Sanguinare Vampiris",
+    "category": "Bệnh lý / Ma cà rồng",
+    "context_description": "Căn bệnh lây truyền khi bị Ma Cà Rồng tấn công; nếu không chữa trong 3 ngày sẽ biến thành Ma Cà Rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lycanthropy",
+    "trans_100": "Lời Nguyền Hóa Sói",
+    "trans_50": "Lycanthropy",
+    "category": "Bệnh lý / Biến hình",
+    "context_description": "Trạng thái mang dòng máu thú cho phép biến thành Người Sói, miễn nhiễm mọi bệnh thường.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ataxia",
+    "trans_100": "Bệnh Mất Điều Hòa",
+    "trans_50": "Ataxia",
+    "category": "Bệnh lý / Gameplay",
+    "context_description": "Căn bệnh hay lây từ chuột Skeever hoặc bẫy, làm giảm 25% hiệu quả Mở Khóa và Móc Túi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rockjoint",
+    "trans_100": "Bệnh Cứng Khớp",
+    "trans_50": "Rockjoint",
+    "category": "Bệnh lý / Gameplay",
+    "context_description": "Căn bệnh hay lây từ sói và thú hoang, làm giảm 25% sát thương vũ khí cận chiến.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Survival Mode",
+    "trans_100": "Chế Độ Sinh Tồn",
+    "trans_50": "Survival Mode",
+    "category": "Gameplay / Anniversary Edition",
+    "context_description": "Chế độ Creation Club bổ sung cơ chế Đói, Lạnh, Mệt Mỏi và giới hạn Di Chuyển Nhanh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fishing",
+    "trans_100": "Câu Cá",
+    "trans_50": "Fishing",
+    "category": "Gameplay / Anniversary Edition",
+    "context_description": "Hoạt động câu cá, bắt sinh vật thủy sinh và chuỗi nhiệm vụ ngư dân của Anniversary Edition.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fast Travel",
+    "trans_100": "Di Chuyển Nhanh",
+    "trans_50": "Fast Travel",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Tính năng di chuyển tức thì trên bản đồ tới các địa danh đã khám phá.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Quick Save",
+    "trans_100": "Lưu Nhanh",
+    "trans_50": "Quick Save",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Lưu nhanh trạng thái trò chơi hiện tại bằng phím tắt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Level Up",
+    "trans_100": "Lên Cấp",
+    "trans_50": "Level Up",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Thăng cấp nhân vật để cộng thêm Máu / Pháp Lực / Thể Lực và nhận 1 điểm Tài Năng (Perk).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Alduin",
+    "trans_100": "Alduin",
+    "trans_50": "Alduin",
+    "category": "Nhân vật / Rồng",
+    "context_description": "Hắc Long trưởng nam của Akatosh — Kẻ Nuốt Thế Giới, phản diện chính của tuyến nhiệm vụ chính Skyrim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Paarthurnax",
+    "trans_100": "Paarthurnax",
+    "trans_50": "Paarthurnax",
+    "category": "Nhân vật / Rồng",
+    "context_description": "Con rồng cổ đại thông thái, em trai Alduin nhưng đã phản bội anh mình để dạy Thu'um cho loài người; thủ lĩnh ẩn dật của Các Bậc Râu Xám.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Odahviing",
+    "trans_100": "Odahviing",
+    "trans_50": "Odahviing",
+    "category": "Nhân vật / Rồng",
+    "context_description": "Con rồng đỏ từng là cận vệ của Alduin, sau khi bị bẫy tại Dragonsreach đã trở thành đồng minh đưa Long Nhân tới Skuldafn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Durnehviir",
+    "trans_100": "Durnehviir",
+    "trans_50": "Durnehviir",
+    "category": "Nhân vật / Rồng",
+    "context_description": "Con rồng bất tử bị Ideal Masters giam cầm vĩnh viễn trong Soul Cairn, trở thành bạn đồng minh của Long Nhân trong DLC Dawnguard.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Miraak",
+    "trans_100": "Miraak",
+    "trans_50": "Miraak",
+    "category": "Nhân vật / Boss",
+    "context_description": "Long Nhân đầu tiên trong lịch sử, cựu Tư Tế Rồng bị Hermaeus Mora giam tại Apocrypha hàng nghìn năm, phản diện chính của DLC Dragonborn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ulfric Stormcloak",
+    "trans_100": "Ulfric Stormcloak",
+    "trans_50": "Ulfric Stormcloak",
+    "category": "Nhân vật / Lãnh đạo",
+    "context_description": "Jarl xứ Windhelm và thủ lĩnh nghĩa quân Stormcloaks, từng tu học Tiếng Nói ở High Hrothgar và thách đấu giết Đại Vương Torygg.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "General Tullius",
+    "trans_100": "Tướng Tullius",
+    "trans_50": "General Tullius",
+    "category": "Nhân vật / Lãnh đạo",
+    "context_description": "Thống tướng người Imperial được Hoàng Đế cử sang chỉ huy Quân Đoàn Đế Chế dẹp loạn tại Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Legate Rikke",
+    "trans_100": "Phó Tướng Rikke",
+    "trans_50": "Legate Rikke",
+    "category": "Nhân vật / Quân sự",
+    "context_description": "Nữ sĩ quan người Nord trung thành với Đế Chế và là cánh tay phải của Tướng Tullius, dù trong lòng vẫn kính trọng truyền thống Nord.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Galmar Stone-Fist",
+    "trans_100": "Galmar Stone-Fist",
+    "trans_50": "Galmar Stone-Fist",
+    "category": "Nhân vật / Quân sự",
+    "context_description": "Tướng quân cận vệ trung thành và nóng tính của Ulfric Stormcloak (giữ nguyên họ gia tộc ghép Bắc Âu Stone-Fist).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Jarl Balgruuf the Greater",
+    "trans_100": "Lãnh Chúa Balgruuf Vĩ Đại",
+    "trans_50": "Jarl Balgruuf the Greater",
+    "category": "Nhân vật / Lãnh đạo",
+    "context_description": "Jarl khôn ngoan và được lòng dân nhất xứ Whiterun, người đầu tiên tin tưởng và phong tước Thane cho Long Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Irileth",
+    "trans_100": "Irileth",
+    "trans_50": "Irileth",
+    "category": "Nhân vật / Cận vệ",
+    "context_description": "Nữ chiến binh Dunmer, Housecarl trung thành và sắc sảo bảo vệ Jarl Balgruuf tại Whiterun.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Proventus Avenicci",
+    "trans_100": "Proventus Avenicci",
+    "trans_50": "Proventus Avenicci",
+    "category": "Nhân vật / Quan chức",
+    "context_description": "Quan Quản Sự người Imperial cẩn trọng và thực tế của Jarl Balgruuf tại Whiterun.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Farengar Secret-Fire",
+    "trans_100": "Farengar Secret-Fire",
+    "trans_50": "Farengar Secret-Fire",
+    "category": "Nhân vật / Pháp sư",
+    "context_description": "Pháp Sư Triều Đình lập dị tại Dragonsreach, đam mê nghiên cứu loài rồng và giao nhiệm vụ lấy Phiến Đá Rồng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lydia",
+    "trans_100": "Lydia",
+    "trans_50": "Lydia",
+    "category": "Nhân vật / Đồng hành",
+    "context_description": "Nữ chiến binh Nord được Jarl Balgruuf cử làm Housecarl cho Long Nhân sau khi hạ rồng Mirmulnir.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ralof",
+    "trans_100": "Ralof",
+    "trans_50": "Ralof",
+    "category": "Nhân vật / Đồng hành",
+    "context_description": "Chiến binh Stormcloak quê ở Riverwood, ngồi chung xe ngựa tù nhân mở màn với người chơi tại Helgen.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Hadvar",
+    "trans_100": "Hadvar",
+    "trans_50": "Hadvar",
+    "category": "Nhân vật / Đồng hành",
+    "context_description": "Lính Đế Chế quê ở Riverwood (cháu thợ rèn Alvor), có thiện cảm và giúp người chơi thoát khỏi Helgen nếu chọn đi cùng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gerdur",
+    "trans_100": "Gerdur",
+    "trans_50": "Gerdur",
+    "category": "Nhân vật / Dân làng",
+    "context_description": "Chị gái của Ralof, chủ xưởng cưa làng Riverwood.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Alvor",
+    "trans_100": "Alvor",
+    "trans_50": "Alvor",
+    "category": "Nhân vật / Dân làng",
+    "context_description": "Chú của Hadvar, thợ rèn giàu kinh nghiệm của làng Riverwood.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lokir",
+    "trans_100": "Lokir",
+    "trans_50": "Lokir",
+    "category": "Nhân vật / Mở đầu",
+    "context_description": "Tên trộm ngựa quê ở Rorikstead ngồi chung xe ngựa tù nhân mở đầu tại Helgen cùng Ralof và người chơi.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Delphine",
+    "trans_100": "Delphine",
+    "trans_50": "Delphine",
+    "category": "Nhân vật / The Blades",
+    "context_description": "Chủ quán trọ Sleeping Giant ở Riverwood nhưng thực chất là đặc vụ cuối cùng của The Blades, cực kỳ căm ghét Thalmor và loài rồng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Esbern",
+    "trans_100": "Esbern",
+    "trans_50": "Esbern",
+    "category": "Nhân vật / The Blades",
+    "context_description": "Học giả già và chuyên gia cổ sử rồng của The Blades, lẩn trốn dưới đường cống Ratway tại Riften.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Arngeir",
+    "trans_100": "Arngeir",
+    "trans_50": "Arngeir",
+    "category": "Nhân vật / Greybeards",
+    "context_description": "Vị tu sĩ duy nhất trong Các Bậc Râu Xám đủ khả năng kiềm chế Tiếng Nói để trò chuyện trực tiếp với người thường.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Elisif the Fair",
+    "trans_100": "Elisif Kiều Diễm",
+    "trans_50": "Elisif the Fair",
+    "category": "Nhân vật / Lãnh đạo",
+    "context_description": "Góa phụ của cố Đại Vương Torygg, hiện là Lãnh chúa (Jarl) xứ Solitude dưới sự bảo trợ của Đế Chế.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Serana",
+    "trans_100": "Serana",
+    "trans_50": "Serana",
+    "category": "Nhân vật / DLC Dawnguard",
+    "context_description": "Nữ Ma Cà Rồng thuần huyết con gái Lãnh chúa Harkon và Valerica, ngủ đông hàng thiên niên kỷ cùng Cuộn Thư Cổ Đại; bạn đồng hành trọng tâm DLC Dawnguard.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lord Harkon",
+    "trans_100": "Lãnh Chúa Harkon",
+    "trans_50": "Lord Harkon",
+    "category": "Nhân vật / DLC Dawnguard",
+    "context_description": "Cha của Serana và thủ lĩnh gia tộc Ma Cà Rồng Volkihar, âm mưu dùng Cung Auri-El dập tắt mặt trời vĩnh viễn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Valerica",
+    "trans_100": "Valerica",
+    "trans_50": "Valerica",
+    "category": "Nhân vật / DLC Dawnguard",
+    "context_description": "Mẹ của Serana, tự giam mình trong Soul Cairn để ngăn chồng mình là Harkon thực hiện lời tiên tri tàn độc.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Isran",
+    "trans_100": "Isran",
+    "trans_50": "Isran",
+    "category": "Nhân vật / DLC Dawnguard",
+    "context_description": "Cựu thành viên Vigilants of Stendarr nghiêm khắc và quyết liệt, người sáng lập lại Hội Vệ Bình Minh (Dawnguard).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Neloth",
+    "trans_100": "Neloth",
+    "trans_50": "Neloth",
+    "category": "Nhân vật / DLC Dragonborn",
+    "context_description": "Đại pháp sư Dunmer hàng trăm tuổi cực kỳ kiêu ngạo nhưng thiên tài của Nhà Telvanni tại Tel Mithryn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Frea",
+    "trans_100": "Frea",
+    "trans_50": "Frea",
+    "category": "Nhân vật / DLC Dragonborn",
+    "context_description": "Nữ chiến binh và pháp sư dũng cảm của Bộ tộc Skaal trên Solstheim, đồng hành cùng Long Nhân chống lại Miraak.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Storn Crag-Strider",
+    "trans_100": "Storn Crag-Strider",
+    "trans_50": "Storn Crag-Strider",
+    "category": "Nhân vật / DLC Dragonborn",
+    "context_description": "Cha của Frea và thầy pháp trưởng lão của Bộ tộc Skaal.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kodlak Whitemane",
+    "trans_100": "Kodlak Whitemane",
+    "trans_50": "Kodlak Whitemane",
+    "category": "Nhân vật / The Companions",
+    "context_description": "Lão tướng hiền minh, Harbinger của Hội Chiến Hữu, khao khát thanh tẩy dòng máu sói để được lên Sovngarde.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Aela the Huntress",
+    "trans_100": "Nữ Thợ Săn Aela",
+    "trans_50": "Aela the Huntress",
+    "category": "Nhân vật / The Companions",
+    "context_description": "Nữ cung thủ Người Sói kiêu hãnh thuộc Vòng Tròn Nội Bộ Hội Chiến Hữu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Farkas",
+    "trans_100": "Farkas",
+    "trans_50": "Farkas",
+    "category": "Nhân vật / The Companions",
+    "context_description": "Chiến binh cao lớn, thật thà và tốt bụng của Hội Chiến Hữu, anh em song sinh của Vilkas.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Vilkas",
+    "trans_100": "Vilkas",
+    "trans_50": "Vilkas",
+    "category": "Nhân vật / The Companions",
+    "context_description": "Kiếm sĩ sắc sảo và kỷ luật của Hội Chiến Hữu, anh em song sinh của Farkas.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Eorlund Gray-Mane",
+    "trans_100": "Eorlund Gray-Mane",
+    "trans_50": "Eorlund Gray-Mane",
+    "category": "Nhân vật / Thợ rèn",
+    "context_description": "Bậc thầy rèn đúc trứ danh nhất Skyrim, chủ quản Lò Rèn Bầu Trời Skyforge.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Savos Aren",
+    "trans_100": "Savos Aren",
+    "trans_50": "Savos Aren",
+    "category": "Nhân vật / Học Viện",
+    "context_description": "Đại Pháp Sư người Dunmer trầm tĩnh đứng đầu Học Viện Winterhold khi người chơi nhập học.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tolfdir",
+    "trans_100": "Tolfdir",
+    "trans_50": "Tolfdir",
+    "category": "Nhân vật / Học Viện",
+    "context_description": "Giáo sư già tốt bụng, bậc thầy phép Biến Hóa hướng dẫn tân sinh tại Học Viện Winterhold.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ancano",
+    "trans_100": "Ancano",
+    "trans_50": "Ancano",
+    "category": "Nhân vật / Thalmor",
+    "context_description": "Cố vấn Thalmor ngạo mạn cài vào Học Viện Winterhold, âm mưu chiếm đoạt quyền năng Con Mắt Magnus.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "J'zargo",
+    "trans_100": "J'zargo",
+    "trans_50": "J'zargo",
+    "category": "Nhân vật / Khajiit",
+    "context_description": "Học viên phép thuật tộc Khajiit đầy tham vọng và hài hước tại Học Viện Winterhold, luôn xưng ngôi thứ 3 ('J'zargo...').",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Brynjolf",
+    "trans_100": "Brynjolf",
+    "trans_50": "Brynjolf",
+    "category": "Nhân vật / Hội Đạo Chích",
+    "context_description": "Cánh tay phải thân thiện và lanh lợi của Hội Đạo Chích tại Riften, người tuyển mộ người chơi vào hội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Mercer Frey",
+    "trans_100": "Mercer Frey",
+    "trans_50": "Mercer Frey",
+    "category": "Nhân vật / Hội Đạo Chích",
+    "context_description": "Thủ lĩnh gian xảo của Hội Đạo Chích đã phản bội các Nightingale và đánh cắp Chìa Khóa Vạn Năng.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Karliah",
+    "trans_100": "Karliah",
+    "trans_50": "Karliah",
+    "category": "Nhân vật / Hội Đạo Chích",
+    "context_description": "Nữ Nightingale tộc Dunmer sống ẩn dật để vạch trần tội ác của Mercer Frey và trả lại Chìa Khóa Vạn Năng cho Nocturnal.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Maven Black-Briar",
+    "trans_100": "Maven Black-Briar",
+    "trans_50": "Maven Black-Briar",
+    "category": "Nhân vật / Quyền lực",
+    "context_description": "Nữ tài phiệt quyền lực và tàn nhẫn nhất Riften, chủ xưởng rượu mật ong Black-Briar và chống lưng cho Hội Đạo Chích.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Astrid",
+    "trans_100": "Astrid",
+    "trans_50": "Astrid",
+    "category": "Nhân vật / Sát thủ",
+    "context_description": "Nữ thủ lĩnh Thánh Đường Falkreath của Hội Anh Em Bóng Tối, cai quản hội theo luật riêng thay vì Năm Điều Răn cổ.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cicero",
+    "trans_100": "Cicero",
+    "trans_50": "Cicero",
+    "category": "Nhân vật / Sát thủ",
+    "context_description": "Gã hề điên trung thành tuyệt đối với Night Mother và là Người Giữ Thi Hài (Keeper), tự xưng tên 'Cicero' đầy kịch tính.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Nazir",
+    "trans_100": "Nazir",
+    "trans_50": "Nazir",
+    "category": "Nhân vật / Sát thủ",
+    "context_description": "Sát thủ Redguard điềm tĩnh, chuyên giao các hợp đồng phụ tại Thánh Đường Hội Anh Em Bóng Tối.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Babette",
+    "trans_100": "Babette",
+    "trans_50": "Babette",
+    "category": "Nhân vật / Sát thủ",
+    "context_description": "Nữ Ma Cà Rồng 300 tuổi mang ngoại hình bé gái 10 tuổi, chuyên gia giả kim của Hội Anh Em Bóng Tối.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Emperor Titus Mede II",
+    "trans_100": "Hoàng Đế Titus Mede II",
+    "trans_50": "Emperor Titus Mede II",
+    "category": "Nhân vật / Hoàng Gia",
+    "context_description": "Vị Hoàng Đế già điềm đạm của Đế Chế Tamriel, mục tiêu hợp đồng tối thượng của Hội Anh Em Bóng Tối.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "M'aiq the Liar",
+    "trans_100": "M'aiq Kẻ Nói Dối",
+    "trans_50": "M'aiq the Liar",
+    "category": "Nhân vật / Easter Egg",
+    "context_description": "Lữ khách Khajiit huyền thoại xuất hiện trong mọi phần Elder Scrolls với những câu nói châm biếm phá vỡ bức tường thứ tư.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Nazeem",
+    "trans_100": "Nazeem",
+    "trans_50": "Nazeem",
+    "category": "Nhân vật / Dân chúng",
+    "context_description": "Gã chủ trang trại tự phụ nổi tiếng ở Whiterun với câu hỏi mỉa mai kinh điển về Khu Mây (Cloud District).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Cloud District",
+    "trans_100": "Khu Mây",
+    "trans_50": "Cloud District",
+    "category": "Địa danh / Whiterun",
+    "context_description": "Khu vực tầng trên cùng của Whiterun nơi đặt cung điện Dragonsreach, gắn liền câu châm chọc nổi tiếng của Nazeem.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Heimskr",
+    "trans_100": "Heimskr",
+    "trans_50": "Heimskr",
+    "category": "Nhân vật / Tôn giáo",
+    "context_description": "Vị tu sĩ nhiệt thành đứng thuyết giảng ngày đêm về thần Talos giữa quảng trường Whiterun.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Belethor",
+    "trans_100": "Belethor",
+    "trans_50": "Belethor",
+    "category": "Nhân vật / Thương nhân",
+    "context_description": "Chủ tiệm tạp hóa hóm hỉnh nhưng ham tiền ở Whiterun ('Nếu có em gái, tôi cũng bán luôn!').",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kharjo",
+    "trans_100": "Kharjo",
+    "trans_50": "Kharjo",
+    "category": "Nhân vật / Khajiit",
+    "context_description": "Vệ sĩ Khajiit trung hậu đi cùng đoàn buôn của Ahkari, có thể chiêu mộ làm bạn đồng hành.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ri'saad",
+    "trans_100": "Ri'saad",
+    "trans_50": "Ri'saad",
+    "category": "Nhân vật / Khajiit",
+    "context_description": "Thủ lĩnh đoàn thương nhân Khajiit di chuyển giữa Whiterun và Markarth.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Ysgramor",
+    "trans_100": "Ysgramor",
+    "trans_50": "Ysgramor",
+    "category": "Nhân vật / Thần thoại",
+    "context_description": "Vị anh hùng huyền thoại dẫn 500 Chiến Hữu từ Atmora tới định cư tại Skyrim và sáng lập Hội Chiến Hữu.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tiber Septim",
+    "trans_100": "Tiber Septim",
+    "trans_50": "Tiber Septim",
+    "category": "Nhân vật / Thần thoại",
+    "context_description": "Vị Long Nhân vĩ đại thống nhất toàn bộ Tamriel thành Đế Chế Thứ Ba và phi thăng thành thần Talos.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Jurgen Windcaller",
+    "trans_100": "Jurgen Windcaller",
+    "trans_50": "Jurgen Windcaller",
+    "category": "Nhân vật / Thần thoại",
+    "context_description": "Đại tướng Nord sáng lập Các Bậc Râu Xám và Đạo Của Tiếng Nói sau trận chiến Núi Đỏ (Red Mountain).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tsun",
+    "trans_100": "Tsun",
+    "trans_50": "Tsun",
+    "category": "Nhân vật / Thần thoại",
+    "context_description": "Vị thần chiến binh khổng lồ canh giữ Cầu Xương Cá Voi dẫn vào Điện Anh Hùng tại Sovngarde.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Barbas",
+    "trans_100": "Barbas",
+    "trans_50": "Barbas",
+    "category": "Nhân vật / Daedra",
+    "context_description": "Chú chó biết nói (một nửa sức mạnh và lương tri của Clavicus Vile) dẫn đường cho người chơi tới đền thờ chủ nhân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shadowmere",
+    "trans_100": "Chiến Mã Đen Shadowmere",
+    "trans_50": "Shadowmere",
+    "category": "Sinh vật / Thú cưỡi",
+    "context_description": "Chiến mã đen mắt đỏ bất tử của Hội Anh Em Bóng Tối do Astrid trao tặng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Arvak",
+    "trans_100": "Chiến Mã Xương Arvak",
+    "trans_50": "Arvak",
+    "category": "Sinh vật / Thú cưỡi",
+    "context_description": "Con ngựa linh hồn bốc lửa xanh tím tìm thấy trong Soul Cairn, có thể triệu hồi bất cứ đâu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mirmulnir",
+    "trans_100": "Mirmulnir",
+    "trans_50": "Mirmulnir",
+    "category": "Nhân vật / Rồng",
+    "context_description": "Con rồng đầu tiên người chơi hạ gục tại Tháp Canh Phía Tây (Western Watchtower) để thức tỉnh dòng máu Long Nhân.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Western Watchtower",
+    "trans_100": "Tháp Canh Phía Tây",
+    "trans_50": "Western Watchtower",
+    "category": "Địa danh / Whiterun",
+    "context_description": "Tháp canh bên ngoài Whiterun nơi diễn ra trận chiến đánh rồng Mirmulnir mở khóa sức mạnh Long Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Breezehome",
+    "trans_100": "Ngôi Nhà Gió Nhẹ",
+    "trans_50": "Breezehome",
+    "category": "Địa danh / Nhà cửa",
+    "context_description": "Ngôi nhà đầu tiên người chơi có thể mua tại Whiterun sau khi đánh bại Mirmulnir.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Proudspire Manor",
+    "trans_100": "Biệt Thự Proudspire",
+    "trans_50": "Proudspire Manor",
+    "category": "Địa danh / Nhà cửa",
+    "context_description": "Căn dinh thự sang trọng đắt giá nhất tại thủ đô Solitude.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Honeyside",
+    "trans_100": "Nhà Bên Hồ Mật",
+    "trans_50": "Honeyside",
+    "category": "Địa danh / Nhà cửa",
+    "context_description": "Ngôi nhà gỗ ấm cúng có bến thuyền nhìn ra hồ Honrich tại Riften.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lakeview Manor",
+    "trans_100": "Dinh Thự Nhìn Hồ",
+    "trans_50": "Lakeview Manor",
+    "category": "Địa danh / DLC Hearthfire",
+    "context_description": "Khu đất tự xây dinh thự ven hồ Ilinalta tại lãnh địa Falkreath trong DLC Hearthfire.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Heljarchen Hall",
+    "trans_100": "Trang Viên Heljarchen",
+    "trans_50": "Heljarchen Hall",
+    "category": "Địa danh / DLC Hearthfire",
+    "context_description": "Khu đất tự xây dinh thự vùng tuyết The Pale trong DLC Hearthfire.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Windstad Manor",
+    "trans_100": "Dinh Thự Windstad",
+    "trans_50": "Windstad Manor",
+    "category": "Địa danh / DLC Hearthfire",
+    "context_description": "Khu đất tự xây dinh thự có trại nuôi cá ven đầm lầy Hjaalmarch trong DLC Hearthfire.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Magicka Regeneration",
+    "trans_100": "Hồi Phục Pháp Lực",
+    "trans_50": "Magicka Regeneration",
+    "category": "Chỉ số / Ma pháp",
+    "context_description": "Tốc độ tự hồi phục thanh Pháp Lực theo thời gian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stamina Regeneration",
+    "trans_100": "Hồi Phục Thể Lực",
+    "trans_50": "Stamina Regeneration",
+    "category": "Chỉ số / Chiến đấu",
+    "context_description": "Tốc độ tự hồi phục thanh Thể Lực theo thời gian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Health Regeneration",
+    "trans_100": "Hồi Phục Máu",
+    "trans_50": "Health Regeneration",
+    "category": "Chỉ số / Chiến đấu",
+    "context_description": "Tốc độ tự hồi phục Máu (giảm khi trong chiến đấu hoặc ở Chế độ Sinh tồn).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Critical Hit",
+    "trans_100": "Đòn Chí Mạng",
+    "trans_50": "Critical Hit",
+    "category": "Chiến đấu / Gameplay",
+    "context_description": "Đòn đánh gây sát thương cộng thêm đột biến.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Power Attack",
+    "trans_100": "Đòn Đánh Mạnh",
+    "trans_50": "Power Attack",
+    "category": "Chiến đấu / Gameplay",
+    "context_description": "Đòn vung vũ khí giữ phím đánh tiêu tốn Thể Lực, gây sát thương lớn và có thể làm loạng choạng địch.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sneak Attack",
+    "trans_100": "Đòn Đánh Lén",
+    "trans_50": "Sneak Attack",
+    "category": "Chiến đấu / Ẩn thân",
+    "context_description": "Đòn tấn công khi chưa bị phát hiện, nhân bội sát thương (tới 15x với dao găm có perk).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Shield Bash",
+    "trans_100": "Húc Khiên",
+    "trans_50": "Shield Bash",
+    "category": "Chiến đấu / Chắn đòn",
+    "context_description": "Động tác húc khiên ngắt đòn đánh hoặc phép thuật đang niệm của đối phương.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Soul Trap",
+    "trans_100": "Bẫy Linh Hồn",
+    "trans_50": "Soul Trap",
+    "category": "Phép thuật / Triệu Hồi",
+    "context_description": "Phép hoặc phù phép đánh dấu mục tiêu để thu linh hồn vào Đá Linh Hồn khi chúng chết.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Detect Life",
+    "trans_100": "Cảm Nhận Sinh Mệnh",
+    "trans_50": "Detect Life",
+    "category": "Phép thuật / Biến Hóa",
+    "context_description": "Phép Biến Hóa làm lộ rõ sinh vật sống xung quanh xuyên tường.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Telekinesis",
+    "trans_100": "Niệm Lực",
+    "trans_50": "Telekinesis",
+    "category": "Phép thuật / Biến Hóa",
+    "context_description": "Phép kéo và ném đồ vật từ xa bằng ý niệm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Paralyze",
+    "trans_100": "Tê Liệt",
+    "trans_50": "Paralyze",
+    "category": "Phép thuật / Biến Hóa",
+    "context_description": "Phép làm mục tiêu cứng đờ bất động ngã xuống đất trong vài giây.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Invisibility",
+    "trans_100": "Tàng Hình",
+    "trans_50": "Invisibility",
+    "category": "Phép thuật / Ảo Giác",
+    "context_description": "Phép giúp người chơi hoàn toàn vô hình cho tới khi tương tác hoặc tấn công.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Muffle",
+    "trans_100": "Triệt Âm",
+    "trans_50": "Muffle",
+    "category": "Phép thuật / Ảo Giác",
+    "context_description": "Phép làm bước chân hoàn toàn im lặng khi ẩn thân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frenzy",
+    "trans_100": "Cuồng Loạn",
+    "trans_50": "Frenzy",
+    "category": "Phép thuật / Ảo Giác",
+    "context_description": "Phép khiến kẻ địch nổi điên tấn công bất kỳ ai ở gần kể cả đồng bọn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Calm",
+    "trans_100": "An Thần",
+    "trans_50": "Calm",
+    "category": "Phép thuật / Ảo Giác",
+    "context_description": "Phép làm mục tiêu ngừng tấn công và tạm trở nên ôn hòa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fear",
+    "trans_100": "Kinh Hoàng",
+    "trans_50": "Fear",
+    "category": "Phép thuật / Ảo Giác",
+    "context_description": "Phép khiến mục tiêu hoảng sợ bỏ chạy khỏi chiến trường.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Turn Undead",
+    "trans_100": "Xua Đuổi Xác Sống",
+    "trans_50": "Turn Undead",
+    "category": "Phép thuật / Phục Hồi",
+    "context_description": "Phép khiến Draugr, Ma Cà Rồng và xác sống sợ hãi bỏ chạy.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lesser Ward",
+    "trans_100": "Khiên Phép Sơ Cấp",
+    "trans_50": "Lesser Ward",
+    "category": "Phép thuật / Phục Hồi",
+    "context_description": "Lá chắn ma thuật chặn phép tấn công và hơi thở rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fireball",
+    "trans_100": "Cầu Lửa",
+    "trans_50": "Fireball",
+    "category": "Phép thuật / Hủy Diệt",
+    "context_description": "Quả cầu lửa phát nổ gây sát thương diện rộng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ice Spike",
+    "trans_100": "Mũi Băng",
+    "trans_50": "Ice Spike",
+    "category": "Phép thuật / Hủy Diệt",
+    "context_description": "Mũi băng sắc nhọn gây sát thương cả Máu lẫn Thể Lực.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lightning Bolt",
+    "trans_100": "Tia Sét",
+    "trans_50": "Lightning Bolt",
+    "category": "Phép thuật / Hủy Diệt",
+    "context_description": "Tia sét đánh tức thì gây sát thương Máu và rút cạn Pháp Lực đối thủ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sparks",
+    "trans_100": "Tia Lửa Điện",
+    "trans_50": "Sparks",
+    "category": "Phép thuật / Hủy Diệt",
+    "context_description": "Phép điện khởi đầu phóng luồng sét liên tục rút Pháp Lực mục tiêu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frostbite",
+    "trans_100": "Giá Buốt",
+    "trans_50": "Frostbite",
+    "category": "Phép thuật / Hủy Diệt",
+    "context_description": "Phép băng khởi đầu thổi luồng hàn khí liên tục làm chậm và rút Thể Lực.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Oakflesh",
+    "trans_100": "Da Sồi",
+    "trans_50": "Oakflesh",
+    "category": "Phép thuật / Biến Hóa",
+    "context_description": "Phép cộng thêm Chỉ Số Giáp trong 60 giây, đặc biệt hữu ích cho pháp sư mặc áo choàng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bound Sword",
+    "trans_100": "Kiếm Linh Hồn",
+    "trans_50": "Bound Sword",
+    "category": "Phép thuật / Triệu Hồi",
+    "context_description": "Phép triệu hồi thanh kiếm Daedra vô hình xuất hiện trực tiếp trong tay.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bound Bow",
+    "trans_100": "Cung Linh Hồn",
+    "trans_50": "Bound Bow",
+    "category": "Phép thuật / Triệu Hồi",
+    "context_description": "Phép triệu hồi cây cung Daedra kèm 100 mũi tên linh hồn cực mạnh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Flame Atronach",
+    "trans_100": "Atronach Lửa",
+    "trans_50": "Flame Atronach",
+    "category": "Sinh vật / Triệu Hồi",
+    "context_description": "Linh thể nguyên tố lửa nhanh nhẹn biết bắn cầu lửa và tự phát nổ khi bị hạ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frost Atronach",
+    "trans_100": "Atronach Băng",
+    "trans_50": "Frost Atronach",
+    "category": "Sinh vật / Triệu Hồi",
+    "context_description": "Khổng lồ băng giá chịu đòn tốt và đập đất làm choáng diện rộng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Storm Atronach",
+    "trans_100": "Atronach Sét",
+    "trans_50": "Storm Atronach",
+    "category": "Sinh vật / Triệu Hồi",
+    "context_description": "Linh thể đá lơ lửng phóng sét liên tục cực mạnh chống pháp sư và rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Alchemy Lab",
+    "trans_100": "Bàn Giả Kim",
+    "trans_50": "Alchemy Lab",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Bàn dụng cụ dùng để pha chế thuốc và độc dược.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Arcane Enchanter",
+    "trans_100": "Bàn Phù Phép",
+    "trans_50": "Arcane Enchanter",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Bàn ma thuật dùng để giải mã (Disenchant) và gắn phù phép lên trang bị.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blacksmith Forge",
+    "trans_100": "Lò Rèn",
+    "trans_50": "Blacksmith Forge",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Lò rèn dùng để chế tạo vũ khí và giáp trụ mới.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Grindstone",
+    "trans_100": "Đá Mài",
+    "trans_50": "Grindstone",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Bàn đá mài dùng để nâng cấp sát thương vũ khí.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Workbench",
+    "trans_100": "Bàn Chế Giáp",
+    "trans_50": "Workbench",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Bàn thợ rèn dùng để cường hóa Chỉ Số Giáp cho giáp trụ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tanning Rack",
+    "trans_100": "Khung Thuộc Da",
+    "trans_50": "Tanning Rack",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Khung chế biến da thú thành Da (Leather) và Dây Da (Leather Strips).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Smelter",
+    "trans_100": "Lò Nấu Quặng",
+    "trans_50": "Smelter",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Lò luyện quặng thô thành thỏi kim loại (Ingot).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Cooking Pot",
+    "trans_100": "Nồi Nấu Ăn",
+    "trans_50": "Cooking Pot",
+    "category": "Chế tạo / Tương tác",
+    "context_description": "Nồi nấu các món ăn hồi Máu, Thể Lực và chống đói trong Chế độ Sinh tồn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ingot",
+    "trans_100": "Thỏi Kim Loại",
+    "trans_50": "Ingot",
+    "category": "Vật phẩm / Nguyên liệu",
+    "context_description": "Kim loại đã luyện từ quặng thô dùng để rèn vũ khí và giáp trụ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ore",
+    "trans_100": "Quặng",
+    "trans_50": "Ore",
+    "category": "Vật phẩm / Nguyên liệu",
+    "context_description": "Khoáng sản thô khai thác từ mạch đá bằng cuốc chim (Pickaxe).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Pickaxe",
+    "trans_100": "Cuốc Chim",
+    "trans_50": "Pickaxe",
+    "category": "Vật phẩm / Dụng cụ",
+    "context_description": "Dụng cụ dùng để đào quặng tại các mạch khoáng sản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Woodcutter's Axe",
+    "trans_100": "Rìu Đốn Củi",
+    "trans_50": "Woodcutter's Axe",
+    "category": "Vật phẩm / Dụng cụ",
+    "context_description": "Rìu dùng để chặt củi tại gốc chặt gỗ kiếm vàng hoặc làm tên.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Torch",
+    "trans_100": "Ngọn Đuốc",
+    "trans_50": "Torch",
+    "category": "Vật phẩm / Dụng cụ",
+    "context_description": "Dụng cụ thắp sáng hang tối và giữ ấm trong Chế độ Sinh tồn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Backpack",
+    "trans_100": "Ba Lô",
+    "trans_50": "Backpack",
+    "category": "Vật phẩm / Anniversary Edition",
+    "context_description": "Trang bị đeo lưng tăng Tải Trọng và cộng chỉ số phụ trong gói Creation Club.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Camping",
+    "trans_100": "Cắm Trại",
+    "trans_50": "Camping",
+    "category": "Gameplay / Anniversary Edition",
+    "context_description": "Tính năng dựng lều và đốt lửa sưởi ấm ngoài trời hoang dã.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Crossbow",
+    "trans_100": "Nỏ",
+    "trans_50": "Crossbow",
+    "category": "Vũ khí / DLC Dawnguard",
+    "context_description": "Vũ khí tầm xa nạp tên sẵn (Bolt), sát thương cao và xuyên giáp tốt, đặc trưng của Hội Vệ Bình Minh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Greatsword",
+    "trans_100": "Đại Kiếm",
+    "trans_50": "Greatsword",
+    "category": "Vũ khí / Hai tay",
+    "context_description": "Kiếm hai tay có tốc độ nhanh nhất trong nhóm Vũ Khí Hai Tay.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Battleaxe",
+    "trans_100": "Đại Rìu",
+    "trans_50": "Battleaxe",
+    "category": "Vũ khí / Hai tay",
+    "context_description": "Rìu chiến hai tay cân bằng giữa sát thương và tốc độ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Warhammer",
+    "trans_100": "Búa Chiến",
+    "trans_50": "Warhammer",
+    "category": "Vũ khí / Hai tay",
+    "context_description": "Vũ khí hai tay đánh chậm nhất nhưng sát thương cơ bản và xuyên giáp cao nhất.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "War Axe",
+    "trans_100": "Rìu Chiến",
+    "trans_50": "War Axe",
+    "category": "Vũ khí / Một tay",
+    "context_description": "Rìu một tay mạnh hơn kiếm và có thể gây chảy máu nhờ Tài Năng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Mace",
+    "trans_100": "Chùy",
+    "trans_50": "Mace",
+    "category": "Vũ khí / Một tay",
+    "context_description": "Vũ khí một tay đập nát giáp nặng tốt nhất.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dagger",
+    "trans_100": "Dao Găm",
+    "trans_50": "Dagger",
+    "category": "Vũ khí / Một tay",
+    "context_description": "Vũ khí nhẹ nhất, đánh nhanh nhất, không gây tiếng động khi đánh lén.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Staff",
+    "trans_100": "Quyền Trượng",
+    "trans_50": "Staff",
+    "category": "Vũ khí / Ma pháp",
+    "context_description": "Gậy ma pháp bắn phép bằng năng lượng tích sẵn mà không tốn Pháp Lực cá nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Scroll",
+    "trans_100": "Cuộn Phép",
+    "trans_50": "Scroll",
+    "category": "Vật phẩm / Ma pháp",
+    "context_description": "Giấy phép dùng một lần để tung thần chú mạnh mà không cần biết phép hay tốn Pháp Lực.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Amulet of Mara",
+    "trans_100": "Bùa Hộ Mệnh Mara",
+    "trans_50": "Amulet of Mara",
+    "category": "Vật phẩm / Hôn nhân",
+    "context_description": "Dây chuyền biểu tượng nữ thần Mara; đeo vào sẽ mở tùy chọn cầu hôn với các NPC đủ thiện cảm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Amulet of Talos",
+    "trans_100": "Bùa Hộ Mệnh Talos",
+    "trans_50": "Amulet of Talos",
+    "category": "Vật phẩm / Tôn giáo",
+    "context_description": "Dây chuyền giảm 20% thời gian hồi chiêu giữa các Tiếng Thét Thu'um.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Black-Briar Mead",
+    "trans_100": "Rượu Mật Black-Briar",
+    "trans_50": "Black-Briar Mead",
+    "category": "Vật phẩm / Đồ uống",
+    "context_description": "Thương hiệu rượu mật ong độc quyền khét tiếng của gia tộc Black-Briar tại Riften.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Honningbrew Mead",
+    "trans_100": "Rượu Mật Honningbrew",
+    "trans_50": "Honningbrew Mead",
+    "category": "Vật phẩm / Đồ uống",
+    "context_description": "Thương hiệu rượu mật ong đối thủ của Black-Briar nằm ngay ngoài thành Whiterun.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Elsweyr Fondue",
+    "trans_100": "Phô Mai Hầm Elsweyr",
+    "trans_50": "Elsweyr Fondue",
+    "category": "Vật phẩm / Thức ăn",
+    "context_description": "Món ăn nấu từ phô mai, bia và Đường Mặt Trăng giúp tăng mạnh và hồi Pháp Lực.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vegetable Soup",
+    "trans_100": "Súp Rau Củ",
+    "trans_50": "Vegetable Soup",
+    "category": "Vật phẩm / Thức ăn",
+    "context_description": "Món súp dân dã cực kỳ hữu dụng giúp hồi liên tục 1 Thể Lực và 1 Máu mỗi giây suốt 12 phút.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Jarrin Root",
+    "trans_100": "Rễ Cây Jarrin",
+    "trans_50": "Jarrin Root",
+    "category": "Nguyên liệu / Nhiệm vụ",
+    "context_description": "Kịch độc chết người cực hiếm mà Astrid đưa cho người chơi trong âm mưu ám sát Hoàng Đế.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Deathbell",
+    "trans_100": "Hoa Chuông Tử Thần",
+    "trans_50": "Deathbell",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Loài hoa tím mọc ở đầm lầy Hjaalmarch, nguyên liệu hàng đầu để chế độc gây sát thương Máu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Nightshade",
+    "trans_100": "Cỏ Đêm",
+    "trans_50": "Nightshade",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Loài hoa tím sẫm thường mọc quanh nghĩa trang, dùng trong Nghi Lễ Đen và chế độc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blue Mountain Flower",
+    "trans_100": "Hoa Núi Xanh",
+    "trans_50": "Blue Mountain Flower",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Loài hoa mọc đầy ven đường Skyrim, nguyên liệu phổ biến nhất để chế Thuốc Hồi Máu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wheat",
+    "trans_100": "Lúa Mì",
+    "trans_50": "Wheat",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Nông sản phổ biến tại các trang trại, kết hợp Hoa Núi Xanh tạo thuốc vừa hồi vừa tăng Máu tối đa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frost Salts",
+    "trans_100": "Muối Băng",
+    "trans_50": "Frost Salts",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Tinh thể lạnh giá thu từ Atronach Băng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fire Salts",
+    "trans_100": "Muối Lửa",
+    "trans_50": "Fire Salts",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Tinh thể nóng rực thu từ Atronach Lửa, cũng dùng đốt lò rèn cho Balimund ở Riften.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Void Salts",
+    "trans_100": "Muối Hư Vô",
+    "trans_50": "Void Salts",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Tinh thể tím thu từ Atronach Sét.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ectoplasm",
+    "trans_100": "Linh Chất",
+    "trans_50": "Ectoplasm",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Chất phát sáng còn sót lại sau khi tiêu diệt hồn ma.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vampire Dust",
+    "trans_100": "Tro Ma Cà Rồng",
+    "trans_50": "Vampire Dust",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Đống tro còn lại khi hạ gục Ma Cà Rồng, dùng chế thuốc Tàng Hình và Hồi Máu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bone Meal",
+    "trans_100": "Bột Xương",
+    "trans_50": "Bone Meal",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Bột nghiền từ xương bộ xương và Draugr.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Glow Dust",
+    "trans_100": "Bụi Phát Sáng",
+    "trans_50": "Glow Dust",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Bụi phép lấp lánh thu từ Wisp và Wispmother.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Chaurus Eggs",
+    "trans_100": "Trứng Chaurus",
+    "trans_50": "Chaurus Eggs",
+    "category": "Nguyên liệu / Giả kim",
+    "context_description": "Trứng phát sáng trong ổ Falmer, nguyên liệu chế thuốc Tàng Hình.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon Scales",
+    "trans_100": "Vảy Rồng",
+    "trans_50": "Dragon Scales",
+    "category": "Nguyên liệu / Rèn đúc",
+    "context_description": "Vảy cứng thu từ xác rồng để rèn giáp nhẹ Vảy Rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon Bones",
+    "trans_100": "Xương Rồng",
+    "trans_50": "Dragon Bones",
+    "category": "Nguyên liệu / Rèn đúc",
+    "context_description": "Xương nặng thu từ xác rồng để rèn vũ khí và giáp nặng Xương Rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stones of Barenziah",
+    "trans_100": "Đá Quý Barenziah",
+    "trans_50": "Stones of Barenziah",
+    "category": "Vật phẩm nhiệm vụ",
+    "context_description": "24 viên đá quý hiếm nằm rải rác khắp Skyrim dùng để phục hồi Vương Miện Barenziah cho Hội Đạo Chích.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Crown of Barenziah",
+    "trans_100": "Vương Miện Barenziah",
+    "trans_50": "Crown of Barenziah",
+    "category": "Cổ vật / Hội Đạo Chích",
+    "context_description": "Báu vật hoàng gia của nữ hoàng Dunmer Barenziah, ban phước Prowler's Profit tìm thấy cực nhiều đá quý trong rương.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Jagged Crown",
+    "trans_100": "Vương Miện Răng Cưa",
+    "trans_50": "Jagged Crown",
+    "category": "Cổ vật / Nội chiến",
+    "context_description": "Vương miện cổ làm từ xương và răng rồng của các Đại Vương Skyrim đầu tiên, biểu tượng tranh giành giữa Đế Chế và Stormcloaks.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Horn of Jurgen Windcaller",
+    "trans_100": "Tù Và Jurgen Windcaller",
+    "trans_50": "Horn of Jurgen Windcaller",
+    "category": "Vật phẩm nhiệm vụ",
+    "context_description": "Thánh vật của người sáng lập Các Bậc Râu Xám đặt trong hầm mộ Ustengrav, bị Delphine lấy trước để hẹn gặp Long Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ustengrav",
+    "trans_100": "Hầm Mộ Ustengrav",
+    "trans_50": "Ustengrav",
+    "category": "Địa danh / Hầm mộ",
+    "context_description": "Lăng mộ cổ ở vùng đầm lầy Hjaalmarch, nơi Các Bậc Râu Xám cử Long Nhân tới thử thách lấy Tù Và.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Saarthal",
+    "trans_100": "Tàn Tích Saarthal",
+    "trans_50": "Saarthal",
+    "category": "Địa danh / Di tích",
+    "context_description": "Thành phố cổ đầu tiên của loài người tại Skyrim bị Tiên Tuyết thiêu rụi trong Đêm Đẫm Lệ (Night of Tears), nơi tìm thấy Con Mắt Magnus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Night of Tears",
+    "trans_100": "Đêm Đẫm Lệ",
+    "trans_50": "Night of Tears",
+    "category": "Lịch sử / Lore",
+    "context_description": "Cuộc thảm sát người định cư Nord tại Saarthal do Tiên Tuyết thực hiện thời cổ đại, dẫn tới cuộc trả thù của Ysgramor và 500 Chiến Hữu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Red Mountain",
+    "trans_100": "Núi Đỏ",
+    "trans_50": "Red Mountain",
+    "category": "Địa danh / Lịch sử",
+    "context_description": "Ngọn núi lửa khổng lồ ở Morrowind đã phun trào năm 4E 5 (Red Year), đẩy hàng nghìn người Dunmer sang tị nạn ở Skyrim và Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Red Year",
+    "trans_100": "Năm Đỏ",
+    "trans_50": "Red Year",
+    "category": "Lịch sử / Lore",
+    "context_description": "Thảm họa năm 4E 5 khi mặt trăng giả Baar Dau rơi xuống Vivec khiến Núi Đỏ phun trào hủy diệt phần lớn Morrowind.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Markarth Incident",
+    "trans_100": "Biến Cố Markarth",
+    "trans_50": "Markarth Incident",
+    "category": "Lịch sử / Nội chiến",
+    "context_description": "Sự kiện Ulfric giải phóng Markarth khỏi tay Forsworn năm 4E 176 rồi bị Đế Chế bắt giam theo sức ép Thalmor, khoét sâu hận thù nội chiến.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Great Collapse",
+    "trans_100": "Vụ Đại Sụp Đổ",
+    "trans_50": "Great Collapse",
+    "category": "Lịch sử / Winterhold",
+    "context_description": "Thảm họa sóng thần năm 4E 122 cuốn trôi gần hết thành phố Winterhold xuống Biển Ma nhưng riêng Học Viện Pháp Sư vẫn trụ vững.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Midden",
+    "trans_100": "Hầm Ngầm Midden",
+    "trans_50": "Midden",
+    "category": "Địa danh / Winterhold",
+    "context_description": "Mê cung băng giá đầy bí mật đen tối nằm ngay dưới nền Học Viện Winterhold, nơi đặt Lò Rèn Atronach.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Atronach Forge",
+    "trans_100": "Lò Rèn Atronach",
+    "trans_50": "Atronach Forge",
+    "category": "Chế tạo / Ma pháp",
+    "context_description": "Bệ tế cổ trong Hầm Ngầm Midden cho phép triệu hồi vật phẩm, sách phép và trang bị Daedra từ Oblivion.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sleeping Giant Inn",
+    "trans_100": "Quán Trọ Người Khổng Lồ Ngủ",
+    "trans_50": "Sleeping Giant Inn",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ làng Riverwood do Delphine và Orgnar quản lý, ẩn giấu căn phòng bí mật của The Blades.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Candlehearth Hall",
+    "trans_100": "Quán Lò Nến",
+    "trans_50": "Candlehearth Hall",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ cổ ấm cúng tại Windhelm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Winking Skeever",
+    "trans_100": "Quán Chuột Nháy Mắt",
+    "trans_50": "The Winking Skeever",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ sầm uất nhất tại thủ đô Solitude.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Bee and Barb",
+    "trans_100": "Quán Ong Và Gai",
+    "trans_50": "The Bee and Barb",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ do cặp vợ chồng Argonian Keerava và Talen-Jei điều hành tại trung tâm Riften.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Silver-Blood Inn",
+    "trans_100": "Quán Trọ Máu Bạc",
+    "trans_50": "Silver-Blood Inn",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ chính tại thành đá Markarth.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Frozen Hearth",
+    "trans_100": "Quán Lò Sưởi Băng Giá",
+    "trans_50": "The Frozen Hearth",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ duy nhất còn sót lại tại thị trấn đổ nát Winterhold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dead Man's Drink",
+    "trans_100": "Quán Chén Người Chết",
+    "trans_50": "Dead Man's Drink",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ mang tên đặc trưng của thị trấn nghĩa trang Falkreath.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Moorside Inn",
+    "trans_100": "Quán Trọ Bờ Đầm",
+    "trans_50": "Moorside Inn",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ tại thị trấn đầm lầy Morthal.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Windpeak Inn",
+    "trans_100": "Quán Trọ Đỉnh Gió",
+    "trans_50": "Windpeak Inn",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ tại thị trấn cảng băng giá Dawnstar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vilemyr Inn",
+    "trans_100": "Quán Trọ Vilemyr",
+    "trans_50": "Vilemyr Inn",
+    "category": "Địa danh / Quán trọ",
+    "context_description": "Quán trọ nhỏ tại làng Ivarstead dưới chân núi High Hrothgar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Drunken Huntsman",
+    "trans_100": "Quán Thợ Săn Say Xỉn",
+    "trans_50": "The Drunken Huntsman",
+    "category": "Địa danh / Whiterun",
+    "context_description": "Quán rượu kiêm cửa hàng cung tên gần cổng chính Whiterun.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Warmaiden's",
+    "trans_100": "Lò Rèn Nữ Chiến Binh",
+    "trans_50": "Warmaiden's",
+    "category": "Địa danh / Whiterun",
+    "context_description": "Tiệm rèn nổi tiếng ngay cổng vào Whiterun do Adrianne Avenicci và Ulfberth War-Bear điều hành.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Arcadia's Cauldron",
+    "trans_100": "Tiệm Thuốc Vạc Arcadia",
+    "trans_50": "Arcadia's Cauldron",
+    "category": "Địa danh / Whiterun",
+    "context_description": "Cửa hàng giả kim tại khu chợ Whiterun do bà Arcadia làm chủ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Radiant Raiment",
+    "trans_100": "Tiệm Y Phục Lộng Lẫy",
+    "trans_50": "Radiant Raiment",
+    "category": "Địa danh / Solitude",
+    "context_description": "Cửa hàng trang phục quý tộc sang trọng (và nổi tiếng khó tính) tại Solitude.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Temple of Kynareth",
+    "trans_100": "Đền Thờ Kynareth",
+    "trans_50": "Temple of Kynareth",
+    "category": "Địa danh / Tôn giáo",
+    "context_description": "Ngôi đền chữa bệnh nằm cạnh cây cổ thụ Gildergreen tại Whiterun.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Gildergreen",
+    "trans_100": "Cây Cổ Thụ Gildergreen",
+    "trans_50": "Gildergreen",
+    "category": "Địa danh / Whiterun",
+    "context_description": "Cây hoa cổ thiêng liêng chết héo giữa quảng trường Whiterun, nhánh chiết từ Đại Thụ Eldergleam.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Eldergleam Sanctuary",
+    "trans_100": "Thánh Tích Đại Thụ Eldergleam",
+    "trans_50": "Eldergleam Sanctuary",
+    "category": "Địa danh / Di tích",
+    "context_description": "Hang động thiên nhiên tuyệt đẹp nơi mọc cây mẹ Eldergleam linh thiêng của nữ thần Kynareth.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Temple of Mara",
+    "trans_100": "Đền Thờ Mara",
+    "trans_50": "Temple of Mara",
+    "category": "Địa danh / Tôn giáo",
+    "context_description": "Ngôi đền của nữ thần Tình Yêu tại Riften, nơi tổ chức mọi lễ cưới trong Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Temple of Dibella",
+    "trans_100": "Đền Thờ Dibella",
+    "trans_50": "Temple of Dibella",
+    "category": "Địa danh / Tôn giáo",
+    "context_description": "Ngôi đền của nữ thần Sắc Đẹp nằm trên cao tại Markarth.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Temple of the Divines",
+    "trans_100": "Đền Thờ Các Vị Thần",
+    "trans_50": "Temple of the Divines",
+    "category": "Địa danh / Tôn giáo",
+    "context_description": "Đại điện thờ Bát Thần tại thủ đô Solitude.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hall of the Dead",
+    "trans_100": "Điện An Nghỉ",
+    "trans_50": "Hall of the Dead",
+    "category": "Địa danh / Tôn giáo",
+    "context_description": "Hầm mộ lưu giữ tro cốt và bia mộ người khuất tại các thành phố lớn của Skyrim dưới sự bảo trợ của Arkay.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Thalmor Embassy",
+    "trans_100": "Đại Sứ Quán Thalmor",
+    "trans_50": "Thalmor Embassy",
+    "category": "Địa danh / Nhiệm vụ",
+    "context_description": "Dinh thự kiên cố của Thalmor phía bắc Solitude do Đại sứ Elenwen đứng đầu, nơi người chơi đột nhập thu thập mật thư.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Elenwen",
+    "trans_100": "Elenwen",
+    "trans_50": "Elenwen",
+    "category": "Nhân vật / Thalmor",
+    "context_description": "Nữ đại sứ Thalmor đầu tiên tại Skyrim, quyền lực, kiêu căng và luôn tìm cách kéo dài cuộc Nội chiến Skyrim.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Northwatch Keep",
+    "trans_100": "Pháo Đài Canh Bắc",
+    "trans_50": "Northwatch Keep",
+    "category": "Địa danh / Pháo đài",
+    "context_description": "Pháo đài nhà tù của Thalmor dọc bờ biển tây bắc nơi giam giữ Thorald Gray-Mane.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Battle-Born",
+    "trans_100": "Gia Tộc Battle-Born",
+    "trans_50": "Battle-Born",
+    "category": "Gia tộc / Whiterun",
+    "context_description": "Đại gia tộc giàu có ủng hộ Đế Chế tại Whiterun, kình địch gay gắt với gia tộc Gray-Mane.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gray-Mane",
+    "trans_100": "Gia Tộc Gray-Mane",
+    "trans_50": "Gray-Mane",
+    "category": "Gia tộc / Whiterun",
+    "context_description": "Gia tộc truyền thống ủng hộ Stormcloaks tại Whiterun, nổi tiếng với thợ rèn Eorlund Gray-Mane.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Silver-Blood",
+    "trans_100": "Gia Tộc Silver-Blood",
+    "trans_50": "Silver-Blood",
+    "category": "Gia tộc / Markarth",
+    "context_description": "Gia tộc tài phiệt kiểm soát mỏ bạc Cidhna và quyền lực ngầm tại Markarth.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Black-Briar",
+    "trans_100": "Gia Tộc Black-Briar",
+    "trans_50": "Black-Briar",
+    "category": "Gia tộc / Riften",
+    "context_description": "Gia tộc giàu có và tàn nhẫn thao túng toàn bộ kinh tế và chính trị Riften dưới tay Maven Black-Briar.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Shatter-Shield",
+    "trans_100": "Gia Tộc Shatter-Shield",
+    "trans_50": "Shatter-Shield",
+    "category": "Gia tộc / Windhelm",
+    "context_description": "Gia tộc thương nhân vận tải biển lâu đời tại Windhelm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Grey-Mane",
+    "trans_100": "Gia Tộc Gray-Mane",
+    "trans_50": "Grey-Mane",
+    "category": "Gia tộc / Whiterun",
+    "context_description": "Biến thể chính tả xuất hiện trong một số văn bản của gia tộc Gray-Mane.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Saints and Seducers",
+    "trans_100": "Thánh Nhân Và Kẻ Mê Hoặc",
+    "trans_50": "Saints and Seducers",
+    "category": "Nhiệm vụ / Anniversary Edition",
+    "context_description": "Gói mở rộng Creation Club xoay quanh hai phe Daedra (Golden Saints & Dark Seducers) từ cõi Shivering Isles của Sheogorath.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rare Curios",
+    "trans_100": "Kỳ Vật Hiếm",
+    "trans_50": "Rare Curios",
+    "category": "Vật phẩm / Anniversary Edition",
+    "context_description": "Gói Creation Club bổ sung nguyên liệu giả kim, mũi tên và cổ vật ngoại lai bán qua các đoàn buôn Khajiit.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Golden Saint",
+    "trans_100": "Thánh Nhân Vàng",
+    "trans_50": "Golden Saint",
+    "category": "Sinh vật / Daedra",
+    "context_description": "Chiến binh Daedra mặc giáp vàng thuộc phe Mania của Sheogorath (xuất hiện trong Saints and Seducers).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dark Seducer",
+    "trans_100": "Kẻ Mê Hoặc Hắc Ám",
+    "trans_50": "Dark Seducer",
+    "category": "Sinh vật / Daedra",
+    "context_description": "Chiến binh Daedra mặc giáp tím đen thuộc phe Dementia của Sheogorath.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Shivering Isles",
+    "trans_100": "Quần Đảo Run Rẩy",
+    "trans_50": "Shivering Isles",
+    "category": "Thế giới / Cõi Oblivion",
+    "context_description": "Lãnh địa của Hoàng Tử Daedra Điên Loạn Sheogorath, chia hai nửa Mania và Dementia.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hunting Grounds",
+    "trans_100": "Bãi Săn Vĩnh Hằng",
+    "trans_50": "Hunting Grounds",
+    "category": "Thế giới / Cõi Oblivion",
+    "context_description": "Lãnh địa rừng thẳm của Hoàng Tử Daedra Hircine, nơi linh hồn Người Sói tụ hội sau khi chết.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Coldharbour",
+    "trans_100": "Cõi Coldharbour",
+    "trans_50": "Coldharbour",
+    "category": "Thế giới / Cõi Oblivion",
+    "context_description": "Lãnh địa tăm tối đổ nát của Hoàng Tử Daedra Molag Bal.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Deadlands",
+    "trans_100": "Vùng Đất Chết",
+    "trans_50": "Deadlands",
+    "category": "Thế giới / Cõi Oblivion",
+    "context_description": "Lãnh địa dung nham bốc cháy của Hoàng Tử Daedra Mehrunes Dagon.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Evergloam",
+    "trans_100": "Cõi Chạng Vạng Vĩnh Hằng",
+    "trans_50": "Evergloam",
+    "category": "Thế giới / Cõi Oblivion",
+    "context_description": "Lãnh địa bóng đêm của Hoàng Tử Daedra Nocturnal.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Cause",
+    "trans_100": "Chính Nghĩa Bình Minh",
+    "trans_50": "The Cause",
+    "category": "Nhiệm vụ / Anniversary Edition",
+    "context_description": "Gói mở rộng Creation Club khi tà giáo Mythic Dawn âm mưu mở lại cánh cổng Oblivion tới Deadlands.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ghosts of the Tribunal",
+    "trans_100": "Bóng Ma Tam Thần",
+    "trans_50": "Ghosts of the Tribunal",
+    "category": "Nhiệm vụ / Anniversary Edition",
+    "context_description": "Gói Creation Club trên Solstheim liên quan tới di sản bộ ba vị thần cổ của Morrowind (Almalexia, Sotha Sil, Vivec).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ayleid",
+    "trans_100": "Tiên Cổ Ayleid",
+    "trans_50": "Ayleid",
+    "category": "Chủng tộc cổ đại",
+    "context_description": "Nền văn minh tiên cổ từng thống trị Cyrodiil, xuất hiện trong tàn tích của gói The Cause.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Umbra",
+    "trans_100": "Kiếm Umbra",
+    "trans_50": "Umbra",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Thanh đại kiếm bị nguyền có ý thức riêng chuyên nuốt chửng linh hồn gắn với Clavicus Vile.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Chrysamere",
+    "trans_100": "Đại Kiếm Chrysamere",
+    "trans_50": "Chrysamere",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Thanh kiếm hiệp sĩ huyền thoại (Paladin's Blade) có khả năng kháng lửa và phản phép.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Goldbrand",
+    "trans_100": "Kim Kiếm Goldbrand",
+    "trans_50": "Goldbrand",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Thanh katana vàng bốc lửa huyền thoại gắn với Hoàng Tử Daedra Boethiah.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Gray Cowl of Nocturnal",
+    "trans_100": "Mũ Trùm Xám Nocturnal",
+    "trans_50": "Gray Cowl of Nocturnal",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Chiếc mũ trùm huyền thoại của bậc thầy đạo chích Gray Fox, che giấu hoàn toàn danh tính người đội.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Staff of Sheogorath",
+    "trans_100": "Quyền Trượng Sheogorath",
+    "trans_50": "Staff of Sheogorath",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Quyền trượng quyền năng làm bất động toàn bộ kẻ địch trong vùng ảnh hưởng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wraithguard",
+    "trans_100": "Hộ Uyển Wraithguard",
+    "trans_50": "Wraithguard",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Găng tay Dwemer cổ đại từng thuộc bộ ba công cụ của Kagrenac (cùng Sunder và Keening).",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Keening",
+    "trans_100": "Dao Găm Keening",
+    "trans_50": "Keening",
+    "category": "Cổ vật / Dwemer",
+    "context_description": "Một trong ba công cụ Dwemer cổ của Kagrenac dùng tác động vào Trái Tim Lorkhan, xuất hiện trong nhiệm vụ Arniel Gane.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Sunder",
+    "trans_100": "Búa Sunder",
+    "trans_50": "Sunder",
+    "category": "Cổ vật / Anniversary Edition",
+    "context_description": "Chiếc búa Dwemer huyền thoại của Kagrenac nằm trong bộ ba cùng Wraithguard và Keening.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Quest Journal",
+    "trans_100": "Nhật Ký Nhiệm Vụ",
+    "trans_50": "Quest Journal",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Sổ ghi chép toàn bộ nhiệm vụ chính, phụ và lịch sử hành trình của người chơi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "World Map",
+    "trans_100": "Bản Đồ Thế Giới",
+    "trans_50": "World Map",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Bản đồ 3D toàn tỉnh Skyrim và đảo Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Local Map",
+    "trans_100": "Bản Đồ Khu Vực",
+    "trans_50": "Local Map",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Bản đồ chi tiết bên trong thành phố, nhà cửa hoặc hầm ngục.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Active Effects",
+    "trans_100": "Hiệu Ứng Đang Có",
+    "trans_50": "Active Effects",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Danh sách mọi bùa lợi, phước lành, bệnh lý và lời nguyền đang tác động lên nhân vật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Favorites",
+    "trans_100": "Yêu Thích",
+    "trans_50": "Favorites",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Danh sách truy cập nhanh vũ khí, phép thuật, Tiếng Thét và thuốc hay dùng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Inventory",
+    "trans_100": "Túi Đồ",
+    "trans_50": "Inventory",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Kho chứa toàn bộ vũ khí, giáp trụ, thuốc, sách và vật phẩm mang theo.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Magic",
+    "trans_100": "Phép Thuật",
+    "trans_50": "Magic",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Danh mục toàn bộ thần chú, Tiếng Thét Thu'um, Năng lực chủng tộc và Hiệu ứng đang có.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Skills",
+    "trans_100": "Kỹ Năng",
+    "trans_50": "Skills",
+    "category": "Giao diện / Hệ thống",
+    "context_description": "Bầu trời chòm sao gồm 18 cây kỹ năng và các Tài Năng (Perk).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bounty Collector",
+    "trans_100": "Kẻ Thu Tiền Truy Nã",
+    "trans_50": "Bounty Collector",
+    "category": "NPC / Ngẫu nhiên",
+    "context_description": "Kẻ săn tiền thưởng đi tìm người chơi khi có mức truy nã cao tại một Hold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Courier",
+    "trans_100": "Người Đưa Thư",
+    "trans_50": "Courier",
+    "category": "NPC / Hệ thống",
+    "context_description": "Anh chàng đưa thư mẫn cán tìm ra Long Nhân ở bất kỳ đâu trên khắp Skyrim để giao mật thư và lời mời.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Carriage Driver",
+    "trans_100": "Người Đánh Xe Ngựa",
+    "trans_50": "Carriage Driver",
+    "category": "NPC / Dịch vụ",
+    "context_description": "Người lái xe ngựa thuê đỗ trước chuồng ngựa các thành lớn, giúp di chuyển nhanh giữa 9 thủ phủ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ferryman",
+    "trans_100": "Người Chèo Đò",
+    "trans_50": "Ferryman",
+    "category": "NPC / Dịch vụ",
+    "context_description": "Người lái thuyền chở khách dọc các bến cảng phía bắc (Dawnstar, Solitude, Windhelm, Castle Volkihar).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "House Steward",
+    "trans_100": "Quản Gia",
+    "trans_50": "House Steward",
+    "category": "NPC / DLC Hearthfire",
+    "context_description": "Bạn đồng hành được bổ nhiệm quản lý dinh thự tự xây, mua vật liệu, gia súc và thuê người đánh xe.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bard",
+    "trans_100": "Thi Sĩ Hát Rong",
+    "trans_50": "Bard",
+    "category": "NPC / Văn hóa",
+    "context_description": "Nghệ sĩ chơi đàn lute, sáo và hát sử thi Nord tại các quán trọ và cung điện Jarl.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Guard",
+    "trans_100": "Lính Gác",
+    "trans_50": "Guard",
+    "category": "NPC / Thành phố",
+    "context_description": "Binh lính tuần tra giữ gìn trật tự tại các thành phố và thị trấn thuộc 9 Hold.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bandit",
+    "trans_100": "Cướp Đường",
+    "trans_50": "Bandit",
+    "category": "Kẻ địch / Chung",
+    "context_description": "Bọn cướp sống trong pháo đài bỏ hoang, hầm mỏ và phục kích lữ khách dọc đường.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Necromancer",
+    "trans_100": "Pháp Sư Chiêu Hồn",
+    "trans_50": "Necromancer",
+    "category": "Kẻ địch / Ma pháp",
+    "context_description": "Pháp sư hắc ám chuyên dựng xác sống và thực hiện thí nghiệm linh hồn cấm kỵ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Warlock",
+    "trans_100": "Tà Pháp Sư",
+    "trans_50": "Warlock",
+    "category": "Kẻ địch / Ma pháp",
+    "context_description": "Pháp sư thù địch sống trong pháo đài và hang động, chuyên dùng phép Hủy Diệt và Triệu Hồi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Falmer Shadowmaster",
+    "trans_100": "Bậc Thầy Bóng Tối Falmer",
+    "trans_50": "Falmer Shadowmaster",
+    "category": "Kẻ địch / Cao cấp",
+    "context_description": "Chiến binh – pháp sư bậc cao cực kỳ nguy hiểm của tộc Falmer dưới lòng đất.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Draugr Deathlord",
+    "trans_100": "Chúa Tể Tử Vong Draugr",
+    "trans_50": "Draugr Deathlord",
+    "category": "Kẻ địch / Cao cấp",
+    "context_description": "Chiến binh xác sống bậc cao có thể thi triển Tiếng Thét Unrelenting Force và Disarm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon",
+    "trans_100": "Rồng",
+    "trans_50": "Dragon",
+    "category": "Sinh vật / Boss",
+    "context_description": "Loài sinh vật bất tử cổ đại được Alduin hồi sinh từ các mộ rồng khắp Skyrim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blood Dragon",
+    "trans_100": "Rồng Máu",
+    "trans_50": "Blood Dragon",
+    "category": "Sinh vật / Boss",
+    "context_description": "Loài rồng vảy xanh lục mạnh hơn rồng thường, xuất hiện từ cấp độ trung bình.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frost Dragon",
+    "trans_100": "Rồng Băng",
+    "trans_50": "Frost Dragon",
+    "category": "Sinh vật / Boss",
+    "context_description": "Loài rồng gai trắng xanh chuyên phun hơi thở băng giá và kháng băng mạnh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Elder Dragon",
+    "trans_100": "Rồng Cổ Đại",
+    "trans_50": "Elder Dragon",
+    "category": "Sinh vật / Boss",
+    "context_description": "Loài rồng vảy đồng cổ đại cực kỳ hung hãn ở cấp độ cao.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ancient Dragon",
+    "trans_100": "Rồng Thượng Cổ",
+    "trans_50": "Ancient Dragon",
+    "category": "Sinh vật / Boss",
+    "context_description": "Một trong những loài rồng hùng mạnh nhất Skyrim gốc, vảy đen cam sừng dài.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Revered Dragon",
+    "trans_100": "Rồng Tôn Kính",
+    "trans_50": "Revered Dragon",
+    "category": "Sinh vật / DLC Dawnguard",
+    "context_description": "Loài rồng cánh cam đỏ có chiêu hút sinh lực (Drain Vitality) xuất hiện ở cấp cao.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Legendary Dragon",
+    "trans_100": "Rồng Huyền Thoại",
+    "trans_50": "Legendary Dragon",
+    "category": "Sinh vật / DLC Dawnguard",
+    "context_description": "Chủng rồng hùng mạnh nhất toàn trò chơi, chỉ xuất hiện khi người chơi đạt cấp 78 trở lên.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dwarven Centurion",
+    "trans_100": "Cổ Máy Centurion",
+    "trans_50": "Dwarven Centurion",
+    "category": "Sinh vật / Dwemer",
+    "context_description": "Người máy đồng khổng lồ canh giữ di tích Dwemer, phun hơi nước sôi chết người.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dwarven Sphere",
+    "trans_100": "Cổ Máy Cầu",
+    "trans_50": "Dwarven Sphere",
+    "category": "Sinh vật / Dwemer",
+    "context_description": "Cổ máy tự động lăn tròn rồi bung ra dạng chiến binh cầm kiếm và nỏ mini.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dwarven Spider",
+    "trans_100": "Nhện Máy Dwemer",
+    "trans_50": "Dwarven Spider",
+    "category": "Sinh vật / Dwemer",
+    "context_description": "Cổ máy bảo trì nhỏ hình nhện có thể phóng tia điện.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Gargoyle",
+    "trans_100": "Quỷ Đá Gargoyle",
+    "trans_50": "Gargoyle",
+    "category": "Sinh vật / DLC Dawnguard",
+    "context_description": "Quái vật đá cánh dơi ngụy trang thành tượng trong lâu đài Ma Cà Rồng, có khả năng hút máu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Death Hound",
+    "trans_100": "Chó Săn Tử Thần",
+    "trans_50": "Death Hound",
+    "category": "Sinh vật / DLC Dawnguard",
+    "context_description": "Chó săn mắt đỏ của Ma Cà Rồng gây thêm sát thương băng giá khi cắn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ash Spawn",
+    "trans_100": "Quái Tro Tàn",
+    "trans_50": "Ash Spawn",
+    "category": "Sinh vật / DLC Dragonborn",
+    "context_description": "Sinh vật kết tụ từ tro núi lửa và xương cốt hoành hành quanh Raven Rock trên Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Netch",
+    "trans_100": "Sứa Bay Netch",
+    "trans_50": "Netch",
+    "category": "Sinh vật / DLC Dragonborn",
+    "context_description": "Loài sứa khổng lồ lơ lửng hiền hòa trên bầu trời đảo Solstheim, cung cấp thạch Netch Jelly.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Silt Strider",
+    "trans_100": "Bọ Khổng Lồ Silt Strider",
+    "trans_50": "Silt Strider",
+    "category": "Sinh vật / DLC Dragonborn",
+    "context_description": "Loài côn trùng chân dài khổng lồ đặc trưng của Morrowind; Dusty là cá thể sống sót cuối cùng trên Solstheim.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "All-Maker",
+    "trans_100": "Đấng Tạo Hóa",
+    "trans_50": "All-Maker",
+    "category": "Tôn giáo / DLC Dragonborn",
+    "context_description": "Vị thần tối cao duy nhất trong tín ngưỡng của Bộ tộc Skaal trên Solstheim, biểu trưng qua 6 Tảng Đá Cổ (All-Maker Stones).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "All-Maker Stones",
+    "trans_100": "Sáu Tảng Đá Đấng Tạo Hóa",
+    "trans_50": "All-Maker Stones",
+    "category": "Địa danh / DLC Dragonborn",
+    "context_description": "6 tảng đá thiêng trên Solstheim (Gió, Thú, Đất, Nước, Mặt Trời, Cây) bị Miraak thao túng tâm trí dân đảo xây đền quanh chúng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Unbound",
+    "trans_100": "Thoát Xiềng",
+    "trans_50": "Unbound",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Nhiệm vụ mở màn đầu tiên của Skyrim: sống sót sau cuộc tấn công của Alduin tại Helgen và tìm đường tới Riverwood.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Before the Storm",
+    "trans_100": "Trước Cơn Bão",
+    "trans_50": "Before the Storm",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Nhiệm vụ báo tin rồng tấn công Helgen cho Jarl Balgruuf tại Whiterun.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bleak Falls Barrow (Quest)",
+    "trans_100": "Hầm Mộ Thác Hoang",
+    "trans_50": "Bleak Falls Barrow (Quest)",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Nhiệm vụ thám hiểm Mộ Thác Hoang lấy lại Phiến Đá Rồng cho Farengar và Móng Vuốt Vàng cho Lucan.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragon Rising",
+    "trans_100": "Rồng Trỗi Dậy",
+    "trans_50": "Dragon Rising",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Nhiệm vụ chiến đấu hạ rồng Mirmulnir tại Tháp Canh Phía Tây và thức tỉnh sức mạnh Long Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Way of the Voice",
+    "trans_100": "Đạo Của Tiếng Nói",
+    "trans_50": "The Way of the Voice",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Hành trình leo 7.000 bậc đá lên High Hrothgar gặp mặt Các Bậc Râu Xám.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Diplomatic Immunity",
+    "trans_100": "Quyền Miễn Trừ Ngoại Giao",
+    "trans_50": "Diplomatic Immunity",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Nhiệm vụ giả làm khách mời dự tiệc đột nhập Đại Sứ Quán Thalmor điều tra nguồn gốc loài rồng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Alduin's Bane",
+    "trans_100": "Khắc Tinh Của Alduin",
+    "trans_50": "Alduin's Bane",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Nhiệm vụ đọc Cuộn Thư Cổ Đại trên Yết Hầu Thế Giới để học Tiếng Thét Dragonrend và quyết đấu Alduin.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Season Unending",
+    "trans_100": "Mùa Đông Bất Tận",
+    "trans_50": "Season Unending",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Hội nghị đình chiến giữa Đế Chế và Stormcloaks tổ chức tại High Hrothgar nhằm bắt sống rồng Odahviing.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonslayer",
+    "trans_100": "Kẻ Diệt Rồng",
+    "trans_50": "Dragonslayer",
+    "category": "Nhiệm vụ chính",
+    "context_description": "Trận chiến cuối cùng tại Sovngarde nơi Long Nhân cùng 3 anh hùng Nord cổ đại tiêu diệt Alduin.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dawnguard (DLC)",
+    "trans_100": "Vệ Bình Minh",
+    "trans_50": "Dawnguard (DLC)",
+    "category": "Bản mở rộng",
+    "context_description": "Bản mở rộng lớn đầu tiên xoay quanh cuộc chiến giữa Hội Vệ Bình Minh và Gia tộc Ma Cà Rồng Volkihar.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hearthfire (DLC)",
+    "trans_100": "Lửa Ấm Quê Nhà",
+    "trans_50": "Hearthfire (DLC)",
+    "category": "Bản mở rộng",
+    "context_description": "Bản mở rộng cho phép mua đất, tự xây 3 dinh thự lớn, thuê quản gia và nhận con nuôi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dragonborn (DLC)",
+    "trans_100": "Bản Mở Rộng Long Nhân",
+    "trans_50": "Dragonborn (DLC)",
+    "category": "Bản mở rộng",
+    "context_description": "Bản mở rộng lớn thứ hai đưa người chơi tới đảo Solstheim và cõi Apocrypha đối đầu Long Nhân đầu tiên Miraak.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Unofficial Skyrim Special Edition Patch",
+    "trans_100": "Bản Vá Cộng Đồng USSEP",
+    "trans_50": "USSEP",
+    "category": "Mod / Tương thích",
+    "context_description": "Bản vá sửa hàng nghìn lỗi kịch bản và câu thoại của cộng đồng; SkyrimViLocalizer.dll tự động hỗ trợ ưu tiên Load Order cho USSEP.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bloodscythe",
+    "trans_100": "Lưỡi Hái Máu",
+    "trans_50": "Bloodscythe",
+    "category": "Weapon",
+    "context_description": "Unique curved scimitar of pirate king Haknir Death-Brand (Dragonborn DLC), paired with Soulrender. Use modern Vietnamese 'Lưỡi Hái Máu' in Dịch 100% (avoid wuxia 'Huyết Liềm Đao'); keep 'Bloodscythe' in Dịch 50%.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Soulrender",
+    "trans_100": "Kiếm Xé Hồn",
+    "trans_50": "Soulrender",
+    "category": "Weapon",
+    "context_description": "Unique curved scimitar of pirate king Haknir Death-Brand (Dragonborn DLC), paired with Bloodscythe. Use modern Vietnamese 'Kiếm Xé Hồn' in Dịch 100% (avoid wuxia 'Loan Đao Xé Hồn'); keep 'Soulrender' in Dịch 50%.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Auxiliary",
+    "trans_100": "Lính Phụ Trợ",
+    "trans_50": "Auxiliary",
+    "category": "Title/Rank",
+    "context_description": "Entry-level Civil War rank in the Imperial Legion (Roman auxiliary infantry).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Quaestor",
+    "trans_100": "Quân Nhu Quan",
+    "trans_50": "Quaestor",
+    "category": "Title/Rank",
+    "context_description": "Second Civil War rank in the Imperial Legion above Auxiliary.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Praefect",
+    "trans_100": "Đội Trưởng",
+    "trans_50": "Praefect",
+    "category": "Title/Rank",
+    "context_description": "Third Civil War rank in the Imperial Legion above Quaestor.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tribune",
+    "trans_100": "Tham Mưu Quan",
+    "trans_50": "Tribune",
+    "category": "Title/Rank",
+    "context_description": "Senior Civil War rank in the Imperial Legion just below Legate.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Unblooded",
+    "trans_100": "Chưa Nếm Máu",
+    "trans_50": "Unblooded",
+    "category": "Title/Rank",
+    "context_description": "Entry-level Civil War rank among the Stormcloaks for untested recruits.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ice-Veins",
+    "trans_100": "Mạch Băng",
+    "trans_50": "Ice-Veins",
+    "category": "Title/Rank",
+    "context_description": "Second Civil War rank among the Stormcloaks after proving nerve in battle.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bone-Breaker",
+    "trans_100": "Kẻ Đập Xương",
+    "trans_50": "Bone-Breaker",
+    "category": "Title/Rank",
+    "context_description": "Third Civil War rank among the Stormcloaks.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Snow-Hammer",
+    "trans_100": "Búa Tuyết",
+    "trans_50": "Snow-Hammer",
+    "category": "Title/Rank",
+    "context_description": "Fourth Civil War rank among the Stormcloaks just below Stormblade.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stormblade",
+    "trans_100": "Lưỡi Kiếm Bão",
+    "trans_50": "Stormblade",
+    "category": "Title/Rank",
+    "context_description": "Highest player Civil War rank awarded by Ulfric Stormcloak.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Serpentstone Isle",
+    "trans_100": "Đảo Đá Rắn",
+    "trans_50": "Serpentstone Isle",
+    "category": "Location",
+    "context_description": "Frozen Sea of Ghosts island north of Winterhold used in the Stormcloak initiation test (Joining the Stormcloaks).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hall of Stories",
+    "trans_100": "Đại Sảnh Sử Ký",
+    "trans_50": "Hall of Stories",
+    "category": "Location",
+    "context_description": "Carved mural chamber inside ancient Nordic barrows leading to a Dragon Claw puzzle door.",
+    "do_not_translate": false
+  }
+]
