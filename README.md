@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.4-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.4">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.5-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.5">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-SE%2FAE%20v1.7.104.0%20%2B%203%20DLC%20%2B%2075%20CC-0969da?style=flat-square" alt="Tương thích: SE/AE v1.7.104.0 + 3 DLC + 75 CC">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2899.622%20kh%C3%B3a%20%C3%97%206%20nh%C3%A1nh%29-8250df?style=flat-square" alt="Độ phủ: 100% (99.622 khóa × 6 nhánh)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -95,6 +95,16 @@
 ## 📝 Lịch sử cập nhật
 
 <details open>
+<summary><strong>v1.7.104.0.5 (26/12/2026)</strong> — Tự động sửa lỗi phóng to lệch góc 1/4 màn hình trên Windows High-DPI</summary>
+
+- **Chống phóng to lệch khung hình Borderless (`EnableHighDpiFix=1`):**
+  - Tự động kích hoạt chế độ nhận diện DPI theo từng màn hình (`PerMonitorV2` → `PerMonitorV1` → `ShcorePerMonitor` → `SystemDPIAware`) ngay trước `WinMain`, trước khi `SkyrimSE.exe` khởi tạo cửa sổ không viền (*Borderless*).
+  - Khắc phục triệt để tình trạng Windows đặt tỷ lệ hiển thị `125%–200%` (*Scale*) làm game 1080p/2K/4K bị phóng to lệch góc trên bên trái (chỉ thấy 1/4 màn hình) trên máy mới hoặc sau khi di chuyển thư mục game, không cần chỉnh tay *Compatibility → High DPI settings*.
+  - Có thể bật/tắt linh hoạt bằng khóa `EnableHighDpiFix=1` trong `Data/SKSE/Plugins/SkyrimViLocalizer.ini` (mặc định bật sẵn); biên dịch lại đồng bộ `SkyrimViLocalizer.dll` & `winhttp.dll` (`10/10` kiểm thử `test_harness` đạt `PerMonitorV2`).
+
+</details>
+
+<details>
 <summary><strong>v1.7.104.0.4 (26/12/2026)</strong> — Hậu kiểm đồng âm UI &amp; ngữ dụng 399 dòng qua tường lửa 0-CJK, thêm banner tối giản</summary>
 
 - **Hậu kiểm đồng âm giao diện & ngữ dụng hội thoại (`399` dòng trên `203` phân đoạn, đồng bộ cả 6 nhánh `Việt hóa 100%` / `Bản 50%` × `Nam / Nữ / Phi nhị nguyên`):**
