@@ -1,29 +1,140 @@
-========================================================================
-  VIỆT HÓA THE ELDER SCROLLS V: SKYRIM SPECIAL / ANNIVERSARY EDITION
-  Phiên bản hỗ trợ: Skyrim SE/AE v1.7.104.0 (Base + 3 DLC + 75 Creation Club)
-========================================================================
+# Việt Hóa The Elder Scrolls V: Skyrim Special / Anniversary Edition
 
-1. CÁCH CÀI ĐẶT (CHÉP LÀ CHẠY - AN TOÀN 100% CHO FILE SAVE)
-   - Chép toàn bộ các file và thư mục bên trong 'Thư mục Việt Hóa'
-     (gồm 'winhttp.dll' và thư mục 'Data') dán trực tiếp vào thư mục cài đặt
-     chính của game Skyrim (nơi chứa file SkyrimSE.exe).
-   - Hoặc cài đặt thư mục 'Data' qua Mod Organizer 2 / Vortex nếu bạn đã cài SKSE64.
-   - Nếu muốn gỡ bỏ: chỉ cần xóa 'winhttp.dll', 'Data\SKSE\Plugins\SkyrimViLocalizer*',
-     các file font/cấu hình trong 'Data\Interface\' ('fontconfig.txt', 'fonts_vi.swf',
-     'fonts_bevietnampro.swf') và 'Data\Interface\Inventory components\ItemCard.swf'.
-     File save hoàn toàn không bị ảnh hưởng.
+<p align="center">
+  <img src="Hướng%20dẫn/Media/SkyrimSE_VietHoa_Banner.png" alt="Việt Hóa The Elder Scrolls V: Skyrim SE/AE — Song Bản 100/50 (VNT93)" width="100%">
+</p>
 
-2. PHÍM TẮT ĐIỀU KHIỂN NGAY TRONG GAME
-   - F11 hoặc Ctrl + F10 : Mở bảng tùy chỉnh Việt hóa trực quan.
-   - Ctrl + F9           : Chuyển đổi nhanh Tiếng Việt 100% / Bản 50% / Tiếng Anh.
-   - Ctrl + F12          : Báo lỗi dịch thuật nhanh (ghi câu thoại hiện tại vào report_bugs.txt).
+<p align="center">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.4-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.4">
+  <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-SE%2FAE%20v1.7.104.0%20%2B%203%20DLC%20%2B%2075%20CC-0969da?style=flat-square" alt="Tương thích: SE/AE v1.7.104.0 + 3 DLC + 75 CC">
+  <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2899.622%20kh%C3%B3a%20%C3%97%206%20nh%C3%A1nh%29-8250df?style=flat-square" alt="Độ phủ: 100% (99.622 khóa × 6 nhánh)">
+  <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
+  <img src="https://img.shields.io/badge/Ph%C3%A1t%20h%C3%A0nh-Mi%E1%BB%85n%20ph%C3%AD%20%E2%80%A2%20VNT93-d97706?style=flat-square" alt="Phát hành: Miễn phí • VNT93">
+</p>
 
-3. TÍNH NĂNG NỔI BẬT
-   - 3 chế độ ngôn ngữ chuyển đổi tức thì: Việt hóa 100% | Bản 50% (giữ tên riêng/vật phẩm) | English.
-   - 3 nhánh đại từ nhân xưng (Nam / Nữ / Phi nhị nguyên): Tự động nhận diện giới tính
-     nhân vật hoặc tùy chỉnh tự do trong bảng điều khiển.
-   - 2 bộ font tiếng Việt độ nét cao 2K/4K: Original_VN (giữ nguyên phong cách Skyrim)
-     và BeVietnamPro (hiện đại, dễ đọc).
-   - Hỗ trợ mở rộng dạng mô-đun: Chỉ cần chép thêm file .bin hoặc .json vào thư mục
-     Data\SKSE\Plugins\SkyrimViLocalizer\Modules\ (tự động ưu tiên bản vá USSEP).
-========================================================================
+> [!IMPORTANT]
+> **Dịch bởi AI — Hiệu chỉnh bởi VNT93.**  
+> **Bản dịch này hoàn toàn miễn phí. Nếu bạn phải trả tiền để mua bản dịch này, bạn đã bị lừa.**
+
+---
+
+## 📊 Tổng quan nhanh
+
+| Hạng mục | Thông tin |
+| :--- | :--- |
+| **Tựa game & Nội dung** | ***The Elder Scrolls V: Skyrim Special / Anniversary Edition*** (`v1.7.104.0`) — **Base Game** + **3 DLC** (*Dawnguard, Hearthfire, Dragonborn*) + **75 Creation Club** |
+| **Độ phủ bản dịch** | **`99.622` khóa × `6` nhánh (`597.732` chuỗi — `100%`)** phủ sạch 80 plugin ESM/ESL và toàn bộ giao diện Scaleform |
+| **Chế độ & Xưng hô** | **`Việt hóa 100%`** • **`Bản 50%`** • **`English`** × **3 nhánh đại từ (`Nam` / `Nữ` / `Phi nhị nguyên`)** tự nhận diện theo nhân vật hoặc chọn tự do |
+| **Phông chữ Tiếng Việt** | **`Original_VN`** *(phông gốc Skyrim vector 2K/4K đủ 134/134 dấu, giữ nguyên 9 phông cổ ngữ Daedric/Falmer/Dwemer)* & **`BeVietnamPro`** + tinh chỉnh bố cục `ItemCard.swf` |
+| **Mở rộng & An toàn Save** | Hỗ trợ mở rộng mô-đun `.bin`/`.json` trong `Modules/` (tự động ưu tiên bản vá USSEP) • **An toàn 100% cho file Save** • **0 tệp `.exe`** |
+
+---
+
+## ✨ Tính năng nổi bật
+
+- **3 chế độ ngôn ngữ × 3 nhánh xưng hô chuyển đổi tức thì:**
+  - **`Việt hóa 100%`:** Việt hóa trọn vẹn lời thoại, sách vở, nhiệm vụ, kỹ năng, phép thuật, vật phẩm và địa danh (giữ tên thành phố/vùng biểu tượng như *Whiterun, Solitude, Windhelm, Riften, Sovngarde...* theo chuẩn Canon v2 dễ đọc).
+  - **`Bản 50%`:** Việt hóa tự nhiên lời thoại, nhiệm vụ & sách vở; giữ nguyên tên riêng, kỹ năng, phép thuật và vật phẩm bằng tiếng Anh gốc để tiện tra Wiki / dùng kèm mod.
+  - **`English`:** Trở về tiếng Anh nguyên bản chỉ bằng 1 tổ hợp phím.
+  - **3 nhánh đại từ (`Tự động` / `Nam` / `Nữ` / `Phi nhị nguyên`):** Tự nhận diện giới tính Long Nhân đang chơi hoặc chuyển linh hoạt trong bảng điều khiển.
+- **2 bộ phông chữ vector Scaleform sắc nét ở 2K/4K:** Chọn trực tiếp giữa **`Original_VN`** *(giữ trọn chất sử thi Skyrim)* và **`BeVietnamPro`** *(hiện đại, dễ đọc sách dài)*, đồng thời bảo toàn nguyên vẹn 9 phông cổ ngữ (*Daedric, Falmer, Dwemer, MageScript*).
+- **Kiến trúc mô-đun thông minh & an toàn tuyệt đối cho file Save:** Không cần sửa `.esm`/`.esp`/`.bsa` gốc, tương thích song song cả cài trực tiếp không cần SKSE lẫn cài qua **Mod Organizer 2 / Vortex** khi đã có **SKSE64**.
+
+---
+
+## 📥 Hướng dẫn cài đặt
+
+### Cách 1: Cài trực tiếp (Nhanh nhất — Không cần cài thêm SKSE64)
+1. Mở thư mục cài đặt chính của ***Skyrim Special / Anniversary Edition*** (nơi chứa tệp **`SkyrimSE.exe`**).
+2. Mở **`Thư mục Việt Hóa/`**, chép toàn bộ các mục bên trong (**`winhttp.dll`** và thư mục **`Data/`**) dán trực tiếp vào cạnh tệp **`SkyrimSE.exe`**.
+3. Mở game bình thường và thưởng thức!
+
+### Cách 2: Dành cho người chơi đã cài SKSE64 & dùng Mod Organizer 2 / Vortex
+- Chỉ cần cài thư mục **`Data/`** (bên trong `Thư mục Việt Hóa/`) qua **Mod Organizer 2** hoặc **Vortex** như một mod SKSE bình thường *(không cần chép `winhttp.dll` nếu đã chạy game qua `skse64_loader.exe`)*.
+- **Mở rộng thêm bản dịch mod ngoài:** Chỉ cần chép thêm tệp từ điển `.bin` hoặc `.json` vào `Data/SKSE/Plugins/SkyrimViLocalizer/Modules/` (bản vá USSEP sẽ tự động được ưu tiên).
+
+---
+
+## ⌨️ Phím tắt & Tùy chỉnh trong game
+
+| Phím tắt | Chức năng |
+| :--- | :--- |
+| **`F11`** hoặc **`Ctrl + F10`** | Mở / Đóng bảng tùy chỉnh Việt hóa trực quan (chọn chế độ `Vi100` / `Vi50` / `English`, xưng hô `Auto` / `Nam` / `Nữ` / `Phi nhị nguyên`, bộ phông `Original_VN` / `BeVietnamPro`). |
+| **`Ctrl + F9`** | Chuyển nhanh qua lại **Việt hóa 100% / Bản 50% / English**. |
+| **`Ctrl + F12`** | Báo lỗi dịch thuật nhanh (tự ghi câu thoại hiện tại vào `report_bugs.txt`). |
+
+- Tệp cấu hình: `Data/SKSE/Plugins/SkyrimViLocalizer.ini` • Nhật ký kiểm tra hoạt động: `Data/SKSE/Plugins/SkyrimViLocalizer/SkyrimViLocalizer.log`.
+
+---
+
+## 📁 Cấu trúc thư mục
+
+```text
+13 The Elder Scrolls V Skyrim Special Edition/
+├── README.md                                          # Tài liệu hướng dẫn cài đặt & sử dụng
+├── .gitignore                                         # Quy tắc loại trừ tệp tạm/nhật ký trên GitHub
+├── Thư mục Việt Hóa/                                  # Chép toàn bộ nội dung vào thư mục chứa SkyrimSE.exe
+│   ├── winhttp.dll                                    # Trình nạp trực tiếp (dùng khi không cài SKSE64)
+│   └── Data/
+│       ├── Interface/                                 # fontconfig.txt, fonts_vi.swf, fonts_bevietnampro.swf & ItemCard.swf
+│       └── SKSE/Plugins/
+│           ├── SkyrimViLocalizer.dll                  # Plugin Việt hóa cốt lõi (tương thích cả SKSE64 & winhttp.dll)
+│           ├── SkyrimViLocalizer.ini                  # Cấu hình chế độ, xưng hô & phông chữ
+│           └── SkyrimViLocalizer/                     # 5 gói từ điển LZ4 (dict_*.bin) & kho phông dự phòng
+└── Hướng dẫn/
+    ├── Thu_vien_thuat_ngu.xlsx                        # Bảng Excel tra cứu 575 thuật ngữ chuẩn Canon v2
+    ├── Thu_vien_thuat_ngu_AI.json                     # Từ điển thuật ngữ chuẩn hóa dạng JSON (575 mục)
+    ├── Huong_dan_AI_dich.md                           # Bộ quy chuẩn dịch thuật Skyrim SE/AE (Canon v2)
+    ├── Media/
+    │   └── SkyrimSE_VietHoa_Banner.png                # Banner giới thiệu tối giản (1300×372 PNG)
+    └── NexusMods/                                     # Ảnh bìa & banner giới thiệu NexusMods (1920×1080 & 1300×372)
+```
+
+---
+
+## 📝 Lịch sử cập nhật
+
+<details open>
+<summary><strong>v1.7.104.0.4 (26/12/2026)</strong> — Hậu kiểm đồng âm UI &amp; ngữ dụng 399 dòng qua tường lửa 0-CJK, thêm banner tối giản</summary>
+
+- **Hậu kiểm đồng âm giao diện & ngữ dụng hội thoại (`399` dòng trên `203` phân đoạn, đồng bộ cả 6 nhánh `Việt hóa 100%` / `Bản 50%` × `Nam / Nữ / Phi nhị nguyên`):**
+  - **`17` chỉnh sửa đồng âm UI / Scaleform / tương tác (`RNAM`):** sửa thanh âm lượng `Master` (*Âm lượng tổng* thay vì *Bậc Thầy*), `Effects` (*Hiệu ứng âm thanh*), phím cầm đôi `DWL` / `DWR` (*ĐÔI TRÁI* / *ĐÔI PHẢI*), đồng nhất `Shout` → *Tiếng Gầm* (`$Favorite Shout`, `$Mouse_Shout`, `$Times Shouted`) và sửa `10` nhãn tương tác cá hồi treo `Harvest` → *Lấy* (chủ động loại bỏ `13` dương tính giả từ bản dịch JP/ZH gốc của Bethesda).
+  - **`382` câu thoại** nâng cấp ngữ dụng qua tường lửa `0-CJK` (`126` thán từ, `83` sửa lệch hô ngữ giới tính *lad/lass*, `48` tôn ti thứ bậc, `43` số nhiều ngôi thứ 2, `30` sắc thái đại từ, `25` giọng thô/thẳng thắn, `22` thoại trẻ em, `18` lời thoại lựa chọn...).
+- **Đóng gói lại & kiểm định tự động toàn diện:** Cập nhật 4 gói từ điển LZ4 (`dict_dialogue.bin`, `dict_items_skills.bin`, `dict_books_quests.bin`, `dict_ui_gmst.bin` — `99.622` khóa × `6` nhánh = `597.732` chuỗi), vượt qua toàn bộ cổng kiểm định (`qa_full_corpus_validator`, `test_harness` `10/10`, `test_imgui_check`, `verify_swf_fonts`, `verify_readonly`).
+- **Trình bày kho GitHub:** Bổ sung banner giới thiệu tối giản `1300×372` PNG từ tư liệu gốc của game và chuẩn hóa hiển thị huy hiệu trên `README.md`.
+
+</details>
+
+<details>
+<summary><strong>v1.7.104.0.3 (21/12/2026)</strong> — Bổ sung hook GameSettingCollection &amp; tinh chỉnh phông chữ</summary>
+
+- Bổ sung hook `GameSettingCollection::InsertSetting/ReadSetting`, tinh chỉnh phông `SkyrimBooks_Handwritten_Bold` và bổ sung `README.md`.
+
+</details>
+
+<details>
+<summary><strong>v1.7.104.0.1 (20/12/2026)</strong> — Phát hành bản Việt hóa trọn bộ đầu tiên</summary>
+
+- Việt hóa 100% **`99.622` khóa × `6` nhánh** (Base Game + 3 DLC + 75 Creation Club), tích hợp 2 bộ phông vector `Original_VN` & `BeVietnamPro`, `ItemCard.swf` và bảng điều khiển `F11` / `Ctrl + F10`.
+
+</details>
+
+---
+
+## 🗑️ Gỡ cài đặt (Trở về nguyên bản 100%)
+
+Vào thư mục cài đặt game (nơi chứa `SkyrimSE.exe`) và xóa:
+- `winhttp.dll`
+- `Data/SKSE/Plugins/SkyrimViLocalizer.dll`, `SkyrimViLocalizer.ini`, và thư mục `Data/SKSE/Plugins/SkyrimViLocalizer/`
+- `Data/Interface/fontconfig.txt`, `fonts_vi.swf`, `fonts_bevietnampro.swf` và `Data/Interface/Inventory components/ItemCard.swf`
+
+File Save và dữ liệu gốc của game hoàn toàn không bị ảnh hưởng.
+
+---
+
+## ⚖️ Bản quyền Mã nguồn mở & Ghi công
+
+- **Bản dịch Tiếng Việt & Plugin `SkyrimViLocalizer`:** Dịch bởi **AI** — Hiệu chỉnh bởi **VNT93** (100% miễn phí).
+- **MinHook** (`BSD 2-Clause`), **Dear ImGui** (`MIT License`), **LZ4** (`BSD 2-Clause`).
+- **Be Vietnam Pro** (`SIL Open Font License 1.1`).
+- **Trò chơi gốc:** ***The Elder Scrolls V: Skyrim Special / Anniversary Edition*** thuộc bản quyền của **Bethesda Game Studios**.
