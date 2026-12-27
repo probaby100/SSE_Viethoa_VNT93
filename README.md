@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.5-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.5">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.6-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.6">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-SE%2FAE%20v1.7.104.0%20%2B%203%20DLC%20%2B%2075%20CC-0969da?style=flat-square" alt="Tương thích: SE/AE v1.7.104.0 + 3 DLC + 75 CC">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2899.622%20kh%C3%B3a%20%C3%97%206%20nh%C3%A1nh%29-8250df?style=flat-square" alt="Độ phủ: 100% (99.622 khóa × 6 nhánh)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -80,7 +80,7 @@
 │       └── SKSE/Plugins/
 │           ├── SkyrimViLocalizer.dll                  # Plugin Việt hóa cốt lõi (tương thích cả SKSE64 & winhttp.dll)
 │           ├── SkyrimViLocalizer.ini                  # Cấu hình chế độ, xưng hô & phông chữ
-│           └── SkyrimViLocalizer/                     # 5 gói từ điển LZ4 (dict_*.bin) & kho phông dự phòng
+│           └── SkyrimViLocalizer/                     # 6 gói từ điển & chỉ mục (dict_*.bin) cùng kho phông dự phòng
 └── Hướng dẫn/
     ├── Thu_vien_thuat_ngu.xlsx                        # Bảng Excel tra cứu 575 thuật ngữ chuẩn Canon v2
     ├── Thu_vien_thuat_ngu_AI.json                     # Từ điển thuật ngữ chuẩn hóa dạng JSON (575 mục)
@@ -95,6 +95,19 @@
 ## 📝 Lịch sử cập nhật
 
 <details open>
+<summary><strong>v1.7.104.0.6 (27/12/2026)</strong> — Sửa lỗi tên nhân vật bị đổi thành &quot;Prisoner&quot; / &quot;Tù Nhân&quot; &amp; tăng tương thích modlist nhiều .esp</summary>
+
+- **Bảo vệ tuyệt đối tên nhân vật người chơi & tên vật phẩm tự đặt:**
+  - Khắc phục triệt để lỗi bản ghi gốc của người chơi (`Player` `TESNPC` `0x000007` / `PlayerRef` `0x000014`, StringID `46164`) bị dịch đè thành **`"Prisoner"`** (ở *Bản 50%*) hoặc **`"Tù Nhân"`** (ở *Việt hóa 100%*) trên giao diện và khi lưu vào tệp Save `.ess`, đồng thời giữ nguyên `sPrisoner` để tương thích 100% với màn hình tạo nhân vật gốc, **RaceMenu (`skee64`)** và **Alternate Start**.
+  - Tự động giữ nguyên tên riêng của vũ khí/trang bị do người chơi rèn/phù phép đặt tên hoặc tên mới do mod ngoài đặt (`SetFullName` / SKSE `SetName`).
+  - *Mẹo khôi phục cho file Save cũ đã lỡ lưu tên thành `"Prisoner"` / `"Tù Nhân"`:* Vào game nhấn phím **`~`** mở Console, gõ `showracemenu` → nhấn **`R`** (*Hoàn tất*, không đổi chủng tộc để giữ nguyên chỉ số) → nhập lại tên nhân vật và lưu game.
+- **Tăng mạnh độ phủ tiếng Việt khi cài kèm nhiều mod `.esp` cộng đồng (*USSEP, AI Overhaul, RDO, Lux, JK's Skyrim...*):**
+  - Bổ sung hook `TESTopicInfo::Load` & `TESTopicInfo::GetResponseList` (theo cả chuỗi `DNAM` dùng chung thoại) kết hợp gói chỉ mục `dict_en_map.bin` (`97.458` mã băm Form + `75.686` chuỗi tiếng Anh 1-1 trên `IL`/`DL`/`STR`), giúp các bản ghi gốc bị mod `.esp` không đóng gói `.STRINGS` ghi đè vẫn hiển thị tiếng Việt đầy đủ mà không làm sai lệch nội dung mới của mod.
+  - Ghim tham chiếu `BSStringPool` khi chuyển chuỗi, ngăn thu hồi sớm con trỏ chuỗi gốc trên các modlist nặng và khi chuyển nóng `Ctrl + F9`.
+
+</details>
+
+<details>
 <summary><strong>v1.7.104.0.5 (26/12/2026)</strong> — Tự động sửa lỗi phóng to lệch góc 1/4 màn hình trên Windows High-DPI</summary>
 
 - **Chống phóng to lệch khung hình Borderless (`EnableHighDpiFix=1`):**
