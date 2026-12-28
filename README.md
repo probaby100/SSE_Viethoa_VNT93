@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.6-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.6">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.7-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.7">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-SE%2FAE%20v1.7.104.0%20%2B%203%20DLC%20%2B%2075%20CC-0969da?style=flat-square" alt="Tương thích: SE/AE v1.7.104.0 + 3 DLC + 75 CC">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2899.622%20kh%C3%B3a%20%C3%97%206%20nh%C3%A1nh%29-8250df?style=flat-square" alt="Độ phủ: 100% (99.622 khóa × 6 nhánh)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -95,6 +95,21 @@
 ## 📝 Lịch sử cập nhật
 
 <details open>
+<summary><strong>v1.7.104.0.7 (28/12/2026)</strong> — Sửa dứt điểm lỗi crash khi Fast Travel &amp; tổng kiểm toán xưng hô 2 vòng (323 khóa × 6 nhánh)</summary>
+
+- **Sửa dứt điểm lỗi văng game về màn hình chính (`0xC0000005`) khi Dịch chuyển nhanh (Fast Travel) & khám phá điểm đánh dấu bản đồ:**
+  - Khắc phục lỗi cốt lõi trong bộ phân giải đa kế thừa RTTI `SafeRecoverFormFromSubobject`: đối tượng `ExtraMapMarker::MapMarkerData` (được `SkyrimSE.exe` gọi qua `MapMarkerData::GetLocationName` ngay khi đáp xuống điểm Fast Travel hoặc mở khóa địa điểm mới) kế thừa `TESFullName` độc lập ở `offset = 0` nhưng **không** kế thừa `TESForm`. Phiên bản trước nhận nhầm `MapMarkerData*` là `TESForm*` và giải tham chiếu chuỗi tên địa điểm (`+0x08`) như mảng tệp nguồn, gây văng game tức thì.
+  - Nâng cấp `SafeRecoverFormFromSubobject` duyệt trực tiếp cây phả hệ `RTTIClassHierarchyDescriptor` (`tdTESFormRva` + độ lệch `bcd->mdisp`), từ chối an toàn 100% mọi đối tượng không phải `TESForm` (`MapMarkerData` và các đối tượng đang giải phóng ô bản đồ cũ khi chuyển vùng), đồng thời khôi phục đúng `TESForm*` lệch `+0x20` cho vật thể động `BGSMovableStatic` (cờ hiệu, xe ngựa, cánh quạt cối xay gió tại thành phố).
+  - Gia cố lớp bảo vệ con trỏ chuẩn x64 (`IsCanonicalUserPtr`, kiểm tra biên bảng hàm ảo & hậu tố `.esm/.esp/.esl` có giới hạn trong `ResolveFormOrigin`), loại bỏ cấp phát động/khóa mutex khi nạp đa luồng ở `BGSLocalizedStringIL_Load` / `BGSLocalizedString_Load` và bổ sung bài kiểm thử chống hồi quy `Test 11` (`11/11 PASS`).
+- **Tổng kiểm toán & chuẩn hóa xưng hô toàn diện 2 vòng (`323` khóa duy nhất × `6` nhánh trên toàn bộ `99.622` khóa / `597.732` chuỗi):**
+  - Đối chiếu tín hiệu ngữ pháp 4 ngôn ngữ chính thức (`DE + RU + JP + ZH`) và **`44.188` tệp giọng `BSA VoiceType`**: xác nhận `0` lỗi trên `1.739` câu thoại trẻ em, Rồng cổ đại & Hoàng Tử Daedric, 8 Hộ Vệ (*Housecarls*), Cicero & tộc Khajiit, `45.000+` chuỗi giao diện (`bạn`) và thẻ động `<Alias.Pronoun*>`.
+  - Chấm dứt chia đôi mạch xưng hô và xóa sạch rò rỉ `"chúng tôi"` / xung đột đại từ nội câu (`tôi + ngươi/mày`) cho các nhân vật chủ chốt (*Ulfric Stormcloak, Galmar Stone-Fist, Balgruuf, Vignar Gray-Mane, Kodlak Whitemane, Festus Krex, Maven Black-Briar, Ancano, Thongvor Silver-Blood, Quaranir, Storn Crag-Strider, Othreloth, Dinya Balu, Elisif, Laila, Siddgeir, Igmund, Calcelmo, Urag gro-Shub, Delphine...*), đồng thời bảo toàn xưng hô riêng giữa các NPC trong cảnh dựng sẵn (`SCEN`).
+  - Chuẩn hóa vai vế anh/chị/em theo đúng lore Skyrim (*Farkas* là anh, *Vilkas* là em; *Lilija* là em gái *Asgeir*), ngôi thứ 2 số nhiều xác thực 3 chiều (`DE + RU + JP/ZH`), sửa toàn bộ `9` dòng nhánh Phi nhị nguyên (`nb`) nhảy sang `"ngài"` (*Falk Firebeard*, *Dryston*, *Nạn nhân bị tra tấn*) và đồng bộ menu lựa chọn người chơi (*Durnehviir*, *Odahviing*, *Mephala*, *Tộc trưởng Riekling*, thú cưng *Elytra*, *Kagrumez*).
+  - Bổ sung cổng kiểm định tự động `qa_pronoun_continuity.py` (`30` nhân vật khóa cứng, `0` vi phạm trên `99.622` khóa × `6` nhánh) và đóng gói lại bộ từ điển LZ4 vượt trọn `7/7` cổng kiểm định phát hành.
+
+</details>
+
+<details>
 <summary><strong>v1.7.104.0.6 (27/12/2026)</strong> — Sửa lỗi tên nhân vật bị đổi thành &quot;Prisoner&quot; / &quot;Tù Nhân&quot; &amp; tăng tương thích modlist nhiều .esp</summary>
 
 - **Bảo vệ tuyệt đối tên nhân vật người chơi & tên vật phẩm tự đặt:**
