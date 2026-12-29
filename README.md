@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.7-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.7">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.8-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.8">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-SE%2FAE%20v1.7.104.0%20%2B%203%20DLC%20%2B%2075%20CC-0969da?style=flat-square" alt="Tương thích: SE/AE v1.7.104.0 + 3 DLC + 75 CC">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2899.622%20kh%C3%B3a%20%C3%97%206%20nh%C3%A1nh%29-8250df?style=flat-square" alt="Độ phủ: 100% (99.622 khóa × 6 nhánh)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -95,6 +95,20 @@
 ## 📝 Lịch sử cập nhật
 
 <details open>
+<summary><strong>v1.7.104.0.8 (29/12/2026)</strong> — Kiểm toán sâu xưng hô ưu tiên 100% dữ liệu hệ thống .esm/.esl (198 khóa duy nhất × 6 nhánh)</summary>
+
+- **Phục hồi & chuẩn hóa `14` câu thoại từng sửa theo đa ngôn ngữ bị lệch mô tả file game gốc (`.esm/.esl`):**
+  - Kết nối trực tiếp siêu dữ liệu nhị phân toàn bộ 80 plugin gốc (`7.115` `NPC_`, `13.124` ghi chú đạo diễn `INFO:NAM2`/`NAM3`, `674` quan hệ gia đình/thứ bậc `RELA`, `17.621` `QUST` Alias ➔ `2.150` cảnh `SCEN`, `831` điều kiện giới tính `CTDA`, `54.265` cạnh hội thoại có hướng).
+  - Khôi phục đúng lễ tiết quân ngũ theo ghi chú biên kịch Bethesda `NAM2` (*lính gác Whiterun ➔ Cận vệ Irileth* `"Ngài"`, *Unbound Dremora* quy phục `"Tôi... Ngài / thưa chủ nhân"`, *Frea* từ chối lịch thiệp).
+  - Gỡ bỏ số nhiều giả trên các cảnh đối thoại 1-chọi-1 (*Ulfric Stormcloak ➔ Tướng Tullius* `"Ông"`, *Paarthurnax*, *Morokei*, *Mephala*, ma cà rồng) và khôi phục mạch xưng `"tôi"` bị lệch ở *Idolaf Battle-Born*, thương nhân, nạn nhân hoảng sợ cùng đại từ `"Bọn ta"` của các Tu sĩ Râu Xám.
+- **Sửa triệt để các điểm mù xưng hô vợ chồng, gia đình, cảnh `SCEN` & Player ➔ NPC (`184` khóa mới qua Vòng 3 & Vòng 4):**
+  - Sửa đảo ngược giới tính `anh ↔ em` / `"cô"` ở 4 cặp vợ chồng `RELA Spouse` (*Bujold ↔ Kuvar*, *Dagur ➔ Haran*, *Thaena ➔ Lãnh chúa Korir*, *Leonara ➔ Addvild*).
+  - Sửa `6` câu thương binh/nông dân tại Đền Kynareth gọi nhầm nam tu sĩ *Acolyte Jenssen* là `"cô"` ➔ `"anh"`, con trai ruột *Hemming Black-Briar* gọi mẹ *Maven* là `"Bà"` ➔ `"Mẹ"`, thứ bậc anh/em *Glover ➔ Delvin Mallory* (kể cả lá thư viết tay), lời thoại Player ➔ NPC cố định (*Reldith, Gunmar, Orgnar*), `39` câu cắt cảnh Hội nghị Hòa bình `MQ302` của *Ulfric*, đại từ ngôi 3 trẻ em nữ (*Braith, Lucia, Dorthe, Eirid*) và tách sạch `"chúng ta"` loại trừ người nghe (*Astrid* `DB10`, *Yamarz*, *Storn*, *Frea*, *Arngeir* `MQ105`, *Thalmor*, *Vigilant*, sách *A Tragedy in Black*, *The Real Barenziah Vol. V*, *Songs of Skyrim*...).
+- **Đóng gói & Kiểm định toàn diện:** Biên dịch lại 4 gói từ điển `SVH1` LZ4 (`99.622` khóa × `6` nhánh = `597.732` chuỗi), vượt trọn **`8/8` cổng QA tự động** (`qa_pronoun_continuity` `0` vi phạm, `qa_full_corpus_validator --check-bins` `0` lỗi, trình kiểm định hồi quy tích lũy `75/75`, `test_harness` `11/11 PASS`, `test_imgui_check`, `verify_swf_fonts`, `verify_readonly`).
+
+</details>
+
+<details>
 <summary><strong>v1.7.104.0.7 (28/12/2026)</strong> — Sửa dứt điểm lỗi crash khi Fast Travel &amp; tổng kiểm toán xưng hô 2 vòng (323 khóa × 6 nhánh)</summary>
 
 - **Sửa dứt điểm lỗi văng game về màn hình chính (`0xC0000005`) khi Dịch chuyển nhanh (Fast Travel) & khám phá điểm đánh dấu bản đồ:**
