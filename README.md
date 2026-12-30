@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.8-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.8">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.104.0.10-2ea44f?style=flat-square" alt="Phiên bản: v1.7.104.0.10">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-SE%2FAE%20v1.7.104.0%20%2B%203%20DLC%20%2B%2075%20CC-0969da?style=flat-square" alt="Tương thích: SE/AE v1.7.104.0 + 3 DLC + 75 CC">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2899.622%20kh%C3%B3a%20%C3%97%206%20nh%C3%A1nh%29-8250df?style=flat-square" alt="Độ phủ: 100% (99.622 khóa × 6 nhánh)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -23,9 +23,10 @@
 | Hạng mục | Thông tin |
 | :--- | :--- |
 | **Tựa game & Nội dung** | ***The Elder Scrolls V: Skyrim Special / Anniversary Edition*** (`v1.7.104.0`) — **Base Game** + **3 DLC** (*Dawnguard, Hearthfire, Dragonborn*) + **75 Creation Club** |
-| **Độ phủ bản dịch** | **`99.622` khóa × `6` nhánh (`597.732` chuỗi — `100%`)** phủ sạch 80 plugin ESM/ESL và toàn bộ giao diện Scaleform |
+| **Độ phủ bản dịch** | **`99.622` khóa × `6` nhánh (`597.732` chuỗi — `100%`)** phủ sạch 80 plugin ESM/ESL, toàn bộ giao diện Scaleform & trình khởi chạy **`SkyrimSELauncher.exe`** |
 | **Chế độ & Xưng hô** | **`Việt hóa 100%`** • **`Bản 50%`** • **`English`** × **3 nhánh đại từ (`Nam` / `Nữ` / `Phi nhị nguyên`)** tự nhận diện theo nhân vật hoặc chọn tự do |
-| **Phông chữ Tiếng Việt** | **`Original_VN`** *(phông gốc Skyrim vector 2K/4K đủ 134/134 dấu, giữ nguyên 9 phông cổ ngữ Daedric/Falmer/Dwemer)* & **`BeVietnamPro`** + tinh chỉnh bố cục `ItemCard.swf` |
+| **Phông chữ & Giao diện** | **`Original_VN`** *(phông gốc Skyrim vector 2K/4K đủ 134/134 dấu, giữ nguyên 9 phông cổ ngữ)* & **`BeVietnamPro`** + la bàn **`B • Đ • N • T`** (`hudmenu.swf`) & `ItemCard.swf` |
+| **Vá lỗi Engine tích hợp** | Tích hợp sẵn **bộ vá lỗi Engine C++ cốt lõi** (*MaxStdio 8192*, *Havok 60–240Hz*, *Thành tựu Steam*, *Chuẩn hóa chuột dọc*, *Camera Làm Chậm Thời Gian*, *Tree LOD Alpha*, *High-DPI*, *Win+D/PrtSc*) — tự nhường nếu máy cài sẵn mod rời |
 | **Mở rộng & An toàn Save** | Hỗ trợ mở rộng mô-đun `.bin`/`.json` trong `Modules/` (tự động ưu tiên bản vá USSEP) • **An toàn 100% cho file Save** • **0 tệp `.exe`** |
 
 ---
@@ -37,7 +38,15 @@
   - **`Bản 50%`:** Việt hóa tự nhiên lời thoại, nhiệm vụ & sách vở; giữ nguyên tên riêng, kỹ năng, phép thuật và vật phẩm bằng tiếng Anh gốc để tiện tra Wiki / dùng kèm mod.
   - **`English`:** Trở về tiếng Anh nguyên bản chỉ bằng 1 tổ hợp phím.
   - **3 nhánh đại từ (`Tự động` / `Nam` / `Nữ` / `Phi nhị nguyên`):** Tự nhận diện giới tính Long Nhân đang chơi hoặc chuyển linh hoạt trong bảng điều khiển.
-- **2 bộ phông chữ vector Scaleform sắc nét ở 2K/4K:** Chọn trực tiếp giữa **`Original_VN`** *(giữ trọn chất sử thi Skyrim)* và **`BeVietnamPro`** *(hiện đại, dễ đọc sách dài)*, đồng thời bảo toàn nguyên vẹn 9 phông cổ ngữ (*Daedric, Falmer, Dwemer, MageScript*).
+- **2 bộ phông chữ vector Scaleform sắc nét ở 2K/4K & La bàn Tiếng Việt (`B • Đ • N • T`):** Chọn trực tiếp giữa **`Original_VN`** *(giữ trọn chất sử thi Skyrim)* và **`BeVietnamPro`** *(hiện đại, dễ đọc sách dài)*, đồng thời bảo toàn nguyên vẹn 9 phông cổ ngữ (*Daedric, Falmer, Dwemer, MageScript*) và Việt hóa la bàn HUD thành **Bắc (`B`) • Đông (`Đ`) • Nam (`N`) • Tây (`T`)**.
+- **Việt hóa trọn vẹn trình khởi chạy `SkyrimSELauncher.exe` (không sửa tệp `.exe` gốc):**
+  - Việt hóa toàn bộ 4 nút đồ họa màn hình chính (**`CHƠI`** • **`TÙY CHỌN`** • **`HỖ TRỢ`** • **`THOÁT`**) đồng bộ theo bộ phông đã chọn (`Original_VN` hoặc `BeVietnamPro`) cùng toàn bộ hộp thoại **Tùy chọn** và **Tùy chọn nâng cao** (*Chi tiết*, *Tầm nhìn*, *Tỷ lệ khung hình*, *Khử răng cưa*, thông báo nhận diện phần cứng đồ họa...). Tự động giữ nguyên tiếng Anh nếu chọn `LangMode=English`.
+- **Tích hợp sẵn bộ vá lỗi Engine Skyrim SE/AE tinh túy (bật/tắt trực tiếp trong `F11` / `Ctrl+F10`):**
+  - **Chống hỏng file lưu giả & mất thoại (`MaxStdio 8192`):** Nâng trần luồng tệp UCRT từ `512` lên `8192`, dứt điểm lỗi báo *"Save game is corrupted"* giả và lỗi tụt thoại NPC khi chơi lâu với 80 plugin AE + nhiều mod.
+  - **Ổn định vật lý Havok màn hình tần số quét cao (`60–240Hz`):** Tự động đồng bộ bước thời gian `fMaxTime` / `fMaxTimeComplex` theo tốc độ khung hình thực, chấm dứt lỗi xe ngựa Helgen bay lộn nhào hay bát đĩa văng sát thương ở màn hình 120Hz/144Hz/240Hz.
+  - **Mở khóa Thành tựu Steam & lưu sạch không gắn nhãn `[M]`:** Vẫn nhận đầy đủ Steam Achievements khi cài Việt hóa hoặc mod ngoài.
+  - **Chuẩn hóa tốc độ chuột trục dọc & Camera Làm Chậm Thời Gian:** Khắc phục lỗi trục dọc chuột bị ì ở FPS cao và giữ camera góc nhìn thứ 3 mượt mà khi dùng Thuật Hô *Làm Chậm Thời Gian*.
+  - **Sửa bóng cây phản chiếu mặt nước (`Tree LOD Alpha`), High-DPI & Phím hệ thống:** Xóa lỗi bóng cây xa trên mặt hồ bị đen vuông, chống phóng to lệch góc 1/4 màn hình ở Windows Scale `125%–200%`, mở khóa `Win + D` / `Prt Sc`, và **tự động nhường quyền** nếu phát hiện máy đã cài `SSE Engine Fixes`, `SSE Display Tweaks`, `HAVOK Fix`, `Achievements Mods Enabler` hoặc `ENB FixReflectionTrees`.
 - **Kiến trúc mô-đun thông minh & an toàn tuyệt đối cho file Save:** Không cần sửa `.esm`/`.esp`/`.bsa` gốc, tương thích song song cả cài trực tiếp không cần SKSE lẫn cài qua **Mod Organizer 2 / Vortex** khi đã có **SKSE64**.
 
 ---
@@ -45,12 +54,12 @@
 ## 📥 Hướng dẫn cài đặt
 
 ### Cách 1: Cài trực tiếp (Nhanh nhất — Không cần cài thêm SKSE64)
-1. Mở thư mục cài đặt chính của ***Skyrim Special / Anniversary Edition*** (nơi chứa tệp **`SkyrimSE.exe`**).
-2. Mở **`Thư mục Việt Hóa/`**, chép toàn bộ các mục bên trong (**`winhttp.dll`** và thư mục **`Data/`**) dán trực tiếp vào cạnh tệp **`SkyrimSE.exe`**.
-3. Mở game bình thường và thưởng thức!
+1. Mở thư mục cài đặt chính của ***Skyrim Special / Anniversary Edition*** (nơi chứa tệp **`SkyrimSE.exe`** và **`SkyrimSELauncher.exe`**).
+2. Mở **`Thư mục Việt Hóa/`**, chép toàn bộ các mục bên trong (**`winhttp.dll`**, **`dsound.dll`** và thư mục **`Data/`**) dán trực tiếp vào cạnh tệp **`SkyrimSE.exe`**.
+3. Mở **`SkyrimSELauncher.exe`** hoặc **`SkyrimSE.exe`** bình thường và thưởng thức!
 
 ### Cách 2: Dành cho người chơi đã cài SKSE64 & dùng Mod Organizer 2 / Vortex
-- Chỉ cần cài thư mục **`Data/`** (bên trong `Thư mục Việt Hóa/`) qua **Mod Organizer 2** hoặc **Vortex** như một mod SKSE bình thường *(không cần chép `winhttp.dll` nếu đã chạy game qua `skse64_loader.exe`)*.
+- Cài thư mục **`Data/`** (bên trong `Thư mục Việt Hóa/`) qua **Mod Organizer 2** hoặc **Vortex** như một mod SKSE bình thường *(nếu muốn Việt hóa cả `SkyrimSELauncher.exe`, chép thêm tệp `dsound.dll` vào cạnh `SkyrimSELauncher.exe`)*.
 - **Mở rộng thêm bản dịch mod ngoài:** Chỉ cần chép thêm tệp từ điển `.bin` hoặc `.json` vào `Data/SKSE/Plugins/SkyrimViLocalizer/Modules/` (bản vá USSEP sẽ tự động được ưu tiên).
 
 ---
@@ -59,7 +68,7 @@
 
 | Phím tắt | Chức năng |
 | :--- | :--- |
-| **`F11`** hoặc **`Ctrl + F10`** | Mở / Đóng bảng tùy chỉnh Việt hóa trực quan (chọn chế độ `Vi100` / `Vi50` / `English`, xưng hô `Auto` / `Nam` / `Nữ` / `Phi nhị nguyên`, bộ phông `Original_VN` / `BeVietnamPro`). |
+| **`F11`** hoặc **`Ctrl + F10`** | Mở / Đóng bảng tùy chỉnh Việt hóa trực quan (chọn chế độ `Vi100` / `Vi50` / `English`, xưng hô `Auto` / `Nam` / `Nữ` / `Phi nhị nguyên`, bộ phông `Original_VN` / `BeVietnamPro` và bật/tắt từng bản vá lỗi Engine). |
 | **`Ctrl + F9`** | Chuyển nhanh qua lại **Việt hóa 100% / Bản 50% / English**. |
 | **`Ctrl + F12`** | Báo lỗi dịch thuật nhanh (tự ghi câu thoại hiện tại vào `report_bugs.txt`). |
 
@@ -74,13 +83,14 @@
 ├── README.md                                          # Tài liệu hướng dẫn cài đặt & sử dụng
 ├── .gitignore                                         # Quy tắc loại trừ tệp tạm/nhật ký trên GitHub
 ├── Thư mục Việt Hóa/                                  # Chép toàn bộ nội dung vào thư mục chứa SkyrimSE.exe
-│   ├── winhttp.dll                                    # Trình nạp trực tiếp (dùng khi không cài SKSE64)
+│   ├── winhttp.dll                                    # Trình nạp trực tiếp cho SkyrimSE.exe (khi không cài SKSE64)
+│   ├── dsound.dll                                     # Trình nạp trực tiếp cho SkyrimSELauncher.exe (0 sửa tệp .exe)
 │   └── Data/
-│       ├── Interface/                                 # fontconfig.txt, fonts_vi.swf, fonts_bevietnampro.swf & ItemCard.swf
+│       ├── Interface/                                 # fontconfig.txt, fonts_*.swf, hudmenu.swf (la bàn) & ItemCard.swf
 │       └── SKSE/Plugins/
-│           ├── SkyrimViLocalizer.dll                  # Plugin Việt hóa cốt lõi (tương thích cả SKSE64 & winhttp.dll)
-│           ├── SkyrimViLocalizer.ini                  # Cấu hình chế độ, xưng hô & phông chữ
-│           └── SkyrimViLocalizer/                     # 6 gói từ điển & chỉ mục (dict_*.bin) cùng kho phông dự phòng
+│           ├── SkyrimViLocalizer.dll                  # Plugin Việt hóa cốt lõi (tương thích SKSE64, winhttp & dsound)
+│           ├── SkyrimViLocalizer.ini                  # Cấu hình chế độ, xưng hô, phông chữ & vá lỗi Engine
+│           └── SkyrimViLocalizer/                     # 6 gói từ điển (dict_*.bin), gói đồ họa Launcher & kho phông dự phòng
 └── Hướng dẫn/
     ├── Thu_vien_thuat_ngu.xlsx                        # Bảng Excel tra cứu 575 thuật ngữ chuẩn Canon v2
     ├── Thu_vien_thuat_ngu_AI.json                     # Từ điển thuật ngữ chuẩn hóa dạng JSON (575 mục)
@@ -95,6 +105,36 @@
 ## 📝 Lịch sử cập nhật
 
 <details open>
+<summary><strong>v1.7.104.0.10 (31/12/2026)</strong> — Việt hóa toàn diện trình khởi chạy SkyrimSELauncher.exe &amp; la bàn HUD (B • Đ • N • T)</summary>
+
+- **Việt hóa la bàn HUD trong game (`N • E • S • W` ➔ `B • Đ • N • T` trong `Data/Interface/hudmenu.swf`):**
+  - Chuyển đổi trực tiếp vector `DefineShape3` (`cid=511` của `DirectionRect`) từ `N • E • S • W • N` sang **`B • Đ • N • T • B`** (*Bắc • Đông • Nam • Tây • Bắc*) bằng đúng đường cong phông gốc Skyrim *Futura Condensed Medium* (`FontID 7`), giữ nguyên 100% khung biên `(194, 29327, -140, 136)` và toàn bộ `1.288` thẻ còn lại để góc quay la bàn `360°`, điểm nhiệm vụ và biểu tượng địa điểm khớp tuyệt đối `0.00` pixel ở `60–240 FPS` (đồng thời vẫn cho phép các mod đại tu HUD trong MO2/Vortex ghi đè tự nhiên).
+- **Việt hóa trọn vẹn `SkyrimSELauncher.exe` mà không chạm vào một byte nào của tệp `.exe` gốc:**
+  - Bổ sung trình nạp nhẹ **`dsound.dll`** (`12/12` ordinal chuẩn `System32\dsound.dll`, chỉ kích hoạt bên trong `SkyrimSELauncher.exe` trước `WinMain` và hoàn toàn trong suốt với mọi tiến trình khác).
+  - Việt hóa toàn bộ 4 nút đồ họa trên màn hình chính (**`CHƠI`**, **`TÙY CHỌN`**, **`HỖ TRỢ`**, **`THOÁT`**) ở cả trạng thái thường (`#4F575B`) và rê chuột sáng (`#A6A8A9`) trên đúng nền da gốc `0.00` sai lệch điểm ảnh, tự động hiển thị theo bộ phông người chơi chọn trong `SkyrimViLocalizer.ini` (**`Original_VN`** Futura Condensed hoặc **`BeVietnamPro`**) qua gói `launcher_bmps.bin` (`SLB1`, 8× khử răng cưa).
+  - Việt hóa đủ `65/65` chuỗi giao diện, hộp chọn, thông báo nhận diện phần cứng và tiêu đề cửa sổ của các bảng **Tùy chọn** (*Card đồ họa và Độ phân giải*, *Tỷ lệ khung hình*, *Khử răng cưa*, *Mức chi tiết*, *Chế độ cửa sổ*, *Không viền*) và **Tùy chọn nâng cao** (thẻ *Chi tiết* & *Tầm nhìn*), đồng bộ 1:1 thuật ngữ với mục *Hiển thị* trong game, kiểm tra khít từng pixel không tràn/cắt dấu trên mọi thiết lập ngôn ngữ Steam, và tự động giữ nguyên tiếng Anh gốc khi đặt `LangMode=English`.
+  - **Sửa dứt điểm lỗi cửa sổ `SkyrimSELauncher.exe` bị phình to rồi mới thu nhỏ trên màn hình Windows High-DPI (`125%–200%`):** Kích hoạt `PROCESS_SYSTEM_DPI_AWARE` ngay trước `WinMain` (khắc phục lỗi gốc của Bethesda gọi `ShowWindow` ở `RVA 0x91D9` trước khi nạp `d3d9.dll` + `Shcore!SetProcessDpiAwareness(1)` ở `RVA 0x6E2F`), giúp cửa sổ `835×400` hiện ngay đúng kích thước thật và căn chuẩn chính giữa màn hình từ khung hình đầu tiên.
+  - Bổ sung bài kiểm thử `Test 13` (`13/13 PASS` trong `test_harness.exe`) và kiểm thử tiến trình đầu-cuối `verify_launcher_e2e.py`.
+
+</details>
+
+<details>
+<summary><strong>v1.7.104.0.9 (30/12/2026)</strong> — Tích hợp bộ 6 bản vá lỗi Engine C++ tinh túy (MaxStdio 8192, Havok 60–240Hz, Thành tựu Steam, Chuẩn hóa chuột dọc, Camera Làm Chậm Thời Gian, Tree LOD Alpha)</summary>
+
+- **Tích hợp sẵn mô-đun vá lỗi Engine Skyrim SE/AE trực tiếp trong `SkyrimViLocalizer.dll` (hỗ trợ cả người chơi cài thẳng `winhttp.dll` không cần SKSE64/Address Library lẫn người chơi dùng MO2/Vortex):**
+  - **`FixMaxStdio=1` (`512 ➔ 8192` luồng tệp UCRT):** Khắc phục triệt để lỗi tràn bộ mô tả tệp khi tải 80 plugin AE cùng nhiều BSA/mod gây báo lỗi *"Save game is corrupted"* giả và mất tiếng/mất thoại NPC giữa phiên chơi.
+  - **`FixHighFpsPhysics=1` (Đồng bộ vật lý Havok động `60–240Hz`):** Đo thời gian khung hình thực qua `QueryPerformanceCounter` có làm mượt chống giật sau màn hình chờ, tự động cập nhật `fMaxTime:HAVOK` và `fMaxTimeComplex:HAVOK` trong dải an toàn `[1/240s, 1/60s]`, chấm dứt hiện tượng bay xe ngựa mở đầu Helgen, nổ đồ vật trong quán trọ và nhấp nháy mặt nước trên màn hình >60Hz.
+  - **`FixAchievements=1` (Mở khóa Thành tựu Steam khi dùng Việt hóa / Mod):** Móc động `TESDataHandler::CheckModsLoaded` để giữ nguyên tính năng nhận Thành tựu Steam, ẩn hộp thoại cảnh báo vô hiệu thành tựu và không đóng dấu phân mảnh `[M]` lên tệp lưu.
+  - **`FixVerticalLook=1` (Chuẩn hóa độ nhạy chuột trục dọc theo FPS):** Sửa lỗi thiếu phép chia thời gian khung hình thực trên trục Y trong `PlayerControls::ProcessLookVec`, giữ tỷ lệ ngắm chuột ngang/dọc cân bằng từ 30 FPS đến 240 FPS mà vẫn tôn trọng `bInvertYValues`, độ thu phóng cung tên và tay cầm.
+  - **`FixSlowTimeCamera=1` (Mượt camera góc nhìn thứ 3 khi Làm Chậm Thời Gian):** Chuyển 6 phép nội suy xoay/thu phóng/dịch vai của `ThirdPersonState` từ đồng hồ thời gian game sang đồng hồ thời gian thực khi kích hoạt Thuật Hô *Slow Time* hoặc kỹ năng *Quick Reflexes*.
+  - **`FixTreeReflections=1` (Sửa bóng cây xa phản chiếu mặt nước):** Bật cờ kiểm tra kênh trong suốt `DO_ALPHA` trong `BSDistantTreeShader` để bóng cây thông ở xa phản chiếu tự nhiên trên mặt hồ thay vì bị khối đen vuông.
+- **Tương thích tuyệt đối với các modlist lớn & điều khiển trực quan:**
+  - Tự động phát hiện và nhường quyền (`0` xung đột vá kép) nếu trò chơi đã nạp `EngineFixes.dll`, `SSEDisplayTweaks.dll`, `HAVOKFix64.dll`, `AchievementsModsEnabler.dll` hoặc bật `FixReflectionTrees=true` trong `enblocal.ini` của ENB.
+  - Bổ sung nhóm nút bật/tắt trực tiếp ngay trong bảng **`F11` / `Ctrl + F10`** và mục `[EngineFixes]` trong `SkyrimViLocalizer.ini`; vượt trọn **`12/12` bài kiểm thử `test_harness.exe`** cùng toàn bộ 8 cổng kiểm định QA phát hành.
+
+</details>
+
+<details>
 <summary><strong>v1.7.104.0.8 (29/12/2026)</strong> — Kiểm toán sâu xưng hô ưu tiên 100% dữ liệu hệ thống .esm/.esl (198 khóa duy nhất × 6 nhánh)</summary>
 
 - **Phục hồi & chuẩn hóa `14` câu thoại từng sửa theo đa ngôn ngữ bị lệch mô tả file game gốc (`.esm/.esl`):**
@@ -176,9 +216,9 @@
 ## 🗑️ Gỡ cài đặt (Trở về nguyên bản 100%)
 
 Vào thư mục cài đặt game (nơi chứa `SkyrimSE.exe`) và xóa:
-- `winhttp.dll`
+- `winhttp.dll` và `dsound.dll`
 - `Data/SKSE/Plugins/SkyrimViLocalizer.dll`, `SkyrimViLocalizer.ini`, và thư mục `Data/SKSE/Plugins/SkyrimViLocalizer/`
-- `Data/Interface/fontconfig.txt`, `fonts_vi.swf`, `fonts_bevietnampro.swf` và `Data/Interface/Inventory components/ItemCard.swf`
+- `Data/Interface/fontconfig.txt`, `fonts_vi.swf`, `fonts_bevietnampro.swf`, `hudmenu.swf` và `Data/Interface/Inventory components/ItemCard.swf`
 
 File Save và dữ liệu gốc của game hoàn toàn không bị ảnh hưởng.
 
